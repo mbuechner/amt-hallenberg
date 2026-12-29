@@ -1,0 +1,15 @@
+<nav class="nav gap-3 border-bottom pb-3 mb-4" aria-label="Privates Archiv">
+  <a href="{{ path('view.archiv_objekte.page_1') }}">Sammlungsobjekte</a>
+  <a href="{{ path('amt_archiv.lesungen') }}">Postkarten lesen</a>
+  <a href="{{ path('amt_archiv.werke') }}">Werke und Ausgaben</a>
+</nav>
+{% if readings is defined %}
+  <p>Die Nummer bezeichnet das Exemplar. Erfasst sind alle 517 Rückseiten und 36 Vorderseiten mit Schriftspuren. Die Texte bleiben privat. Eckige Klammern kennzeichnen unsichere Wörter, Lücken oder Anmerkungen.</p>
+  <nav class="d-flex flex-wrap gap-3 my-3"><a href="{{ home }}/lesungen">Alle</a>
+    {% for k,count in counts %}<a{% if filter==k %} aria-current="page"{% endif %} href="{{ home }}/lesungen?stand={{ k }}">{{ labels[k] }} ({{ count }})</a>{% endfor %}
+  </nav>
+  <p>{{ readings|length }} Seiten{% if labels[filter] %} · {{ labels[filter] }}{% endif %}</p>
+  {% for n,r in readings %}<a class="list-group-item list-group-item-action d-flex flex-wrap justify-content-between gap-2 py-3 border-bottom" href="{{ r.url }}"><b>{{ r.code }} · Nr. {{ r.number }}</b><span>{{ r.side }} · {{ r.status }} →</span></a>{% endfor %}
+{% elseif works is defined or groups is defined %}
+  {% include '@amt_archiv/werke.html.twig' %}
+{% endif %}

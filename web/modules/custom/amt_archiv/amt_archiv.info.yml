@@ -1,0 +1,13 @@
+name: 'Amt Hallenberg – Archiv'
+type: module
+description: 'Privater Archivbestand, Lesesaal und Erschließung.'
+package: Amt Hallenberg
+core_version_requirement: ^11.5
+dependencies:
+  - drupal:node
+  - drupal:taxonomy
+  - drupal:media
+  - drupal:image
+  - drupal:options
+  - search_api:search_api
+  - drupal:views

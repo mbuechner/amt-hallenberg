@@ -1,0 +1,14 @@
+{% extends "block.html.twig" %}
+{% block content %}
+  {% if site_logo or site_name or site_slogan %}
+    <a class="navbar-brand amt-brand" href="{{ path('<front>') }}" rel="home">
+      {% if site_logo %}
+        <img src="{{ site_logo }}" alt="{{ site_name ? '' : 'Startseite'|t }}" width="69" height="69" fetchpriority="high">
+      {% endif %}
+      <span class="amt-brand-text">
+        {% if site_name %}<span class="amt-brand-name">{{ site_name }}</span>{% endif %}
+        {% if site_slogan %}<span class="amt-brand-slogan">{{ site_slogan }}</span>{% endif %}
+      </span>
+    </a>
+  {% endif %}
+{% endblock %}

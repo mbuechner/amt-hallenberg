@@ -1,0 +1,10 @@
+services:
+  amt_inhalt.comment_reply_routes:
+    class: Drupal\amt_inhalt\Routing\CommentReplyRoutes
+    tags:
+      - { name: event_subscriber }
+  amt_inhalt.comment_reply_access:
+    class: Drupal\amt_inhalt\Routing\CommentReplyAccess
+    arguments: ['@entity_type.manager']
+    tags:
+      - { name: access_check, applies_to: _amt_comment_reply_view }

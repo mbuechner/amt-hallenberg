@@ -1,0 +1,15 @@
+.amt-stadtkarte__karte {
+  height: clamp(15rem, 22vw, 19rem);
+  isolation: isolate;
+}
+
+.amt-stadtkarte__karte:not([hidden]) + a {
+  position: absolute;
+  bottom: 1.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90%;
+  padding: .3rem .6rem;
+  background: white;
+}

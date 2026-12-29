@@ -1,0 +1,23 @@
+name: Amt Hallenberg
+description: 'Redaktion, historische Links, Kommentare und öffentliche Volltextsuche.'
+type: module
+package: Amt Hallenberg
+core_version_requirement: ^11
+dependencies:
+  - drupal:comment
+  - drupal:file
+  - drupal:media
+  - drupal:menu_link_content
+  - drupal:node
+  - drupal:taxonomy
+  - drupal:views
+  - entity_reference_revisions:entity_reference_revisions
+  - contact:contact
+  - leaflet:leaflet
+  - paragraphs:paragraphs
+  - redirect:redirect
+  - search_api:search_api
+  - search_api:search_api_db
+  - search_api_attachments:search_api_attachments
+  - search_api_exclude_entity:search_api_exclude_entity
+  - tablefield:tablefield

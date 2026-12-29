@@ -1,0 +1,17 @@
+{% import '@amt_hallenberg/menu-links.html.twig' as menus %}
+{% if menu_sections is defined and items %}
+  <ul{{ attributes.addClass('row', 'list-unstyled', 'gy-3', 'mb-0') }}>
+    {% for section in menu_sections %}
+      <li{{ section.attributes.addClass('col-12', 'col-sm-6', 'col-lg-3') }}>
+        <h3 class="border-bottom fs-6 lh-base mb-1">
+          {{ link(section.title, section.url, {class: section.in_active_trail ? ['dropdown-item', 'amt-section-link', 'active'] : ['dropdown-item', 'amt-section-link']}) }}
+        </h3>
+        {% if section.below %}
+          {{ menus.links(section.below, create_attribute({class: ['list-unstyled', 'mb-0']}), ['dropdown-item']) }}
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% elseif items %}
+  {{ menus.links(items, attributes.addClass('list-unstyled'), ['nav-link']) }}
+{% endif %}

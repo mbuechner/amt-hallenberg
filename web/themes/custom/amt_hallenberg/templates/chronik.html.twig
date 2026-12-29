@@ -1,0 +1,93 @@
+{{ attach_library('amt_hallenberg/chronik') }}
+{% macro chapter(item, pdf) %}
+  <div class="kb-entry"{% if item.page == 44 %} id="schloesser-und-burgen"{% endif %}>
+    <a href="{{ pdf }}#page={{ item.page }}" data-page="{{ item.page }}">{{ item.title }} <span>S. {{ item.page }}</span></a>
+    {% if item.sections %}
+      <details>
+        <summary>{{ item.sections|length }} {{ item.sections|length == 1 ? 'Abschnitt' : 'Abschnitte' }}</summary>
+        {% for part in item.sections %}
+          <a href="{{ pdf }}#page={{ part.page }}" data-page="{{ part.page }}">{{ part.title }} <span>S. {{ part.page }}</span></a>
+        {% endfor %}
+      </details>
+    {% endif %}
+  </div>
+{% endmacro %}
+<div class="kb" data-index="{{ book_index }}" data-pdf="{{ book_pdf }}">
+  <div class="kb-intro">
+    <div>
+      {{ amt_title_block }}
+      <p>Wie sah die Hallenburg aus? Wo lag die Moßburg? In 14 Kapiteln erzählt der Steinbach-Hallenberger Apotheker Alexander Köbrich die Geschichte seiner Heimat.</p>
+      <div class="kb-actions">
+        <a class="btn btn-primary px-3 py-2" href="{{ book_pdf }}#page=3" data-page="3">Chronik lesen</a>
+        <a href="#inhalt">Zu den Kapiteln ↓</a>
+      </div>
+      <a href="{{ book_pdf }}" download>Gesamtband herunterladen</a> <small> · PDF, 289 Seiten, 63 MB</small>
+    </div>
+    <figure>
+      <a href="{{ book_pdf }}#page=265" data-page="265"><img src="{{ book_map }}" alt="Historische Karte des Amts Hallenberg mit Steinbach und den umliegenden Ortschaften" width="1165" height="764"></a>
+      <figcaption><a href="{{ book_pdf }}#page=265" data-page="265">Karte im Großformat öffnen</a></figcaption>
+    </figure>
+  </div>
+  <section class="kb-search" aria-label="In der Chronik recherchieren" hidden>
+    <div class="kb-tabs" role="group" aria-label="Suchbereich">
+      <button type="button" data-mode="pages" aria-pressed="true">Volltext</button>
+      <button type="button" data-mode="names" aria-pressed="false">Namensregister</button>
+      <button type="button" data-mode="places" aria-pressed="false">Ortsregister</button>
+    </div>
+    <form role="search" aria-label="Chronik">
+      <input type="search" aria-label="Suchbegriff" placeholder="In der Chronik suchen …" maxlength="160">
+      <button class="amt-read">Suchen</button>
+    </form>
+    <div class="kb-examples">Zum Ausprobieren
+      <button type="button" data-example="places">Moßburg</button>
+      <button type="button" data-example="names">Anschütz</button>
+      <button type="button" data-example="pages">Glocken</button>
+    </div>
+    <div class="kb-count" role="status"></div>
+    <div class="kb-results"></div>
+  </section>
+  <section id="inhalt">
+    <div class="kb-heading"><h2>Inhalt der Chronik</h2><a href="{{ book_pdf }}#page=252" data-page="252">Kapitelübersicht im Buch</a></div>
+    <div class="kb-columns">
+      {% for column in book_toc|slice(0,14)|batch(7) %}
+        <div>{% for item in column %}{{ _self.chapter(item, book_pdf) }}{% endfor %}</div>
+      {% endfor %}
+    </div>
+    <h2>Beilagen und Ergänzungen</h2>
+    <div class="kb-columns">
+      <div>{% for item in book_toc|slice(14,3) %}{{ _self.chapter(item, book_pdf) }}{% endfor %}</div>
+      <div>
+        {% for item in book_toc|slice(17) %}{{ _self.chapter(item, book_pdf) }}{% endfor %}
+        {{ _self.chapter({title: 'Namensregister', page: 267}, book_pdf) }}
+        {{ _self.chapter({title: 'Ortsregister', page: 278}, book_pdf) }}
+      </div>
+    </div>
+    <p class="kb-note">Die Seitenzahlen beziehen sich auf die Digitalausgabe und stehen unten außen. Die Seitenzählung des Drucks von 1894 beginnt mit dem ersten Kapitel auf Seite 9 der Digitalausgabe.</p>
+  </section>
+  <dialog class="kb-reader" aria-label="Köbrich-Chronik lesen">
+    <div class="kb-tools">
+      <form aria-label="Seite wählen">
+        <button type="button" data-act="prev" aria-label="Vorige Seite">←</button>
+        <input aria-label="Seite" type="number" min="1" max="289" required> / 289
+        <button type="button" data-act="next" aria-label="Nächste Seite">→</button>
+      </form>
+      <div class="kb-zoom">
+        <button type="button" data-act="out" aria-label="Verkleinern">−</button>
+        <button type="button" data-act="reset" title="Seitenbreite wiederherstellen">100 %</button>
+        <button type="button" data-act="in" aria-label="Vergrößern">+</button>
+      </div>
+      <button type="button" data-act="text" aria-pressed="false">Lesetext</button>
+      <button type="button" data-act="full">Vollbild</button>
+      <button type="button" data-act="close" aria-label="Leser schließen" autofocus>Schließen ×</button>
+    </div>
+    <div class="kb-window" tabindex="0">
+      <div class="kb-paper"><canvas></canvas><div class="kb-links"></div></div>
+      <div class="kb-text" hidden></div>
+    </div>
+    <div class="kb-foot">
+      <span role="status"></span>
+      <a class="kb-direct" href="{{ book_pdf }}" target="_blank" rel="noopener">Im PDF öffnen ↗</a>
+      <button type="button" data-act="copy">Seitenlink kopieren</button>
+    </div>
+  </dialog>
+</div>

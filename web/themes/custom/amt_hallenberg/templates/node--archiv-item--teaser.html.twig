@@ -1,0 +1,23 @@
+{% set item = elements['#archiv'] %}
+{% if item %}
+  {{ attach_library('amt_hallenberg/archiv') }}
+  <article{{ attributes.addClass('amt-karte', 'card', 'h-100', 'overflow-hidden').setAttribute('id', item.code).setAttribute('tabindex', '-1') }}>
+    {{ title_prefix }}
+    <a class="amt-karte-link" href="{{ item.detail }}">
+      <div class="amt-rahmen">{{ item.preview ?: 'Keine Aufnahme' }}</div>
+      <div class="amt-karte-code px-3">{{ content.field_ar_typ }}<span>{{ item.code }}</span></div>
+      <h3{{ title_attributes.addClass("px-3") }}>{{ item.title ?: content.field_ar_ort|render|striptags|trim ?: label }}</h3>
+    </a>
+    {{ title_suffix }}
+    <div class="amt-kartendaten card-body">
+      {% if item.title %}{{ content.field_ar_ort }}{% endif %}
+      {{ content.field_ar_motiv }}
+      {{ content.field_ar_verlag }}
+      {{ content.field_ar_datum }}
+    </div>
+    <div class="amt-kartenfuss card-footer">
+      <span>{{ item.count == 1 ? '1 Aufnahme' : item.count ~ ' Aufnahmen' }}</span>
+      {% if item.edit %}<a href="{{ item.edit }}">Bearbeiten<span class="visually-hidden"> {{ item.code }}</span></a>{% endif %}
+    </div>
+  </article>
+{% endif %}

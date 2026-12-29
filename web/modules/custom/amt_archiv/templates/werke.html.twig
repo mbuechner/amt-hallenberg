@@ -1,0 +1,65 @@
+{% macro notes(item) %}
+  {% for label,value in item.notes %}<p><b>{{ label }}</b> {{ value }}</p>{% endfor %}
+{% endmacro %}
+{% if works is defined %}
+  <p>Wähle einen vorhandenen Titel oder lege ein Werk an. Ausgaben und physische Exemplare können später ergänzt werden.</p>
+  <p><a class="btn btn-primary" href="/node/add/archiv_werk?destination=/archiv/werke">Werk anlegen</a></p>
+  <h2>{{ works|length }} Titel</h2>
+  {% for work in works %}
+    <a class="list-group-item list-group-item-action d-flex flex-wrap justify-content-between gap-2 py-3 border-bottom" href="{{ work.url }}"><span>{{ work.kind }}</span><b>{{ work.title }}</b></a>
+  {% endfor %}
+{% else %}
+  <p><a href="{{ home }}/werke">← Werke und Ausgaben</a></p>
+  {{ _self.notes(source) }}
+  {% if chronik %}
+    <p><a href="{{ chronik }}">Köbrich-Chronik · Digitalausgabe 2026 durchsuchen</a> · <a href="{{ chronik }}#inhalt">Kapitel und Beilagen</a></p>
+  {% endif %}
+  <p class="alert alert-info">Die Sammlung ist privat. Die Anzeige „Geplant“ berücksichtigt die Sichtbarkeit der übergeordneten Einträge. Hier wird nichts veröffentlicht.</p>
+  <div class="d-flex flex-wrap gap-3 my-3">
+    <a class="btn btn-primary" href="{{ newEdition }}">Ausgabe anlegen</a>
+    {% if source %}<a href="{{ source.edit }}">Werk bearbeiten</a>{% endif %}
+  </div>
+  {% for group in groups %}
+    <section class="border-top py-4">
+      <h2>{{ group.title }}</h2>
+      {{ _self.notes(group) }}
+      <div class="d-flex flex-wrap gap-3 my-3">
+        <a href="{{ group.newCopy }}">Exemplar anlegen</a>
+        {% if group.edit %}<a href="{{ group.edit }}">Ausgabe bearbeiten</a>{% endif %}
+      </div>
+      {% for copy in group.copies %}
+        <article class="card card-body mb-4" id="ex-{{ copy.id }}">
+          <h3>{{ copy.title }}</h3>
+          {{ _self.notes(copy) }}
+          <p>Geplant · {{ copy.level }}</p>
+          {% if copy.catalog %}<p><a href="{{ copy.catalog }}" rel="noreferrer">Externer Nachweis</a></p>{% endif %}
+          {% if copy.pdf %}<p><a href="{{ copy.pdf }}">Gesamt-PDF öffnen</a> · Geplant · {{ copy.pdfLevel }}{% if copy.download %} · Download vorgemerkt{% endif %}</p>{% endif %}
+          <div class="d-flex flex-wrap gap-3 my-3"><a class="btn btn-primary" href="{{ copy.newPart }}">Bestandteil anlegen</a><a href="{{ copy.edit }}">Exemplar bearbeiten</a></div>
+          {% if copy.parts %}
+          <details class="mb-3"><summary>{{ copy.parts|length }} Bestandteile · Inhaltsübersicht</summary>
+            {% for part in copy.parts %}<a href="#teil-{{ part.id }}">{{ part.number }} · {{ part.title }} {% if part.label is not empty %}({{ part.label }}){% endif %}</a>{% endfor %}
+          </details>
+          {% endif %}
+          {% for part in copy.parts %}
+            <section id="teil-{{ part.id }}" class="border-top py-3">
+              <p class="text-body-secondary">Position {{ part.number }} · {{ part.type }}{% if part.label is not empty %} · Aufdruck {{ part.label }}{% endif %}</p>
+              <h4><a href="#teil-{{ part.id }}">{{ part.title }}</a></h4>
+              <p>Geplant · {{ part.level }}</p>
+              {% if part.pdf %}<p><a href="{{ part.pdf }}">PDF an Seite {{ part.page }} öffnen</a></p>{% endif %}
+              {% if part.scan %}<p><a href="{{ part.scan }}">Originalscan öffnen</a></p>{% endif %}
+              {% for rep in part.representations %}
+                <details><summary>{{ rep.kind }} · {{ rep.title }} · {{ rep.level }}{% if rep.download %} · Download vorgemerkt{% endif %}</summary>
+                  {% if rep.file %}<p><a href="{{ rep.file }}">Private Datei öffnen</a></p>{% endif %}
+                  {% if rep.text %}<p class="text-break">{{ rep.text }}</p>{% endif %}
+                  <a href="{{ rep.edit }}">Darstellung bearbeiten</a>
+                </details>
+              {% endfor %}
+              {% for spot in part.spots %}<p>Fundstelle · <a href="{{ spot.edit }}">{{ spot.title }}</a> · {{ spot.location }}</p>{% endfor %}
+              <div class="d-flex flex-wrap gap-3 my-3"><a href="{{ part.newRep }}">Darstellung anlegen</a><a href="{{ part.newSpot }}">Fundstelle anlegen</a><a href="{{ part.edit }}">Bestandteil bearbeiten</a></div>
+            </section>
+          {% else %}<p>Noch keine Bestandteile erfasst.</p>{% endfor %}
+        </article>
+      {% endfor %}
+    </section>
+  {% endfor %}
+{% endif %}

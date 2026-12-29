@@ -1,0 +1,75 @@
+{% set item = elements['#archiv'] %}
+{% if item %}
+  {{ attach_library('amt_hallenberg/archiv') }}
+  <article{{ attributes.addClass('amt-archiv', 'amt-objekt') }}>
+    {{ title_prefix }}{{ title_suffix }}
+    <nav class="amt-archiv-links" aria-label="Objekt und Sammlung">
+      <a href="{{ item.back }}">Zur Trefferliste</a>
+      <strong>Privat · {{ item.code }}</strong>
+      {% if item.edit %}<a href="{{ item.edit }}">Objektdaten bearbeiten</a>{% endif %}
+      <a href="{{ path('amt_archiv.werk', {nr: node.id}) }}">Im Lesesaal öffnen</a>
+    </nav>
+    <h2 class="visually-hidden">Objektdaten</h2>
+    <div{{ content_attributes.addClass('amt-merkmale') }}>{{ content|without('links') }}</div>
+    {% if item.copies|length > 1 %}
+      <nav class="amt-archiv-links amt-exemplare" aria-label="Zum Exemplar springen">
+        <strong>{{ item.copies|length }} Exemplare</strong>
+        {% for copy in item.copies %}
+          <a href="#exemplar-{{ loop.index }}"><span class="visually-hidden">Exemplar </span>{{ loop.index }}</a>
+        {% endfor %}
+      </nav>
+    {% endif %}
+    {% for copy in item.copies %}
+      {% set nr = loop.index %}
+      <section id="exemplar-{{ nr }}" class="amt-exemplar" tabindex="-1">
+        <div class="amt-archiv-links">
+          <h2>Exemplar {{ nr }}</h2>
+          {% if copy.edit %}<a href="{{ copy.edit }}">Exemplar <span class="visually-hidden">{{ nr }} </span>bearbeiten</a>{% endif %}
+          {% for scan in copy.photos %}
+            <a href="#seite-{{ scan.part }}">{{ scan.side }}<span class="visually-hidden"> von Exemplar {{ nr }}</span></a>
+          {% endfor %}
+        </div>
+        {% if copy.notes %}
+          <dl class="amt-merkmale">
+            {% for key, value in copy.notes %}<div><dt>{{ key }}</dt><dd>{{ value }}</dd></div>{% endfor %}
+          </dl>
+        {% endif %}
+        {% if copy.check %}<p>Bitte die Zuordnung der Aufnahmen prüfen.</p>{% endif %}
+        {% for scan in copy.photos %}
+          <div class="amt-seite" id="seite-{{ scan.part }}" tabindex="-1">
+            <div>
+              <h3>{{ scan.side }}<span class="visually-hidden"> von Exemplar {{ nr }}</span></h3>
+              <a class="amt-original" href="{{ scan.url }}">
+                {{ scan.image }}
+                <span>Original öffnen<span class="visually-hidden"> · Exemplar {{ nr }}, {{ scan.side }}</span></span>
+              </a>
+            </div>
+            {% if scan.texts or scan.note %}
+              <div class="amt-lesung">
+                {% for text in scan.texts %}
+                  <h3>Transkription · {{ text.label }}</h3>
+                  <p class="amt-wortlaut">{{ text.body }}</p>
+                  {% if '[' in text.body %}<p>Unsichere Stellen stehen in eckigen Klammern.</p>{% endif %}
+                  {% if text.edit %}<a href="{{ text.edit }}">Text bearbeiten<span class="visually-hidden"> · Exemplar {{ nr }}, {{ scan.side }}</span></a>{% endif %}
+                {% else %}
+                  <p>{{ scan.note }}</p>
+                {% endfor %}
+              </div>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </section>
+    {% endfor %}
+    {% if item.photos %}
+      <h2>Aufnahmen</h2>
+      <div class="amt-fotos">
+        {% for scan in item.photos %}
+          <a class="amt-original" href="{{ scan.url }}">{{ scan.image }}<span>Aufnahme {{ loop.index }} im Original öffnen</span></a>
+        {% endfor %}
+      </div>
+    {% elseif not item.count %}
+      <p>Zu diesem Objekt liegt noch keine Aufnahme vor.</p>
+    {% endif %}
+    <a href="{{ item.back }}">Zur Trefferliste</a>
+  </article>
+{% endif %}

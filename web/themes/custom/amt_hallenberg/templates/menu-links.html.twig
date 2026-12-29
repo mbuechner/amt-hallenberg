@@ -1,0 +1,12 @@
+{% macro links(items, attributes, classes) %}
+  <ul{{ attributes }}>
+    {% for item in items %}
+      <li{{ item.attributes }}>
+        {{ link(item.title, item.url, {class: item.in_active_trail ? classes|merge(['active']) : classes}) }}
+        {% if item.below %}
+          {{ _self.links(item.below, create_attribute({class: ['list-unstyled', 'ps-3']}), classes) }}
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endmacro %}

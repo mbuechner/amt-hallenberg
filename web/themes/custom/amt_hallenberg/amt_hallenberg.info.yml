@@ -1,0 +1,23 @@
+name: Amt Hallenberg
+type: theme
+description: 'Geschichts- und Ahnenforschung im Haseltal auf Basis von Bootstrap 5.'
+base theme: bootstrap5
+logo: amt-hallenberg.svg
+core_version_requirement: ^11.4
+features:
+  - favicon
+  - logo
+  - node_user_picture
+  - comment_user_picture
+libraries:
+  - amt_hallenberg/site
+regions:
+  header: Kopfbereich
+  nav_branding: Website-Name und Logo
+  nav_main: Hauptnavigation
+  nav_additional: Weitere Navigation
+  breadcrumb: Brotkrumennavigation
+  content: Inhalt
+  sidebar_first: Erste Seitenleiste
+  sidebar_second: Zweite Seitenleiste
+  footer: Fußbereich

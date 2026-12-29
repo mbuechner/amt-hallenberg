@@ -1,0 +1,10 @@
+stadtkarte:
+  css:
+    component:
+      css/stadtkarte.css: {}
+  js:
+    js/stadtkarte.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - leaflet/leaflet

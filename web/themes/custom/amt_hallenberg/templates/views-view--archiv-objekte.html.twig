@@ -1,0 +1,23 @@
+{{ attach_library('amt_hallenberg/archiv') }}
+<div{{ attributes.addClass('amt-archiv', 'amt-katalog', 'js-view-dom-id-' ~ dom_id) }}>
+  {{ title_prefix }}{{ title }}{{ title_suffix }}
+  <a class="visually-hidden-focusable" href="#treffer">Zu den Treffern</a>
+  <nav class="amt-archiv-links" aria-label="Privates Archiv">
+    <strong>Privates Archiv</strong>
+    <a href="{{ path('amt_archiv.lesungen') }}">Postkarten lesen</a>
+    <a href="{{ path('amt_archiv.werke') }}">Werke und Ausgaben</a>
+    <a href="/admin/content?type=archiv_page">Archivdokumente</a>
+  </nav>
+  {{ exposed }}
+  {{ attachment_before }}
+  {% if rows %}
+    <h2 id="treffer" tabindex="-1">Treffer <span>{{ header }}</span></h2>
+    <div class="amt-treffer">{{ rows }}</div>
+  {% else %}
+    <h2 id="treffer" tabindex="-1">Keine Treffer</h2>
+    {{ empty }}
+    <a href="{{ path('view.archiv_objekte.page_1') }}">Alle Objekte anzeigen</a>
+  {% endif %}
+  {{ pager }}
+  {{ attachment_after }}{{ more }}{{ footer }}{{ feed_icons }}
+</div>

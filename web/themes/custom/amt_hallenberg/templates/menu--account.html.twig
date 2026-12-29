@@ -1,0 +1,4 @@
+{% import '@amt_hallenberg/menu-links.html.twig' as menus %}
+{% if items %}
+  {{ menus.links(items, attributes.addClass('list-unstyled', 'amt-account-links'), ['dropdown-item']) }}
+{% endif %}

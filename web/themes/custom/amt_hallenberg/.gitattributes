@@ -1,0 +1,6 @@
+# Nur die Originaldateien der Drittanbieter behalten ihren Leerraum.
+fonts/*.woff2 binary
+fonts/*OFL.txt -whitespace
+js/pdfjs/** linguist-vendored
+js/pdfjs/*.wasm binary
+js/pdfjs/LICENSE* -whitespace

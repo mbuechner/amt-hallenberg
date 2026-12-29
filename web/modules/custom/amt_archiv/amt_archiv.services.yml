@@ -1,0 +1,5 @@
+services:
+  amt_archiv.schutz:
+    class: Drupal\amt_archiv\Schutz
+    tags:
+      - { name: event_subscriber }

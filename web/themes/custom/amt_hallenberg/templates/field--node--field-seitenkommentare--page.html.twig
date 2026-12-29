@@ -1,0 +1,17 @@
+{% if comments or comment_form %}
+  {{ attach_library('amt_hallenberg/comments') }}
+  <section{{ attributes.addClass('field', 'field--name-field-seitenkommentare', 'field--type-comment', 'comment-wrapper', 'amt-comments') }}>
+    {% if comments %}
+      <header class="amt-comments__header">
+        {{ title_prefix }}
+        <h2{{ title_attributes.addClass('amt-comments__title') }}>{{ label }}</h2>
+        {{ title_suffix }}
+        {% if comment_form %}
+          <a class="amt-comments__write" href="#comment-form">{{ 'Kommentar schreiben'|t }}</a>
+        {% endif %}
+      </header>
+      <div class="amt-comments__thread">{{ comments }}</div>
+    {% endif %}
+    {{ comment_form }}
+  </section>
+{% endif %}

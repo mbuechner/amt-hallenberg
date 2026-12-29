@@ -1,0 +1,6 @@
+{{ title_prefix }}
+{% if title|render|striptags|trim %}
+  {% if amt_author %}<p class="amt-author">{{ amt_author }}</p>{% endif %}
+  <h1{{ title_attributes }}>{{ title }}</h1>
+{% endif %}
+{{ title_suffix }}

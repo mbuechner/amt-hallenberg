@@ -1,0 +1,45 @@
+site:
+  css:
+    theme:
+      css/site.css: {}
+  dependencies:
+    - bootstrap5/global-styling
+
+comments:
+  css:
+    theme:
+      css/comments.css: {}
+  dependencies:
+    - amt_hallenberg/site
+
+lightbox:
+  js:
+    js/lightbox.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - bootstrap5/bootstrap5-js-latest
+
+menu_search:
+  js:
+    js/menu-search.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - bootstrap5/bootstrap5-js-latest
+
+archiv:
+  css:
+    theme:
+      css/archiv.css: {}
+  dependencies:
+    - amt_hallenberg/site
+
+chronik:
+  css:
+    theme:
+      css/chronik.css: {}
+  js:
+    js/chronik.js: { preprocess: false, attributes: { type: module } }
+  dependencies:
+    - amt_hallenberg/site

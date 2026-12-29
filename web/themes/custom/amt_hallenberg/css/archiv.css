@@ -1,0 +1,130 @@
+/* Gleiche Schrift, Farben und Linien wie im öffentlichen Quellenverzeichnis. */
+.amt-archiv {
+  --raum: clamp(.85rem, 2vw, 1.5rem);
+  overflow-wrap: anywhere;
+}
+.amt-archiv-links, .amt-karte-code, .amt-kartenfuss {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem var(--raum);
+  align-items: center;
+}
+.amt-archiv-links {
+  padding-block: .6rem;
+  border-block: 1px solid var(--amt-rule);
+  margin-block-end: 1.5rem;
+}
+.amt-archiv-links > :is(strong, h2) { margin: 0 auto 0 0; color: var(--amt-blue); }
+.amt-archiv-links a, .amt-kartenfuss a, .amt-lesung a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+.amt-katalog .form--inline {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .9rem;
+  margin-block: 1rem 2rem;
+  padding: var(--raum);
+  background: var(--amt-pale);
+  border-radius: var(--bs-border-radius);
+}
+.amt-katalog .form--inline > * { min-width: 0; margin: 0 !important; }
+.amt-katalog .form--inline label { color: var(--amt-blue); font-weight: 600; }
+.amt-katalog .form--inline :is(input, select) { max-width: 100%; min-height: 2.875rem; border-color: #667587; }
+.amt-katalog .form--inline :is(input[type="text"], input[type="search"], select) { width: 100%; background-color: #fff; }
+.amt-katalog .form-actions { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; }
+.amt-katalog .form-actions :is(input, button) {
+  color: #fff;
+  background: var(--amt-action);
+  border: 1px solid var(--amt-action);
+  padding: .5rem 1.25rem;
+  min-height: 2.875rem;
+  margin: 0;
+}
+.amt-katalog .form-actions [data-drupal-selector="edit-reset"] { color: var(--amt-action); background: white; }
+.amt-katalog .form-actions :is(input, button):hover { color: #fff; background: var(--amt-blue); }
+.amt-katalog #treffer { margin-block-end: 1rem; }
+.amt-katalog #treffer span { color: var(--bs-secondary-color); margin-inline-start: .4rem; font-weight: 400; }
+.amt-treffer, .amt-fotos, .amt-merkmale {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: var(--raum);
+  margin-block-end: 2rem;
+}
+.amt-treffer { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.amt-treffer > *, .amt-seite > * { min-width: 0; }
+.amt-karte-link { display: block; color: var(--amt-blue); text-decoration: none; }
+.amt-rahmen {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3 / 2;
+  background: #e9e7e0;
+  color: var(--bs-secondary-color);
+  padding: .6rem;
+  grid-template: minmax(0,1fr) / minmax(0,1fr);
+}
+.amt-rahmen img { width: 100%; height: 100%; object-fit: contain; }
+.amt-karte-link:hover .amt-rahmen { background: var(--amt-pale); }
+.amt-karte-code, .amt-kartenfuss {
+  justify-content: space-between;
+  color: var(--bs-secondary-color);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.025rem;
+  padding-block: .55rem;
+}
+.amt-karte h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.amt-karte-link:hover h3 { text-decoration-thickness: 2px; }
+.amt-kartendaten .field--name-field-ar-verlag { color: var(--bs-secondary-color); }
+.amt-kartendaten .field__item, .amt-merkmale .field__item { display: inline; }
+.amt-archiv .field__item + .field__item::before { content: ' · '; }
+.amt-kartenfuss { margin-block-start: auto; }
+.amt-katalog .pagination {
+  --bs-pagination-active-bg: var(--amt-action);
+  --bs-pagination-active-border-color: var(--amt-action);
+  --bs-pagination-color: var(--amt-action);
+  flex-wrap: wrap;
+  row-gap: .5rem;
+}
+.amt-katalog .page-link { min-width: 2.75rem; min-height: 2.75rem; text-align: center; }
+.amt-merkmale { grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.amt-merkmale :is(.field__label, dt) { color: var(--amt-blue); font-weight: 600; }
+.amt-merkmale .field--name-field-ar-beschreibung { grid-column: 1 / -1; }
+.amt-exemplare { gap: .5rem; border-bottom: 0; }
+.amt-exemplare a { min-width: 2.75rem; justify-content: center; background: var(--amt-pale); }
+.amt-exemplar { margin-bottom: 2rem; }
+.amt-exemplar .amt-archiv-links { padding-inline: 1rem; background: var(--amt-pale); }
+.amt-seite { display: grid; align-items: start; gap: var(--raum); margin-block: 1rem 2rem; }
+.amt-original { display: grid; gap: .65rem; justify-items: start; max-width: 54rem; }
+.amt-original img { max-height: 78vh; object-fit: contain; width: auto; }
+.amt-lesung { border-inline-start: .2rem solid var(--amt-rule); padding-inline: var(--raum); }
+.amt-wortlaut { white-space: pre-wrap; line-height: 1.65; }
+.amt-archiv :is([id], a, input, button, select) { scroll-margin-block: 6rem 2rem; }
+.amt-archiv :is(a, input, button, select, [tabindex]):focus-visible,
+.amt-archiv :is(.amt-karte, .amt-exemplar, .amt-seite):target {
+  outline: 3px solid #355b82;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+@media (min-width: 48rem) {
+  .amt-katalog .form--inline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 62rem) {
+  .amt-katalog .form--inline { grid-template-columns: 2fr 1fr 1.2fr 1.2fr; }
+  .amt-katalog .form-actions { grid-column: 1 / -1; }
+  .amt-seite:has(.amt-lesung) { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+}
+
+/* Die geöffnete Drupal-Werkzeugleiste verkleinert die nutzbare Breite. */
+.amt-main:has(.amt-archiv) { padding-block-start: 1rem; }
+.amt-main:has(.amt-archiv) .breadcrumb { margin-block-end: .5rem; }
+.amt-katalog .form--inline .form-actions > * { margin-block: 0; }
+.amt-katalog .form--inline .form-item { float: none; }
+.amt-archiv [data-contextual-id] { scroll-margin-top: 6rem; }
+@media (max-width: 47.99rem) {
+  .amt-archiv-links { gap: .25rem 1rem; }
+  .amt-archiv-links strong { flex-basis: 100%; }
+  .amt-katalog .form--inline { gap: .5rem; }
+  .amt-katalog .form-actions :is(button,input) { padding-inline: .75rem; }
+  .amt-katalog .form--inline :is(input, select) { min-width: 0; }
+}

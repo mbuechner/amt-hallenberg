@@ -1,0 +1,25 @@
+amt_archiv.werke:
+  path: '/archiv/werke'
+  defaults:
+    _controller: '\Drupal\amt_archiv\Controller\LesesaalController::works'
+  requirements:
+    _custom_access: '\Drupal\amt_archiv\Controller\LesesaalController::access'
+  options:
+    no_cache: true
+amt_archiv.werk:
+  path: '/archiv/werk/{nr}'
+  defaults:
+    _controller: '\Drupal\amt_archiv\Controller\LesesaalController::work'
+  requirements:
+    nr: '\d+'
+    _custom_access: '\Drupal\amt_archiv\Controller\LesesaalController::access'
+  options:
+    no_cache: true
+amt_archiv.lesungen:
+  path: '/archiv/lesungen'
+  defaults:
+    _controller: '\Drupal\amt_archiv\Controller\LesesaalController::readings'
+  requirements:
+    _custom_access: '\Drupal\amt_archiv\Controller\LesesaalController::access'
+  options:
+    no_cache: true

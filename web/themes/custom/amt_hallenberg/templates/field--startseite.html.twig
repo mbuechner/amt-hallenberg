@@ -1,0 +1,21 @@
+<div{{ attributes.addClass('amt-start') }}>
+  <div class="row align-items-center g-4 gx-lg-5 pb-4 pb-lg-5">
+    <div class="{{ map ? 'col-lg-7' }} amt-intro">
+      <h1>{{ title }}</h1>
+      {{ intro }}
+    </div>
+    {% if map %}<div class="col-lg-5">{{ map }}</div>{% endif %}
+  </div>
+  {{ focus }}
+  {% if teasers %}
+    <section class="amt-teasers my-4 my-lg-5">
+      <h2 class="visually-hidden">{{ 'Weitere Themen'|t }}</h2>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4 gx-xxl-5">
+        {% for teaser in teasers %}
+          <div><div class="border-top pt-3">{{ teaser }}</div></div>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+  {{ link('Alle Beiträge'|t, 'internal:/sitemap', {class: ['amt-more']}) }}
+</div>

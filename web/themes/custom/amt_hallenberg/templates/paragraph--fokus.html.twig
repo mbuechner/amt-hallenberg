@@ -1,0 +1,11 @@
+<section{{ attributes.addClass('amt-fokus', 'border-top', 'pt-4', 'pt-lg-5') }}>
+  <div class="row gx-lg-5">
+    {% if content.field_bild %}
+      <div class="col-lg-5 amt-painting mb-4 mb-lg-0">{{ content.field_bild }}</div>
+    {% endif %}
+    <p class="amt-kicker mb-2{% if content.field_bild %} order-lg-first offset-lg-5 col-lg-7{% endif %}">{{ 'Im Fokus'|t }}</p>
+    <div class="col-lg">
+      {{ content|without('field_bild') }}
+    </div>
+  </div>
+</section>

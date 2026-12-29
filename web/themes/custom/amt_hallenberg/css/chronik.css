@@ -1,0 +1,92 @@
+.kb { margin-bottom: 2rem; }
+.kb [hidden] { display: none !important; }
+.kb-intro, .kb-columns { display: grid; grid-template-columns: minmax(0,1.26fr) minmax(0,1fr); align-items: center; column-gap: 5%; }
+.kb-intro { margin-bottom: 2rem; }
+.amt-main .kb-intro h1 { font-size: clamp(2.35rem,4.35vw,3.55rem); margin: .6rem 0 1rem; }
+.kb-intro .amt-author { font: 600 .82rem/1.5 system-ui,sans-serif; text-transform: uppercase; letter-spacing: .12em; }
+.kb-intro figure { margin: 0; }
+.kb-intro img { display: block; width: 100%; height: auto; outline: 1px solid #96876d; outline-offset: 3px; }
+.kb-intro figcaption { margin-top: .75rem; text-align: right; font-size: 1rem; }
+.kb-actions, .kb-heading, .kb-tabs, .kb form, .kb-tools, .kb-zoom, .kb-foot { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.kb-actions { gap: 1.25rem; margin-bottom: .85rem; }
+.kb small, .kb-note, .kb-examples { color: var(--bs-secondary-color); font-size: 1rem; }
+.kb button, .kb input { border: 1px solid var(--amt-rule); border-radius: .25rem; background: white; color: var(--amt-action); padding: .5rem .85rem; min-height: 44px; }
+.kb button:hover { text-decoration: underline; text-underline-offset: .2em; }
+.kb-search { background: var(--amt-pale); padding: clamp(1rem,2.4vw,2rem); }
+.kb-tabs { gap: 0 1.5rem; border-bottom: 1px solid var(--amt-rule); margin-bottom: 1rem; }
+.kb-tabs button, .kb-examples button { background: none; border: 0; border-radius: 0; padding-inline: 0; }
+.kb-tabs button { border-bottom: 3px solid transparent; }
+.kb-tabs [aria-pressed=true] { border-bottom-color: var(--amt-blue); font-weight: 700; }
+.kb-search input { flex: 1; min-width: 0; width: 100%; border-color: #748497; color: inherit; }
+.kb-search form { flex-wrap: nowrap; }
+.kb-examples { margin-top: .5rem; }
+.kb-examples button { margin-left: .7rem; text-decoration: underline; text-underline-offset: .2em; }
+.kb-count:not(:empty) { font-weight: 600; margin-block: 1rem .5rem; }
+.kb-results { max-height: min(28rem,55vh); overflow: auto; }
+.kb-results article { padding: .65rem .25rem; border-top: 1px solid var(--amt-rule); }
+.kb-results a { display: inline-block; padding: .35rem .5rem; min-width: 2.45rem; font-weight: 600; }
+.kb-results article > a { padding-inline: 0; }
+.kb-results p { margin: 0; font-size: 1.05rem; }
+.kb mark { background: #ffe599; padding: 0; }
+.kb #inhalt { padding-top: 2.2rem; }
+.kb #inhalt h2 { font-size: 1.8rem; margin: 0; }
+.kb-heading { justify-content: space-between; }
+.kb-columns { grid-template-columns: repeat(2, minmax(0,1fr)); align-items: start; margin: 1rem 0 1.8rem; }
+.kb-entry { border-top: 1px solid var(--amt-rule); padding: .75rem 0; }
+.kb-entry a { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; text-decoration: none; }
+.kb-entry > a { color: var(--amt-blue); font-weight: 600; }
+.kb-entry a span { white-space: nowrap; color: var(--bs-secondary-color); font-size: 1rem; font-weight: 400; }
+.kb-entry details { color: var(--amt-action); font-size: 1rem; margin-top: .25rem; }
+.kb-entry details a { padding: .5rem 0 .4rem 1rem; }
+.kb-entry a:hover, .kb-entry summary:hover { text-decoration: underline; }
+html:has(.kb-reader[open]) { overflow: hidden; }
+.kb-reader { width: min(96vw, 85rem); height: 95dvh; max-height: none; max-width: none; padding: 0; border: 0; margin: auto; background: #dce1e6; color: var(--amt-blue); }
+.kb-reader[open] { display: flex; flex-direction: column; }
+.kb-reader::backdrop { background: #0c1929bf; }
+.kb:fullscreen .kb-reader { width: 100%; height: 100%; }
+.kb-tools, .kb-foot { background: var(--amt-blue); padding: .55rem .85rem; color: white; gap: .55rem; }
+.kb-tools button, .kb-foot button { min-width: 44px; color: white; border-color: #91a1b2; background: transparent; padding: .35rem .65rem; }
+.kb-tools button[aria-pressed=true], .kb-tools button:hover, .kb-foot button:hover { background: var(--amt-action); }
+.kb-tools button:disabled { opacity: .5; }
+.kb-tools form, .kb-zoom { gap: .3rem; }
+.kb-tools input { width: 4.5rem; padding: .25rem; text-align: center; }
+.kb-tools [data-act=close], .kb-direct { margin-left: auto; }
+.kb-foot { color: var(--amt-blue); background: #faf9f6; font-size: 1rem; }
+.kb-foot button { color: inherit; }
+.kb-foot button:hover { color: white; }
+.kb-window { overflow: auto; min-height: 0; flex: 1; overscroll-behavior: contain; }
+.kb-paper { margin-inline: auto; position: relative; }
+.kb-paper canvas { display: block; width: 100%; height: auto; background: white; }
+.kb-links a { position: absolute; }
+.kb-links a:hover, .kb-links a:focus-visible { background: #ffce4d70; outline: 1px solid var(--amt-action); }
+.kb-text { max-width: 70ch; background: white; color: #242d38; line-height: 1.75; padding: clamp(1rem,4vw,3rem); margin: auto; white-space: pre-line; }
+.kb-reader .kb-tools :focus-visible { outline-color: white; }
+@media (max-width: 991.98px) {
+  .kb-intro, .kb-columns { grid-template-columns: minmax(0,1fr); }
+  .kb-intro figure { margin-top: 1.5rem; }
+  .kb-intro img { aspect-ratio: 2.7; object-fit: cover; }
+  .kb-reader { width: 100%; height: 100dvh; }
+  .kb-tools, .kb-foot { font-size: 1rem; padding: .4rem; gap: .4rem; }
+  .kb-tools form { margin-right: auto; }
+  .kb-tools [data-act=close] { order: 0; }
+  .kb-zoom, .kb-tools [data-act=text], .kb-tools [data-act=full] { order: 1; }
+  .kb-foot span { width: 100%; }
+  .kb-direct { margin-left: 0; margin-right: auto; }
+}
+@media (max-width: 575.98px) {
+  .kb-search { padding: .8rem; }
+  .kb-tabs { gap: 0 .8rem; font-size: 1rem; }
+  .kb-search form { gap: .4rem; }
+  .kb-search input, .kb-search button.amt-read { padding: .55rem; font-size: 1rem; }
+  .kb-intro .kb-actions { gap: .85rem; }
+  .kb-tools button, .kb-foot button { padding: .25rem .4rem; }
+  .kb-tools form, .kb-zoom { gap: .18rem; }
+  .kb-tools input { width: 3.25rem; }
+}
+.kb-window { scrollbar-gutter: stable; }
+.kb-text { overflow-wrap: anywhere; }
+.kb-reader input[type=number] { appearance: textfield; }
+.kb-reader input[type=number]::-webkit-inner-spin-button { appearance: none; }
+@media (max-width: 575.98px) {
+  .kb-window { scrollbar-gutter: auto; }
+}

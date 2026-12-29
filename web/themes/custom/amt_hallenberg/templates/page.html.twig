@@ -1,0 +1,63 @@
+{% set navigation = page.nav_main|render %}
+{% set additional = page.nav_additional|render %}
+{% if amt_links.search %}
+  {% set search %}{% include '@amt_hallenberg/search-box.html.twig' with {url: amt_links.search.toString} %}{% endset %}
+{% endif %}
+{% set account = amt_account|render %}
+{% set has_menu = navigation|trim or additional|trim or account|trim or search|trim %}
+<header class="amt-masthead">
+  {{ page.header }}
+  <div class="navbar navbar-dark amt-bar">
+    <div id="amt-navbar" class="{{ b5_top_container }} amt-bar-inner dropdown position-static">
+      {{ page.nav_branding }}
+      {% if has_menu %}
+        <button type="button" id="amt-menu-toggle" class="navbar-toggler dropdown-toggle amt-menu-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-label="{{ 'Menü'|t }}" aria-controls="amt-menu" aria-expanded="false">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span><span class="amt-menu-label">{{ 'Menü'|t }}</span>
+        </button>
+        <div id="amt-menu" class="dropdown-menu w-100 amt-mega-menu" aria-labelledby="amt-menu-toggle">
+          <div class="{{ b5_top_container }} amt-menu-inner">
+            {% if search|trim %}
+              {{ attach_library('amt_hallenberg/menu_search') }}
+              <div class="amt-menu-search">{{ search }}</div>
+            {% endif %}
+            {{ navigation }}
+            {% if additional|trim or account|trim %}
+              <div class="amt-menu-tools">{{ additional }}{{ account }}</div>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</header>
+
+<main id="main-content" tabindex="-1" class="{{ b5_top_container }} amt-main">
+  {{ page.breadcrumb }}
+  {% if book_pdf %}
+    {% include '@amt_hallenberg/chronik.html.twig' %}
+  {% elseif book_related %}
+    <p class="amt-related"><a href="{{ book_url }}{% if book_related == 44 %}#seite-44{% endif %}">{{ book_related == 44 ? 'Bei Köbrich lesen · Schlösser und Burgen, S. 44' : 'Zur Köbrich-Chronik mit Namens- und Ortsregister' }}</a></p>
+  {% endif %}
+  <div class="row gy-4 gx-xl-4">
+    <div class="{{ page.sidebar_first and page.sidebar_second ? 'col-lg-6' : (page.sidebar_first or page.sidebar_second ? 'col-lg-9' : 'col-12') }}{{ page.sidebar_first ? ' order-lg-2' }}">
+      {{ page.content }}
+    </div>
+    {% if page.sidebar_first %}<aside class="col-lg-3 order-lg-1">{{ page.sidebar_first }}</aside>{% endif %}
+    {% if page.sidebar_second %}<aside class="col-lg-3 order-lg-3">{{ page.sidebar_second }}</aside>{% endif %}
+  </div>
+</main>
+<footer class="amt-footer mt-auto">
+  <div class="{{ b5_top_container }}">
+    <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+      <a class="fs-5 fw-medium text-decoration-none" href="{{ path('<front>') }}" rel="home">{{ amt_site_name }}</a>
+      {% if amt_links %}
+        <nav class="d-flex flex-wrap column-gap-4 row-gap-2" aria-label="{{ 'Fußnavigation'|t }}">
+          {% if amt_links.search %}{{ link('Suche'|t, amt_links.search) }}{% endif %}
+          {% if amt_links.sitemap %}{{ link('Sitemap'|t, amt_links.sitemap) }}{% endif %}
+          {% if amt_links.imprint %}{{ link('Impressum & Kontakt'|t, amt_links.imprint) }}{% endif %}
+        </nav>
+      {% endif %}
+    </div>
+    {{ page.footer }}
+  </div>
+</footer>

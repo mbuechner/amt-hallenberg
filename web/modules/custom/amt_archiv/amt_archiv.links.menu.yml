@@ -1,0 +1,10 @@
+amt_archiv.objekte:
+  title: 'Sammlungsobjekte'
+  route_name: view.archiv_objekte.page_1
+  menu_name: account
+  weight: -10
+amt_archiv.verwaltung:
+  title: 'Archiv und Quellen'
+  route_name: view.archiv_objekte.page_1
+  parent: system.admin_content
+  weight: 20

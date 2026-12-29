@@ -1,0 +1,41 @@
+{{ attach_library('amt_hallenberg/comments') }}
+{% set classes = [
+  'comment', 'js-comment', 'amt-comment',
+  parent_comment ? 'amt-comment--reply',
+  status != 'published' ? status,
+  comment.owner.anonymous ? 'by-anonymous',
+  author_id and author_id == commented_entity.getOwnerId() ? 'by-' ~ commented_entity.getEntityTypeId() ~ '-author',
+] %}
+<article{{ attributes.addClass(classes) }}>
+  <header class="amt-comment__meta">
+    {% if submitted %}
+      {% if not comment.owner.anonymous %}{{ user_picture }}{% endif %}
+      {% set author_tag = title ? 'span' : 'h3' %}
+      <{{ author_tag }} class="amt-comment__author">{{ created ? author : submitted }}</{{ author_tag }}>
+      {% if created %}
+        <time class="amt-comment__date" datetime="{{ comment.getCreatedTime()|date('c') }}">{{ created }}</time>
+      {% endif %}
+    {% endif %}
+    {% if status == 'unpublished' %}
+      <span class="amt-comment__status">{{ 'Wartet auf Freigabe'|t }}</span>
+    {% elseif status == 'preview' %}
+      <span class="amt-comment__status">{{ 'Vorschau'|t }}</span>
+    {% endif %}
+    <mark class="hidden" data-comment-timestamp="{{ new_indicator_timestamp }}"></mark>
+  </header>
+  {% if amt_parent_link %}
+    <p class="amt-comment__parent">{{ 'Antwort an'|t }} {{ amt_parent_link }}</p>
+  {% endif %}
+  {{ title_prefix }}
+  {% if title %}
+    <h3{{ title_attributes.addClass('amt-comment__title') }}>{{ status == 'preview' ? comment.getSubject() : title }}</h3>
+  {% endif %}
+  {{ title_suffix }}
+  <div{{ content_attributes.addClass('amt-comment__body') }}>{{ content|without('links') }}</div>
+  {% if status != 'preview' %}
+    <footer class="amt-comment__actions">
+      {{ content.links }}
+      <span class="amt-comment__permalink">{{ permalink }}</span>
+    </footer>
+  {% endif %}
+</article>

@@ -1,0 +1,9 @@
+<figure{{ attributes.addClass('paragraph', 'paragraph--type--bildverwendung', 'amt-figure') }}>
+  {{ content.field_medium }}
+  {% set caption = content.field_bildlegende|render %}
+  {% set credit = content.field_quelle|render %}
+  {% if caption|trim or credit|trim or amt_work_title %}
+    <figcaption{% if amt_work_title %} class="amt-work-caption"{% endif %}>{% if amt_work_title %}{{ amt_work_title }}{% if caption|trim %} · {% endif %}{% endif %}{{ caption }}{{ credit }}</figcaption>
+  {% endif %}
+  {{ content|without('field_medium', 'field_bildlegende', 'field_quelle') }}
+</figure>
