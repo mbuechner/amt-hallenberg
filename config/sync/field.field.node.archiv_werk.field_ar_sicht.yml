@@ -1,0 +1,23 @@
+uuid: 60042480-cc22-4453-b7e6-bb43e8550bdd
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_sicht
+    - node.type.archiv_werk
+  module:
+    - options
+id: node.archiv_werk.field_ar_sicht
+field_name: field_ar_sicht
+entity_type: node
+bundle: archiv_werk
+label: 'Geplante Sichtbarkeit'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: privat
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,13 @@
+uuid: 8be6de38-d729-4aa3-bef2-90d73e06195f
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: sOb26JSy3fGpWkvR0WYN6_hMqj_6d1rvbvrkzp1yya0
+id: node_make_sticky_action
+label: 'Inhalt anpinnen (oben in Listen)'
+type: node
+plugin: node_make_sticky_action
+configuration: {  }

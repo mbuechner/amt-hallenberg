@@ -1,0 +1,21 @@
+uuid: ee20dfee-1dfb-4857-8f91-c1314ec3d57a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_titel
+    - paragraphs.paragraphs_type.galerie
+_core:
+  default_config_hash: C4aGYop2Pxn3AURUtckKO-5Fe92HfWMiOY59ykqrh-g
+id: paragraph.galerie.field_titel
+field_name: field_titel
+entity_type: paragraph
+bundle: galerie
+label: Überschrift
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,20 @@
+uuid: 2ad87e96-76de-48d2-b70f-ed06cae83fdf
+langcode: de
+status: true
+dependencies:
+  module:
+    - media
+    - taxonomy
+id: media.field_ar_seite
+field_name: field_ar_seite
+entity_type: media
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

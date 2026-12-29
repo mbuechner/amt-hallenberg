@@ -1,0 +1,22 @@
+uuid: 3f8182e7-9e65-408b-b127-0169a4eda16f
+langcode: de
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - amt_hallenberg
+_core:
+  default_config_hash: XPuhOCjxLutSS3OM_bSsOSCmQoHI_U6NliF2ML0OeQQ
+id: amt_hallenberg_messages
+theme: amt_hallenberg
+region: content
+weight: -10
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: Status-Nachrichten
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -1,0 +1,22 @@
+uuid: d3d08aae-9207-4cc0-a414-0200cbc31a2e
+langcode: de
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.archiv_item_type
+id: taxonomy_term.archiv_item_type.status
+field_name: status
+entity_type: taxonomy_term
+bundle: archiv_item_type
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

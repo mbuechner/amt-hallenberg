@@ -1,0 +1,20 @@
+uuid: 1f994ae3-4e62-4e7a-afe5-a3ec1e69b1a0
+langcode: de
+status: true
+dependencies:
+  theme:
+    - amt_hallenberg
+_core:
+  default_config_hash: uwgF_1fPAl002f85RCkjME7wfoCwDwGKLJlk6uetBCY
+id: amt_hallenberg_page_title
+theme: amt_hallenberg
+region: content
+weight: -9
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: Seitentitel
+  label_display: '0'
+  provider: core
+visibility: {  }

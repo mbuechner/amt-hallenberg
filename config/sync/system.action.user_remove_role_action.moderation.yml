@@ -1,0 +1,14 @@
+uuid: 86f2c7b4-4bc5-4c7d-9486-1495751e6d1d
+langcode: de
+status: true
+dependencies:
+  config:
+    - user.role.moderation
+  module:
+    - user
+id: user_remove_role_action.moderation
+label: 'Den ausgewählten Benutzern die Rolle Moderation entziehen'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: moderation

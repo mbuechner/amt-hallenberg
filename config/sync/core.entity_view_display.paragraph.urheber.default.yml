@@ -1,0 +1,45 @@
+uuid: 4baeabc3-c4b0-4068-b168-2fbc928a9320
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.urheber.field_nachname
+    - field.field.paragraph.urheber.field_rolle
+    - field.field.paragraph.urheber.field_vorname
+    - paragraphs.paragraphs_type.urheber
+  module:
+    - options
+_core:
+  default_config_hash: sGDpIXggXsQ2a3PaaW47jnkSCpYfhWf_Z3iEZLRfrjw
+id: paragraph.urheber.default
+targetEntityType: paragraph
+bundle: urheber
+mode: default
+content:
+  field_nachname:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_rolle:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_vorname:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  status: true
+  uid: true

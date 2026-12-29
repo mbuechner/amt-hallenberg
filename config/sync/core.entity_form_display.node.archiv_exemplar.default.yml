@@ -1,0 +1,211 @@
+uuid: b0d4486f-37d5-4d9e-9a34-3a1cee09005e
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.node.archiv_exemplar.field_ar_ausgabe
+    - field.field.node.archiv_exemplar.field_ar_detail
+    - field.field.node.archiv_exemplar.field_ar_exid
+    - field.field.node.archiv_exemplar.field_ar_handschrift
+    - field.field.node.archiv_exemplar.field_ar_herkunft
+    - field.field.node.archiv_exemplar.field_ar_hinten
+    - field.field.node.archiv_exemplar.field_ar_karte
+    - field.field.node.archiv_exemplar.field_ar_katalog
+    - field.field.node.archiv_exemplar.field_ar_mehrfach
+    - field.field.node.archiv_exemplar.field_ar_pdf
+    - field.field.node.archiv_exemplar.field_ar_pdfdownload
+    - field.field.node.archiv_exemplar.field_ar_pdfsicht
+    - field.field.node.archiv_exemplar.field_ar_position
+    - field.field.node.archiv_exemplar.field_ar_seitenbeleg
+    - field.field.node.archiv_exemplar.field_ar_sicht
+    - field.field.node.archiv_exemplar.field_ar_signatur
+    - field.field.node.archiv_exemplar.field_ar_standort
+    - field.field.node.archiv_exemplar.field_ar_stempel
+    - field.field.node.archiv_exemplar.field_ar_versand
+    - field.field.node.archiv_exemplar.field_ar_vorne
+    - field.field.node.archiv_exemplar.field_ar_zugang
+    - field.field.node.archiv_exemplar.field_ar_zustand
+    - node.type.archiv_exemplar
+  module:
+    - file
+    - path
+id: node.archiv_exemplar.default
+targetEntityType: node
+bundle: archiv_exemplar
+mode: default
+content:
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_ausgabe:
+    type: entity_reference_autocomplete
+    weight: 2
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_handschrift:
+    type: string_textarea
+    weight: 9
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_herkunft:
+    type: string_textarea
+    weight: 6
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_karte:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_katalog:
+    type: string_textarea
+    weight: 10
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_pdf:
+    type: file_generic
+    weight: 11
+    region: content
+    settings:
+      progress_indicator: throbber
+    third_party_settings: {  }
+  field_ar_pdfdownload:
+    type: boolean_checkbox
+    weight: 14
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_ar_pdfsicht:
+    type: options_select
+    weight: 13
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_sicht:
+    type: options_select
+    weight: 12
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_signatur:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_standort:
+    type: string_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_stempel:
+    type: string_textarea
+    weight: 7
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_versand:
+    type: string_textarea
+    weight: 8
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_zustand:
+    type: string_textarea
+    weight: 5
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  field_ar_detail: true
+  field_ar_exid: true
+  field_ar_hinten: true
+  field_ar_mehrfach: true
+  field_ar_position: true
+  field_ar_seitenbeleg: true
+  field_ar_vorne: true
+  field_ar_zugang: true
+  promote: true
+  sticky: true

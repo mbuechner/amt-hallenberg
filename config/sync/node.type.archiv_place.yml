@@ -1,0 +1,11 @@
+uuid: 858aadf5-cc81-488f-948e-c0a0ace64a99
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Ort'
+type: archiv_place
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

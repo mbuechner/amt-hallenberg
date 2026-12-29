@@ -1,0 +1,25 @@
+uuid: 828c7c0e-8b86-4b75-8e87-5e605346abe4
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_ebene
+    - paragraphs.paragraphs_type.akkordeon
+  module:
+    - options
+_core:
+  default_config_hash: jB3tkiy9hU_lb4Hooau-iNgsayxx_ALM7kbDnLwlOnc
+id: paragraph.akkordeon.field_ebene
+field_name: field_ebene
+entity_type: paragraph
+bundle: akkordeon
+label: Überschriftenebene
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: h2
+default_value_callback: ''
+settings: {  }
+field_type: list_string

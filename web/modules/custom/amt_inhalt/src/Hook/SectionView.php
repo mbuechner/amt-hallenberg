@@ -98,7 +98,7 @@ final class SectionView {
 
     if ($section->bundle() === 'text' && isset($build['field_bild'], $build['field_text'])) {
       $use = $section->get('field_bild')->entity;
-      if ($use && in_array($use->get('field_bildposition')->value, ['above', 'left', 'right'], TRUE)) {
+      if ($use instanceof ParagraphInterface && in_array($use->get('field_bildposition')->value, ['above', 'left', 'right'], TRUE)) {
         $build['field_bild']['#weight'] = $build['field_text']['#weight'] - 1;
       }
       if ($use) {
@@ -112,12 +112,12 @@ final class SectionView {
     $medium = $section->get('field_medium')->entity;
     $image = $section->bundle() === 'bildverwendung';
     $sourceField = $image ? 'field_media_image' : 'field_media_document';
-    if (!$medium || !$medium->hasField($sourceField)) {
+    if (!$medium instanceof \Drupal\media\MediaInterface || !$medium->hasField($sourceField)) {
       return;
     }
     $source = $medium->get($sourceField);
     $file = $source->entity;
-    if (!$file) {
+    if (!$file instanceof \Drupal\file\FileInterface) {
       return;
     }
     $access = $medium->access('view', NULL, TRUE)
@@ -144,6 +144,9 @@ final class SectionView {
         '#width' => $source->width, '#height' => $source->height,
         '#attributes' => ['loading' => 'lazy']];
       $link = $section->get('field_linkziel')->first();
+      if ($link && !$link instanceof \Drupal\link\LinkItemInterface) {
+        return;
+      }
       $build['field_medium'][0] = ($link || $section->get('field_grossansicht')->value)
         ? ['#type' => 'link', '#url' => $link ? $link->getUrl() : $url, '#title' => $photo]
         : $photo;

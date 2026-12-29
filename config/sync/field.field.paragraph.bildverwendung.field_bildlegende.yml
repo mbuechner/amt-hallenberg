@@ -1,0 +1,24 @@
+uuid: 8f14d798-8a14-490e-b175-f2992e622882
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bildlegende
+    - paragraphs.paragraphs_type.bildverwendung
+  module:
+    - text
+_core:
+  default_config_hash: icIG-4diQkBsjDKXCWuZjMSpdVHUyIgfz2A0n7Kkrx8
+id: paragraph.bildverwendung.field_bildlegende
+field_name: field_bildlegende
+entity_type: paragraph
+bundle: bildverwendung
+label: Bildlegende
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

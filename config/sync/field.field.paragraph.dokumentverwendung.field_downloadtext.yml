@@ -1,0 +1,21 @@
+uuid: 1ed05168-7f16-4436-bcb1-f8e8998e23a2
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_downloadtext
+    - paragraphs.paragraphs_type.dokumentverwendung
+_core:
+  default_config_hash: O_JEZKn9uRaqX1IMRi_eWZya33SU0QbjhliIAbTGDto
+id: paragraph.dokumentverwendung.field_downloadtext
+field_name: field_downloadtext
+entity_type: paragraph
+bundle: dokumentverwendung
+label: Downloadbeschriftung
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

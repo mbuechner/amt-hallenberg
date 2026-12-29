@@ -1,0 +1,44 @@
+uuid: 0e290d9f-6748-497c-aab7-aca1f5a55cb9
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_abschnitte
+    - node.type.page
+    - paragraphs.paragraphs_type.akkordeon
+    - paragraphs.paragraphs_type.downloadliste
+    - paragraphs.paragraphs_type.funktion
+    - paragraphs.paragraphs_type.galerie
+    - paragraphs.paragraphs_type.tabelle
+    - paragraphs.paragraphs_type.text
+    - paragraphs.paragraphs_type.ueberschrift
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: xgKFECO0R8p-7iBh3XcaZnDw3uRzCrCWdGg4Or9cOnA
+id: node.page.field_abschnitte
+field_name: field_abschnitte
+entity_type: node
+bundle: page
+label: Abschnitte
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      text: text
+      ueberschrift: ueberschrift
+      galerie: galerie
+      downloadliste: downloadliste
+      tabelle: tabelle
+      akkordeon: akkordeon
+      funktion: funktion
+    sort:
+      field: _none
+    auto_create: false
+    negate: 0
+field_type: entity_reference_revisions

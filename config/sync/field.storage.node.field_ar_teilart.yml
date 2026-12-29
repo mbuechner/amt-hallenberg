@@ -1,0 +1,63 @@
+uuid: dbff948f-70f8-40fa-9980-303df477c211
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_ar_teilart
+field_name: field_ar_teilart
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: vorne
+      label: Vorderseite
+    -
+      value: hinten
+      label: Rückseite
+    -
+      value: einband
+      label: Einband
+    -
+      value: umschlag
+      label: Umschlag
+    -
+      value: titel
+      label: Titelblatt
+    -
+      value: vorwort
+      label: Vorwort
+    -
+      value: verzeichnis
+      label: Inhaltsverzeichnis
+    -
+      value: seite
+      label: Seite
+    -
+      value: blatt
+      label: Blatt
+    -
+      value: beilage
+      label: Beilage
+    -
+      value: karte
+      label: Faltkarte
+    -
+      value: deckel
+      label: Rückdeckel
+    -
+      value: detail
+      label: Detail
+    -
+      value: sonstiges
+      label: Sonstiges
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

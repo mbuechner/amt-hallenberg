@@ -1,0 +1,27 @@
+uuid: f3bf1935-a7a6-4150-b143-9595d19e544d
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_pdf
+    - node.type.archiv_exemplar
+  module:
+    - file
+id: node.archiv_exemplar.field_ar_pdf
+field_name: field_ar_pdf
+entity_type: node
+bundle: archiv_exemplar
+label: 'Gesamt-PDF des Exemplars'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: 'archiv/werke/[date:custom:Y-m]'
+  file_extensions: pdf
+  max_filesize: ''
+  description_field: false
+field_type: file

@@ -1,0 +1,25 @@
+uuid: 4d0e8330-0a46-46c2-9526-da6477aa66a7
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_kopfspalte
+    - paragraphs.paragraphs_type.tabelle
+_core:
+  default_config_hash: P8wkIxa4oOzaEOHw2-_W3uWNeEab1ajerCFmOJflbJc
+id: paragraph.tabelle.field_kopfspalte
+field_name: field_kopfspalte
+entity_type: paragraph
+bundle: tabelle
+label: 'Erste Spalte als Kopfspalte'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Ja
+  off_label: Nein
+field_type: boolean

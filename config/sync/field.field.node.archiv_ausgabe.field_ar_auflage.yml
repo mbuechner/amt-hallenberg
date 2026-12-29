@@ -1,0 +1,19 @@
+uuid: d3d6cc0c-1477-4c1e-8e00-4def67f09a55
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_auflage
+    - node.type.archiv_ausgabe
+id: node.archiv_ausgabe.field_ar_auflage
+field_name: field_ar_auflage
+entity_type: node
+bundle: archiv_ausgabe
+label: Auflage
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

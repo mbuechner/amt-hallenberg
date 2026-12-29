@@ -1,0 +1,23 @@
+uuid: 9d1322e4-78c6-4deb-aba7-a473fcb6773a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_sperre
+    - node.type.archiv_publisher
+id: node.archiv_publisher.field_ar_sperre
+field_name: field_ar_sperre
+entity_type: node
+bundle: archiv_publisher
+label: Prüfsperre
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

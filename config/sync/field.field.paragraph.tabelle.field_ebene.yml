@@ -1,0 +1,25 @@
+uuid: 5f794dbc-35e0-45c8-aff4-59386acda4fd
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_ebene
+    - paragraphs.paragraphs_type.tabelle
+  module:
+    - options
+_core:
+  default_config_hash: cPLQLwKp963pWWdnxzYX2zxfde4wrRhqvrZcF3vlaDo
+id: paragraph.tabelle.field_ebene
+field_name: field_ebene
+entity_type: paragraph
+bundle: tabelle
+label: Überschriftenebene
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: h2
+default_value_callback: ''
+settings: {  }
+field_type: list_string

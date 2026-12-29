@@ -1,0 +1,25 @@
+uuid: 800a0476-d06b-4862-a235-d8ab2a1add5b
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_ebene
+    - paragraphs.paragraphs_type.downloadliste
+  module:
+    - options
+_core:
+  default_config_hash: cc3j8YG0LzAQhlYeeMtYHUnS3T3PzQ1GQxXWoda_fAY
+id: paragraph.downloadliste.field_ebene
+field_name: field_ebene
+entity_type: paragraph
+bundle: downloadliste
+label: Überschriftenebene
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: h2
+default_value_callback: ''
+settings: {  }
+field_type: list_string

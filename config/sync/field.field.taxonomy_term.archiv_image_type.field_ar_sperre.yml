@@ -1,0 +1,23 @@
+uuid: bf9ba78a-a0cb-48eb-8424-a97e565ea538
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_ar_sperre
+    - taxonomy.vocabulary.archiv_image_type
+id: taxonomy_term.archiv_image_type.field_ar_sperre
+field_name: field_ar_sperre
+entity_type: taxonomy_term
+bundle: archiv_image_type
+label: Prüfsperre
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

@@ -1,0 +1,24 @@
+uuid: eacc1f81-a3ae-4757-bae2-6339ead5b5e1
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_hinten
+    - media.type.archiv_image
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_hinten
+field_name: field_ar_hinten
+entity_type: node
+bundle: archiv_exemplar
+label: Rückseite
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      archiv_image: archiv_image
+field_type: entity_reference

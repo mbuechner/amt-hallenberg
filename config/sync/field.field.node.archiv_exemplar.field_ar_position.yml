@@ -1,0 +1,23 @@
+uuid: 96e60edf-f4d4-4de8-bda5-f67f993931f2
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_position
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_position
+field_name: field_ar_position
+entity_type: node
+bundle: archiv_exemplar
+label: 'Erste Bildposition'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

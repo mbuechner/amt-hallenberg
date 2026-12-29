@@ -1,0 +1,30 @@
+uuid: 8e7e6938-c389-4d57-84ae-a1c855dde3af
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_werk
+    - node.type.archiv_fundstelle
+    - node.type.archiv_item
+    - node.type.archiv_werk
+    - node.type.katalogpublikation
+    - node.type.literaturnachweis
+id: node.archiv_fundstelle.field_ar_werk
+field_name: field_ar_werk
+entity_type: node
+bundle: archiv_fundstelle
+label: Quelle
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_item: archiv_item
+      katalogpublikation: katalogpublikation
+      literaturnachweis: literaturnachweis
+      archiv_werk: archiv_werk
+field_type: entity_reference

@@ -1,0 +1,23 @@
+uuid: 85203919-bac7-4d68-8d17-5f17131cb49f
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_zugang
+    - node.type.archiv_person
+  module:
+    - options
+id: node.archiv_person.field_ar_zugang
+field_name: field_ar_zugang
+entity_type: node
+bundle: archiv_person
+label: Zugang
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: privat
+default_value_callback: ''
+settings: {  }
+field_type: list_string

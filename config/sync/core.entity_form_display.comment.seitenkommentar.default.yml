@@ -1,0 +1,43 @@
+uuid: 2718b036-fcb1-41e6-9ad1-4b1dbe0078bc
+langcode: de
+status: true
+dependencies:
+  config:
+    - comment.type.seitenkommentar
+    - field.field.comment.seitenkommentar.comment_body
+  module:
+    - text
+_core:
+  default_config_hash: lmJ1GTYJcAV-zL4OKHYq5SM51mY_llA2gWOs648oZE4
+id: comment.seitenkommentar.default
+targetEntityType: comment
+bundle: seitenkommentar
+mode: default
+content:
+  author:
+    weight: -2
+    region: content
+  comment_body:
+    type: text_textarea
+    weight: 11
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  subject:
+    type: string_textfield
+    weight: 10
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

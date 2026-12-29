@@ -1,0 +1,24 @@
+uuid: 11fba12d-63b3-4849-9fd0-09f361cce2b0
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_nachweis
+    - node.type.archiv_item
+    - node.type.archiv_person
+id: node.archiv_item.field_ar_nachweis
+field_name: field_ar_nachweis
+entity_type: node
+bundle: archiv_item
+label: Nachweis
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_person: archiv_person
+field_type: entity_reference

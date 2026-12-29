@@ -1,0 +1,22 @@
+uuid: ec43bd18-6b7e-4e77-b716-26ac204fcf54
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+_core:
+  default_config_hash: g7Ow3aEucLUKAk10UYe950qAbtqQhjgw664TRp9LIeI
+id: node.field_literaturkategorie
+field_name: field_literaturkategorie
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

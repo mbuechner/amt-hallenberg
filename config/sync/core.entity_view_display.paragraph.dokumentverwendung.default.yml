@@ -1,0 +1,44 @@
+uuid: fde88c4b-35cd-4b8d-b152-ef1896201a4b
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.dokumentverwendung.field_downloadtext
+    - field.field.paragraph.dokumentverwendung.field_medium
+    - field.field.paragraph.dokumentverwendung.field_quelle
+    - paragraphs.paragraphs_type.dokumentverwendung
+_core:
+  default_config_hash: fCbjgwTtbgm2HO0YCfNH-PEf7jHrgFmQJ4WvgO-9nNI
+id: paragraph.dokumentverwendung.default
+targetEntityType: paragraph
+bundle: dokumentverwendung
+mode: default
+content:
+  field_downloadtext:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_medium:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_quelle:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  created: true
+  status: true
+  uid: true

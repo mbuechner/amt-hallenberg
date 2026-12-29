@@ -1,0 +1,21 @@
+uuid: d2615bd2-f893-45d5-a409-05b412ed02b2
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_erscheinungsangabe
+    - node.type.literaturnachweis
+_core:
+  default_config_hash: 8jVuuxqhspN-s0UIOCS-EJPBVEwQkJM9ikx546Pfid4
+id: node.literaturnachweis.field_erscheinungsangabe
+field_name: field_erscheinungsangabe
+entity_type: node
+bundle: literaturnachweis
+label: Erscheinungsangabe
+description: 'Jahr oder Datumsangabe in der überlieferten Schreibweise.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

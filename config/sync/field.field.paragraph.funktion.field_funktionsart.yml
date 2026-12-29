@@ -1,0 +1,23 @@
+uuid: bd9421c5-7a2d-45cd-84d0-4cd19c181ef8
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_funktionsart
+    - paragraphs.paragraphs_type.funktion
+  module:
+    - options
+_core:
+  default_config_hash: Jz3I3McA-SVeijHwmVJ6e_OSnYIya1P7kBfZFRc7h8c
+id: paragraph.funktion.field_funktionsart
+field_name: field_funktionsart
+entity_type: paragraph
+bundle: funktion
+label: 'Art der Einbindung'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

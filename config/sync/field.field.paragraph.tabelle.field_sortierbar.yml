@@ -1,0 +1,25 @@
+uuid: 5a890427-ec39-4c67-8529-51e4c045e0c4
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sortierbar
+    - paragraphs.paragraphs_type.tabelle
+_core:
+  default_config_hash: KeSWWQgx4v0m6IXtA2LRXitRDNVSa6uvvMZZdnJSefs
+id: paragraph.tabelle.field_sortierbar
+field_name: field_sortierbar
+entity_type: paragraph
+bundle: tabelle
+label: 'Spalten sortierbar'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Ja
+  off_label: Nein
+field_type: boolean

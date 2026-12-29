@@ -1,0 +1,24 @@
+uuid: 91d04f18-4655-4cd0-890c-b2ffc0461daf
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_fassung
+    - node.type.archiv_digitalisat
+    - node.type.archiv_fundstelle
+id: node.archiv_fundstelle.field_ar_fassung
+field_name: field_ar_fassung
+entity_type: node
+bundle: archiv_fundstelle
+label: 'Digitale Darstellung'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_digitalisat: archiv_digitalisat
+field_type: entity_reference

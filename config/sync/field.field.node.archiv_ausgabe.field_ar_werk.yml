@@ -1,0 +1,30 @@
+uuid: 94fa63b9-3eb2-4f59-8756-742366011503
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_werk
+    - node.type.archiv_ausgabe
+    - node.type.archiv_item
+    - node.type.archiv_werk
+    - node.type.katalogpublikation
+    - node.type.literaturnachweis
+id: node.archiv_ausgabe.field_ar_werk
+field_name: field_ar_werk
+entity_type: node
+bundle: archiv_ausgabe
+label: Werk
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_item: archiv_item
+      katalogpublikation: katalogpublikation
+      literaturnachweis: literaturnachweis
+      archiv_werk: archiv_werk
+field_type: entity_reference

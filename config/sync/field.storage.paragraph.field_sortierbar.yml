@@ -1,0 +1,20 @@
+uuid: a093536a-6043-4b0a-a12f-c5b835e1d78f
+langcode: de
+status: true
+dependencies:
+  module:
+    - paragraphs
+_core:
+  default_config_hash: '-GlDJ4RlsvJNTB66Ix0Fbg1CN9iONESqVuD0RtofJSE'
+id: paragraph.field_sortierbar
+field_name: field_sortierbar
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,12 @@
+uuid: a302ae25-55d3-4c43-889b-6fee8bd0159d
+langcode: de
+status: true
+dependencies: {  }
+id: redaktion
+label: Kontakt
+recipients:
+  - redaktion@example.invalid
+reply: ''
+weight: 0
+message: ''
+redirect: /vielendank-kontakt

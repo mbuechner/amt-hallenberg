@@ -1,0 +1,11 @@
+uuid: 498e346b-7ea6-40d5-8180-c1409ded680f
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Dokument'
+type: archiv_page
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

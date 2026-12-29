@@ -1,0 +1,12 @@
+uuid: 871c23eb-8b0b-418e-a9c1-fd1344abfffd
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: eT4ywlcBSkEb7mSqJJfb5869IqDqwoUYBaHv0KFCoNY
+id: galerie
+label: Galerie
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

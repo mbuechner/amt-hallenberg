@@ -1,0 +1,13 @@
+uuid: ae621af6-18f1-41a8-a0b9-a38e40400f68
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: BtmBbdvpfjLqvIxbA2knnqz7d3pyVqJI9ualjsE_J90
+name: Katalogpublikation
+type: katalogpublikation
+description: 'Publikation aus dem historischen Katalog. Neue Einträge werden als Entwurf angelegt.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

@@ -1,0 +1,12 @@
+uuid: 16881e4b-1b63-40c7-bcbc-c1beb9051d19
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: yvOSFJ3F6j7XYIKMWDv607RXQnSlrHM0zSEP2MmMvAQ
+id: funktion
+label: Funktionseinbindung
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

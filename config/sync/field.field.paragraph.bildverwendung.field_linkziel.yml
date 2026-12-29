@@ -1,0 +1,25 @@
+uuid: ea243e72-d2a6-4434-9b29-1269775fd5e7
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_linkziel
+    - paragraphs.paragraphs_type.bildverwendung
+  module:
+    - link
+_core:
+  default_config_hash: hiKB2s4xWJnIQ7deW44RwzHSJbT4r5H-KMFm4bBKiqY
+id: paragraph.bildverwendung.field_linkziel
+field_name: field_linkziel
+entity_type: paragraph
+bundle: bildverwendung
+label: Linkziel
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 17
+field_type: link

@@ -1,0 +1,22 @@
+uuid: 13f60313-d7ad-4714-bb13-6de16acd8312
+langcode: de
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - paragraphs
+_core:
+  default_config_hash: 0JWGCIvvarqYjNizcIauv2E1NCyjNLcB3F-69P2hBzc
+id: paragraph.field_bilder
+field_name: field_bilder
+entity_type: paragraph
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

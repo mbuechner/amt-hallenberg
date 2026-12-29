@@ -1,0 +1,29 @@
+uuid: 6ecb17f0-d7c3-4fb5-a631-5c0dba9de2df
+langcode: de
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+_core:
+  default_config_hash: Rag8SlRUbvHP5yP5Iy2BJzabsdFOPnhMuxnz9ECTYU0
+id: paragraph.field_sortierrichtung
+field_name: field_sortierrichtung
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: ascending
+      label: Aufsteigend
+    -
+      value: descending
+      label: Absteigend
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

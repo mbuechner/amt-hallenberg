@@ -1,0 +1,13 @@
+uuid: cc93429c-eb4c-44ad-9644-333d5c180a38
+langcode: de
+status: true
+dependencies:
+  enforced:
+    module:
+      - navigation
+_core:
+  default_config_hash: nqVwm91Uyib_rvFaNPF1MdYqHlmZ38w5rsOVVy4uWDw
+id: content
+label: Inhalt
+description: 'Content task links'
+locked: true

@@ -1,4 +1,4 @@
-# Nur Quellcode, festgeschriebene Abhängigkeiten und zugehörige Lizenzen.
+# Quellcode, Abhängigkeiten, Lizenzen und geprüfte Drupal-Konfiguration.
 /*
 !/.gitignore
 !/.gitattributes
@@ -10,6 +10,12 @@
 !/tools/
 /tools/*
 !/tools/check.sh
+!/tools/check-config.php
+!/config/
+/config/*
+!/config/sync/
+/config/sync/*
+!/config/sync/*.yml
 
 # Drupal-Scaffold, alle sites, Datendateien und Drittmodule bleiben lokal.
 !/web/
@@ -29,7 +35,7 @@
 # Neue Dateitypen erst nach Prüfung zulassen.
 /web/*/custom/**/*
 !/web/*/custom/**/
-!/web/modules/custom/*/*.module
+!/web/modules/custom/amt_inhalt/amt_inhalt.post_update.php
 !/web/modules/custom/*/*.yml
 !/web/modules/custom/*/src/**/*.php
 !/web/modules/custom/*/templates/*.html.twig
@@ -37,7 +43,7 @@
 !/web/modules/custom/*/js/*.js
 !/web/themes/custom/amt_hallenberg/.gitattributes
 !/web/themes/custom/amt_hallenberg/amt-hallenberg.svg
-!/web/themes/custom/amt_hallenberg/amt_hallenberg.theme
+!/web/themes/custom/amt_hallenberg/src/**/*.php
 !/web/themes/custom/amt_hallenberg/amt_hallenberg.*.yml
 !/web/themes/custom/amt_hallenberg/config/**/*.yml
 !/web/themes/custom/amt_hallenberg/templates/*.html.twig

@@ -1,0 +1,14 @@
+uuid: 5f3110c5-eafa-4433-97e8-f2fe4180b68a
+langcode: de
+status: true
+dependencies:
+  config:
+    - user.role.redaktion
+  module:
+    - user
+id: user_add_role_action.redaktion
+label: 'Den ausgewählten Benutzern die Rolle Redaktion zuweisen'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: redaktion

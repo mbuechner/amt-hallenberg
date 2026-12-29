@@ -1,0 +1,178 @@
+uuid: 95d85a1e-8dc2-4c67-8382-eb7b995db0e0
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.node.archiv_item.field_ar_beschreibung
+    - field.field.node.archiv_item.field_ar_bilder
+    - field.field.node.archiv_item.field_ar_bis
+    - field.field.node.archiv_item.field_ar_datum
+    - field.field.node.archiv_item.field_ar_einbettung
+    - field.field.node.archiv_item.field_ar_kennung
+    - field.field.node.archiv_item.field_ar_motiv
+    - field.field.node.archiv_item.field_ar_nachweis
+    - field.field.node.archiv_item.field_ar_nummer
+    - field.field.node.archiv_item.field_ar_ort
+    - field.field.node.archiv_item.field_ar_quelle
+    - field.field.node.archiv_item.field_ar_reihe
+    - field.field.node.archiv_item.field_ar_sperre
+    - field.field.node.archiv_item.field_ar_typ
+    - field.field.node.archiv_item.field_ar_urheber
+    - field.field.node.archiv_item.field_ar_verlag
+    - field.field.node.archiv_item.field_ar_verwendung
+    - field.field.node.archiv_item.field_ar_von
+    - field.field.node.archiv_item.field_ar_zugang
+    - node.type.archiv_item
+  module:
+    - path
+id: node.archiv_item.default
+targetEntityType: node
+bundle: archiv_item
+mode: default
+content:
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_beschreibung:
+    type: string_textarea
+    weight: 12
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_bis:
+    type: string_textfield
+    weight: 6
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_datum:
+    type: string_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_motiv:
+    type: options_select
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_nachweis:
+    type: options_select
+    weight: 11
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_nummer:
+    type: string_textarea
+    weight: 9
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_ort:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_reihe:
+    type: options_select
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_typ:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_urheber:
+    type: options_select
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_verlag:
+    type: options_select
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_von:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  field_ar_bilder: true
+  field_ar_einbettung: true
+  field_ar_kennung: true
+  field_ar_quelle: true
+  field_ar_sperre: true
+  field_ar_verwendung: true
+  field_ar_zugang: true
+  promote: true
+  sticky: true

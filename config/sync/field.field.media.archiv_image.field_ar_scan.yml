@@ -1,0 +1,38 @@
+uuid: 8b2b6f9c-1828-45bb-9689-6efa1094a6c4
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_ar_scan
+    - media.type.archiv_image
+  module:
+    - image
+id: media.archiv_image.field_ar_scan
+field_name: field_ar_scan
+entity_type: media
+bundle: archiv_image
+label: 'Privates Original'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: archiv
+  file_extensions: 'jpg jpeg png'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: true
+  alt_field_required: false
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: null
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

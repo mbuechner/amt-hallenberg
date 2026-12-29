@@ -1,0 +1,20 @@
+uuid: bb79d76a-0721-4d01-9805-7e842900a529
+langcode: de
+status: true
+dependencies:
+  theme:
+    - amt_hallenberg
+_core:
+  default_config_hash: fTgESJAg5YF0moa_nuFOy54UfoqvztDDt9RNh_yGM7A
+id: amt_hallenberg_primary_admin_actions
+theme: amt_hallenberg
+region: content
+weight: -7
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primäre Verwaltungsaktionen'
+  label_display: '0'
+  provider: core
+visibility: {  }

@@ -1,0 +1,21 @@
+uuid: 115b5592-126d-4cb6-acaa-5da182e4cb5b
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_quelle
+    - media.type.document
+_core:
+  default_config_hash: JOsh2j1y2ue5gV2aV808uEFxn3mgGm_kAzgoBHDWXq4
+id: media.document.field_quelle
+field_name: field_quelle
+entity_type: media
+bundle: document
+label: Quelle
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

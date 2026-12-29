@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3e280dd7fdf59f1dc0828882141f6e10",
+    "content-hash": "2f354933855f7244a101d0626d81bec5",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -954,29 +954,29 @@
         },
         {
             "name": "drupal/bootstrap5",
-            "version": "4.0.9",
+            "version": "5.0.0-beta2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/bootstrap5.git",
-                "reference": "4.0.9"
+                "reference": "5.0.0-beta2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/bootstrap5-4.0.9.zip",
-                "reference": "4.0.9",
-                "shasum": "f7a595d014c279ea6703e5f46389f02675d77e94"
+                "url": "https://ftp.drupal.org/files/projects/bootstrap5-5.0.0-beta2.zip",
+                "reference": "5.0.0-beta2",
+                "shasum": "d94adc60b94b2aa8e8eeeb7833d1ec1791d6ec44"
             },
             "require": {
-                "drupal/core": "^10.1 || ^11.0"
+                "drupal/core": "^11.4 || ^12.0"
             },
             "type": "drupal-theme",
             "extra": {
                 "drupal": {
-                    "version": "4.0.9",
-                    "datestamp": "1794837661",
+                    "version": "5.0.0-beta2",
+                    "datestamp": "1794837805",
                     "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
+                        "status": "not-covered",
+                        "message": "Beta releases are not covered by Drupal security advisories."
                     }
                 }
             },
@@ -2399,30 +2399,143 @@
             }
         },
         {
-            "name": "drupal/view_unpublished",
-            "version": "1.6.0",
+            "name": "drupal/token_browser",
+            "version": "1.0.2",
             "source": {
                 "type": "git",
-                "url": "https://git.drupalcode.org/project/view_unpublished.git",
-                "reference": "8.x-1.6"
+                "url": "https://git.drupalcode.org/project/token_browser.git",
+                "reference": "1.0.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/view_unpublished-8.x-1.6.zip",
-                "reference": "8.x-1.6",
-                "shasum": "6e790f36b18ae5005733a65194c50bfb4049e236"
+                "url": "https://ftp.drupal.org/files/projects/token_browser-1.0.2.zip",
+                "reference": "1.0.2",
+                "shasum": "dc390e1054dc1cb02d904cf0adb1dbff1ab36ff8"
             },
             "require": {
-                "drupal/core": "^10.3 || ^11"
+                "drupal/core": "^11.3 || ^12",
+                "drupal/token": "^1"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.6",
-                    "datestamp": "1795371666",
+                    "version": "1.0.2",
+                    "datestamp": "1789187405",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
+                    }
+                },
+                "drush": {
+                    "services": {
+                        "drush.services.yml": ">=9"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "apmsooner",
+                    "homepage": "https://www.drupal.org/user/593202"
+                }
+            ],
+            "description": "Provides a performant token browser for the Token API.",
+            "homepage": "https://www.drupal.org/project/token_browser",
+            "support": {
+                "source": "https://git.drupalcode.org/project/token_browser"
+            }
+        },
+        {
+            "name": "drupal/token_or",
+            "version": "3.0.0-beta3",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/token_or.git",
+                "reference": "3.0.0-beta3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/token_or-3.0.0-beta3.zip",
+                "reference": "3.0.0-beta3",
+                "shasum": "5b2e76079094434ccb3c64e7405c5bff7ee5f187"
+            },
+            "require": {
+                "drupal/core": "^10.6 || ^11.3 || ^12",
+                "drupal/token": "^1.0"
+            },
+            "require-dev": {
+                "drupal/webform": "*"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "3.0.0-beta3",
+                    "datestamp": "1796830327",
+                    "security-coverage": {
+                        "status": "not-covered",
+                        "message": "Beta releases are not covered by Drupal security advisories."
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "danielbeeke",
+                    "homepage": "https://www.drupal.org/user/2484978"
+                },
+                {
+                    "name": "jeroent",
+                    "homepage": "https://www.drupal.org/user/2228934"
+                },
+                {
+                    "name": "pianomansam",
+                    "homepage": "https://www.drupal.org/user/407020"
+                }
+            ],
+            "description": "Provides an 'or-able' token.",
+            "homepage": "https://www.drupal.org/project/token_or",
+            "keywords": [
+                "Actively maintained",
+                "Developer tools"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/token_or"
+            }
+        },
+        {
+            "name": "drupal/view_unpublished",
+            "version": "2.0.0-beta1",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/view_unpublished.git",
+                "reference": "2.0.0-beta1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/view_unpublished-2.0.0-beta1.zip",
+                "reference": "2.0.0-beta1",
+                "shasum": "376df454479d04bbe44fa47cec5055476372b7db"
+            },
+            "require": {
+                "drupal/core": "^11.4 || ^12"
+            },
+            "require-dev": {
+                "drupal/search_api": "^1.42"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "2.0.0-beta1",
+                    "datestamp": "1795953688",
+                    "security-coverage": {
+                        "status": "not-covered",
+                        "message": "Beta releases are not covered by Drupal security advisories."
                     }
                 }
             },
@@ -7878,7 +7991,11 @@
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "drupal/bootstrap5": 10,
+        "drupal/token_or": 10,
+        "drupal/view_unpublished": 10
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {},

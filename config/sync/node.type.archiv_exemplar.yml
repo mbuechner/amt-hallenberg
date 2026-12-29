@@ -1,0 +1,11 @@
+uuid: d1bf78cc-65cb-4e93-b958-3f220cb4cd43
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Physisches Exemplar'
+type: archiv_exemplar
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

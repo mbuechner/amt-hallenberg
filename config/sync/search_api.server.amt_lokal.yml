@@ -1,0 +1,15 @@
+uuid: 2cd5206c-6847-4b89-8364-dc81ad770122
+langcode: de
+status: true
+dependencies:
+  module:
+    - search_api_db
+id: amt_lokal
+name: 'Amt Hallenberg – lokale Datenbank'
+description: ''
+backend: search_api_db
+backend_config:
+  database: 'default:default'
+  min_chars: 2
+  matching: words
+  phrase: disabled

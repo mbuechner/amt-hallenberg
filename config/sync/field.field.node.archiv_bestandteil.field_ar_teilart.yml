@@ -1,0 +1,21 @@
+uuid: cc2d5070-d296-4e7b-b0ce-1c27f022c1f6
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_teilart
+    - node.type.archiv_bestandteil
+  module:
+    - options
+id: node.archiv_bestandteil.field_ar_teilart
+field_name: field_ar_teilart
+entity_type: node
+bundle: archiv_bestandteil
+label: 'Art des Bestandteils'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

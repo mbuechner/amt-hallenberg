@@ -1,0 +1,24 @@
+uuid: b0499e55-ec41-4201-ac8c-401df6a8816a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_verlag
+    - node.type.archiv_item
+    - node.type.archiv_publisher
+id: node.archiv_item.field_ar_verlag
+field_name: field_ar_verlag
+entity_type: node
+bundle: archiv_item
+label: Verlag
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_publisher: archiv_publisher
+field_type: entity_reference

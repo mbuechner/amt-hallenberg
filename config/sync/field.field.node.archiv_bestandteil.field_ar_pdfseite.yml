@@ -1,0 +1,23 @@
+uuid: b1c89324-4ff2-4476-89d4-1186e26d8538
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_pdfseite
+    - node.type.archiv_bestandteil
+id: node.archiv_bestandteil.field_ar_pdfseite
+field_name: field_ar_pdfseite
+entity_type: node
+bundle: archiv_bestandteil
+label: 'Seite im Gesamt-PDF (ab 1)'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 1
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

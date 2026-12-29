@@ -1,0 +1,22 @@
+uuid: c4a59e1d-7b26-42ec-b20b-cfe2c68a85e3
+langcode: de
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - amt_hallenberg
+_core:
+  default_config_hash: m8dPcnBXUMci7W4N_soDr6ydLzWHbXHrzAkWJrX42dA
+id: amt_hallenberg_content
+theme: amt_hallenberg
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Hauptinhalt der Seite'
+  label_display: '0'
+  provider: system
+visibility: {  }

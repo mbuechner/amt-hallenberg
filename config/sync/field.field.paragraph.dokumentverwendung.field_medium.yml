@@ -1,0 +1,30 @@
+uuid: a2abddd0-91cb-4d2f-80d8-2b42b819ffcc
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_medium
+    - media.type.document
+    - paragraphs.paragraphs_type.dokumentverwendung
+_core:
+  default_config_hash: onZlfYjhouXb4ODr0yHaWgtuN6sVFViQtCDrlP7yl5E
+id: paragraph.dokumentverwendung.field_medium
+field_name: field_medium
+entity_type: paragraph
+bundle: dokumentverwendung
+label: Dokument
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      document: document
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

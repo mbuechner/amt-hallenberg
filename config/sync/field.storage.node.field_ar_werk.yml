@@ -1,0 +1,19 @@
+uuid: 22307762-073b-41ce-ad68-064d66ba604a
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_ar_werk
+field_name: field_ar_werk
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -79,7 +79,7 @@ final class LegacyCommentHooks {
 
   #[Hook('query_comment_filter_alter')]
   public function filterThreads(AlterableInterface $query): void {
-    if ($query->getMetaData('field_name') !== 'field_seitenkommentare' || \Drupal::currentUser()->hasPermission('administer comments')) {
+    if (!$query instanceof \Drupal\Core\Database\Query\SelectInterface || $query->getMetaData('field_name') !== 'field_seitenkommentare' || \Drupal::currentUser()->hasPermission('administer comments')) {
       return;
     }
     // Core's thread formatter loads published rows directly. Apply the same

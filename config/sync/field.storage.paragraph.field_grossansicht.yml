@@ -1,0 +1,20 @@
+uuid: 6d36df11-fb4f-4f60-a727-fb8bd2b40c7c
+langcode: de
+status: true
+dependencies:
+  module:
+    - paragraphs
+_core:
+  default_config_hash: j4Gl_giWX-kyjCa82GmSeYq4x9oJGA8XrC3nu9oDLw8
+id: paragraph.field_grossansicht
+field_name: field_grossansicht
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

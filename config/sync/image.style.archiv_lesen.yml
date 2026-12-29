@@ -1,0 +1,15 @@
+uuid: 32dbdbf7-65c0-4f28-a96a-4a1bc348ac7d
+langcode: de
+status: true
+dependencies: {  }
+name: archiv_lesen
+label: 'Archiv · 1280 × 1000'
+effects:
+  445ba694-9114-4b91-943c-3976034cfce8:
+    uuid: 445ba694-9114-4b91-943c-3976034cfce8
+    id: image_scale
+    weight: null
+    data:
+      width: 1280
+      height: 1000
+      upscale: false

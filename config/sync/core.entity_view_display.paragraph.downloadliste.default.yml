@@ -1,0 +1,40 @@
+uuid: 09970263-1731-4c1e-bba5-27ad1f17eb5a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.downloadliste.field_dokumente
+    - field.field.paragraph.downloadliste.field_ebene
+    - field.field.paragraph.downloadliste.field_titel
+    - paragraphs.paragraphs_type.downloadliste
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: CO_h3YJ17_JxjSF3Nw2-3AXF7MoZfDwIbrYo5IS-yy8
+id: paragraph.downloadliste.default
+targetEntityType: paragraph
+bundle: downloadliste
+mode: default
+content:
+  field_dokumente:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_titel:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_ebene: true
+  status: true
+  uid: true

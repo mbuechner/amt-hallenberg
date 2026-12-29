@@ -1,0 +1,19 @@
+uuid: d4bc4a3f-34bc-406b-9940-5d11e801681f
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_ar_verwendung
+field_name: field_ar_verwendung
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

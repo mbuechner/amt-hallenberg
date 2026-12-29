@@ -1,0 +1,21 @@
+uuid: 5aa606cf-b090-4b1a-aaa9-4a74cc493050
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_titel
+    - paragraphs.paragraphs_type.akkordeon
+_core:
+  default_config_hash: Rq3KbZfGezCKFFYtmaEDMIVHZBPpwtyNO77W_FoHdMU
+id: paragraph.akkordeon.field_titel
+field_name: field_titel
+entity_type: paragraph
+bundle: akkordeon
+label: Überschrift
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

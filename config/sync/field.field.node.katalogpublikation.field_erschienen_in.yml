@@ -1,0 +1,21 @@
+uuid: 680bf0ff-3446-413f-ab00-b05e851a6376
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_erschienen_in
+    - node.type.katalogpublikation
+_core:
+  default_config_hash: _UAkO7Lz2aLVZJjeRUDftgunM8SaI820EDGYaqoQJDs
+id: node.katalogpublikation.field_erschienen_in
+field_name: field_erschienen_in
+entity_type: node
+bundle: katalogpublikation
+label: 'Erschienen in'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

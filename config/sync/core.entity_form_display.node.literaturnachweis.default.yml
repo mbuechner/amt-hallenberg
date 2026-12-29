@@ -1,0 +1,209 @@
+uuid: db6fbfb1-ae9f-4c6e-b266-9dd9cb0a1e32
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.node.literaturnachweis.field_abrufdatum
+    - field.field.node.literaturnachweis.field_erscheinungsangabe
+    - field.field.node.literaturnachweis.field_erscheinungsort
+    - field.field.node.literaturnachweis.field_isbn
+    - field.field.node.literaturnachweis.field_literaturkategorie
+    - field.field.node.literaturnachweis.field_quellen_url
+    - field.field.node.literaturnachweis.field_quellenangabe
+    - field.field.node.literaturnachweis.field_sammelwerk
+    - field.field.node.literaturnachweis.field_sammelwerk_zusatz
+    - field.field.node.literaturnachweis.field_schlagwoerter
+    - field.field.node.literaturnachweis.field_seitenangabe
+    - field.field.node.literaturnachweis.field_titelzusatz
+    - field.field.node.literaturnachweis.field_urheber
+    - field.field.node.literaturnachweis.field_verlag
+    - field.field.node.literaturnachweis.field_werkform
+    - node.type.literaturnachweis
+  module:
+    - datetime
+    - link
+    - paragraphs
+    - path
+id: node.literaturnachweis.default
+targetEntityType: node
+bundle: literaturnachweis
+mode: default
+content:
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_abrufdatum:
+    type: datetime_default
+    weight: 15
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_erscheinungsangabe:
+    type: string_textfield
+    weight: 11
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_erscheinungsort:
+    type: string_textfield
+    weight: 10
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_isbn:
+    type: string_textfield
+    weight: 12
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_literaturkategorie:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_quellen_url:
+    type: link_default
+    weight: 14
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_quellenangabe:
+    type: string_textfield
+    weight: 13
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_sammelwerk:
+    type: string_textfield
+    weight: 6
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_sammelwerk_zusatz:
+    type: string_textfield
+    weight: 7
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_schlagwoerter:
+    type: entity_reference_autocomplete_tags
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_seitenangabe:
+    type: string_textfield
+    weight: 8
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_titelzusatz:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_urheber:
+    type: paragraphs
+    weight: 3
+    region: content
+    settings:
+      title: Urheberangabe
+      title_plural: Urheberangaben
+      edit_mode: open
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_verlag:
+    type: string_textfield
+    weight: 9
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_werkform:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  promote: true
+  sticky: true

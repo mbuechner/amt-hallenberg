@@ -1,0 +1,22 @@
+uuid: 7f0fd57e-b5dc-4f92-9847-b9edaf509b28
+langcode: de
+status: true
+dependencies:
+  module:
+    - paragraphs
+_core:
+  default_config_hash: Ou8H3BCmQzXwz5X-He6Cyw5TrPAUUQOFbcKIoL0zdIY
+id: paragraph.field_sortierspalte
+field_name: field_sortierspalte
+entity_type: paragraph
+type: integer
+settings:
+  unsigned: true
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

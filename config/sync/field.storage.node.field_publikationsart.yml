@@ -1,0 +1,22 @@
+uuid: cd4abba9-fbbe-4eb6-8f90-63618086c3a8
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+_core:
+  default_config_hash: 8KQxY5FhAlV_K3OezNYw7rJDDqedRBl-MDL0cXBp34c
+id: node.field_publikationsart
+field_name: field_publikationsart
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

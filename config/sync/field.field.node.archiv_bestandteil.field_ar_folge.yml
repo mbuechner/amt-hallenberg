@@ -1,0 +1,23 @@
+uuid: 00072073-14b3-4f5f-ba57-7651584ce291
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_folge
+    - node.type.archiv_bestandteil
+id: node.archiv_bestandteil.field_ar_folge
+field_name: field_ar_folge
+entity_type: node
+bundle: archiv_bestandteil
+label: 'Reihenfolge im Exemplar (ab 1)'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 1
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

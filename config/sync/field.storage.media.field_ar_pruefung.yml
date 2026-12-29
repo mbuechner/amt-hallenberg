@@ -1,0 +1,19 @@
+uuid: e7cefbbd-f9d0-41a0-83d6-8cd1faf35c3a
+langcode: de
+status: true
+dependencies:
+  module:
+    - media
+id: media.field_ar_pruefung
+field_name: field_ar_pruefung
+entity_type: media
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

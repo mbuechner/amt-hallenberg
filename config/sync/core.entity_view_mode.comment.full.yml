@@ -1,0 +1,13 @@
+uuid: c7e75996-3eda-458d-a778-6fd76857b98e
+langcode: de
+status: false
+dependencies:
+  module:
+    - comment
+_core:
+  default_config_hash: N4mUjXpPckUkVRY1PbKw4GGoL1i2ECU7PL3EreiKStk
+id: comment.full
+label: 'Vollständiger Kommentar'
+description: ''
+targetEntityType: comment
+cache: true

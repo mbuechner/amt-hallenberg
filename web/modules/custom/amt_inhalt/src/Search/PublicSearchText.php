@@ -110,7 +110,7 @@ final class PublicSearchText {
     }
     if ($entity->bundle() === 'dokumentverwendung' || $entity->bundle() === 'bildverwendung') {
       // The label/caption is a placement property. Its file must be public too.
-      if (!$this->readable($entity, 'field_medium') || !($medium = $entity->field_medium->entity)) {
+      if (!$this->readable($entity, 'field_medium') || !(($medium = $entity->field_medium->entity) instanceof \Drupal\media\MediaInterface)) {
         return;
       }
       $this->dependencies['media:' . $medium->id()] = TRUE;
@@ -142,26 +142,26 @@ final class PublicSearchText {
     foreach (self::TEXT_FIELDS as $field) {
       if ($this->readable($entity, $field)) {
         foreach ($entity->get($field) as $item) {
-          $this->add((string) ($item->processed ?? $item->value));
-          if ($field === 'body' && !empty($item->summary)) {
-            $this->add((string) $item->summary);
-          }
+          $this->add((string) ($item->processed ?? $item->getValue()['value'] ?? ''));
         }
       }
     }
     foreach (['field_werkform', 'field_rolle'] as $field) {
       if ($this->readable($entity, $field)) {
         $item = $entity->get($field)->first();
-        $this->add((string) ($item->getPossibleOptions($this->guest)[$item->value] ?? $item->value));
+        $value = $item->get('value')->getValue();
+        $labels = $item instanceof \Drupal\Core\TypedData\OptionsProviderInterface ? $item->getPossibleOptions($this->guest) : [];
+        $this->add((string) ($labels[$value] ?? $value));
       }
     }
     if ($this->readable($entity, 'field_quellen_url')) {
       foreach ($entity->get('field_quellen_url') as $link) {
-        $this->add((string) ($link->title ?: $link->uri));
+        $values = $link->getValue();
+        $this->add((string) (($values['title'] ?? '') ?: $values['uri']));
       }
     }
     if ($this->readable($entity, 'field_tabellendaten')) {
-      foreach ($entity->field_tabellendaten->first()->value as $row) {
+      foreach ($entity->field_tabellendaten->first()->getValue()['value'] as $row) {
         if (is_array($row)) {
           foreach ($row as $cell) {
             $this->add((string) $cell);

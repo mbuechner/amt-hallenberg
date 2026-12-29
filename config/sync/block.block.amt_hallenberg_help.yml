@@ -1,0 +1,22 @@
+uuid: 55df2c13-5863-4e88-b9dd-a3b10c51cd79
+langcode: de
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - amt_hallenberg
+_core:
+  default_config_hash: fZp0lmbGZkBBVbhf0VLdPzdFGm8P_NVJO3i8N2BLOz4
+id: amt_hallenberg_help
+theme: amt_hallenberg
+region: content
+weight: -6
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Hilfe
+  label_display: '0'
+  provider: help
+visibility: {  }

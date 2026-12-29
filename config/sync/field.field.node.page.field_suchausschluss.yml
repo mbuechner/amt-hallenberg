@@ -1,0 +1,25 @@
+uuid: 9fbc2595-5907-47e0-83b4-a0a777636870
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_suchausschluss
+    - node.type.page
+  module:
+    - search_api_exclude_entity
+_core:
+  default_config_hash: FXp47VRbfYHLgVy3b7vLjiCnIgHY0QCGlKYoxMZbT_A
+id: node.page.field_suchausschluss
+field_name: field_suchausschluss
+entity_type: node
+bundle: page
+label: Suchausschluss
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: false
+default_value_callback: ''
+settings: {  }
+field_type: search_api_exclude_entity

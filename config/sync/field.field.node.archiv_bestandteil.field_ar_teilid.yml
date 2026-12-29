@@ -1,0 +1,19 @@
+uuid: 7ce3711d-6687-4d90-a25a-0823eb3640aa
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_teilid
+    - node.type.archiv_bestandteil
+id: node.archiv_bestandteil.field_ar_teilid
+field_name: field_ar_teilid
+entity_type: node
+bundle: archiv_bestandteil
+label: 'Herkunft des Bestandteils'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

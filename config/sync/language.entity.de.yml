@@ -1,0 +1,9 @@
+uuid: 262b60b8-f8f4-4002-9e6f-9a718d391552
+langcode: de
+status: true
+dependencies: {  }
+id: de
+label: Deutsch
+direction: ltr
+weight: 0
+locked: false

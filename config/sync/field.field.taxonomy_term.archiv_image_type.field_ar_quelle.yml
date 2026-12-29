@@ -1,0 +1,19 @@
+uuid: 1b37cc88-19e5-4848-b312-f7e13765a827
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_ar_quelle
+    - taxonomy.vocabulary.archiv_image_type
+id: taxonomy_term.archiv_image_type.field_ar_quelle
+field_name: field_ar_quelle
+entity_type: taxonomy_term
+bundle: archiv_image_type
+label: Herkunftsschlüssel
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

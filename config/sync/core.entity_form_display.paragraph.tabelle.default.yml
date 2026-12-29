@@ -1,0 +1,105 @@
+uuid: 495d8fb5-702c-452b-bf42-dd2236f84762
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tabelle.field_ebene
+    - field.field.paragraph.tabelle.field_fusszeile
+    - field.field.paragraph.tabelle.field_kopfspalte
+    - field.field.paragraph.tabelle.field_kopfzeile
+    - field.field.paragraph.tabelle.field_sortierbar
+    - field.field.paragraph.tabelle.field_sortierrichtung
+    - field.field.paragraph.tabelle.field_sortierspalte
+    - field.field.paragraph.tabelle.field_tabellendaten
+    - field.field.paragraph.tabelle.field_titel
+    - field.field.paragraph.tabelle.field_zusammenfassung
+    - paragraphs.paragraphs_type.tabelle
+  module:
+    - tablefield
+_core:
+  default_config_hash: U2--tUC5UaEeDEt2sfqvRZtug98euThZ_semM3z2a8Y
+id: paragraph.tabelle.default
+targetEntityType: paragraph
+bundle: tabelle
+mode: default
+content:
+  field_ebene:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_fusszeile:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_kopfspalte:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_kopfzeile:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_sortierbar:
+    type: boolean_checkbox
+    weight: 7
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_sortierrichtung:
+    type: options_select
+    weight: 9
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_sortierspalte:
+    type: number
+    weight: 8
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_tabellendaten:
+    type: tablefield
+    weight: 3
+    region: content
+    settings:
+      input_type: textarea
+    third_party_settings: {  }
+  field_titel:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_zusammenfassung:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 4
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 20
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true
+  uid: true

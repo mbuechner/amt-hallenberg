@@ -1,0 +1,21 @@
+uuid: 7d8e5835-88a1-4f7a-a3d1-d15477d5653e
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_autor
+    - node.type.katalogpublikation
+_core:
+  default_config_hash: fun_ztV3evMkhtfRqV1EU1UFoMZjdPR4CmbQhxi08xc
+id: node.katalogpublikation.field_autor
+field_name: field_autor
+entity_type: node
+bundle: katalogpublikation
+label: Autor
+description: 'Namensangabe in der Schreibweise des Katalogs.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

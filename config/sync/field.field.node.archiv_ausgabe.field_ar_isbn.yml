@@ -1,0 +1,19 @@
+uuid: 912fd29a-ec4b-4713-92d2-dd7c178b392a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_isbn
+    - node.type.archiv_ausgabe
+id: node.archiv_ausgabe.field_ar_isbn
+field_name: field_ar_isbn
+entity_type: node
+bundle: archiv_ausgabe
+label: ISBN
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

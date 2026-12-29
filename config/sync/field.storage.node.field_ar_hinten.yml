@@ -1,0 +1,20 @@
+uuid: 6a501566-3739-4f97-9ef1-636bfc6b099a
+langcode: de
+status: true
+dependencies:
+  module:
+    - media
+    - node
+id: node.field_ar_hinten
+field_name: field_ar_hinten
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

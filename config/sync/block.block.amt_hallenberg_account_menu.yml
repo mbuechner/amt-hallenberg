@@ -1,0 +1,27 @@
+uuid: b8a905d0-b949-4a20-9a5d-0ef96cc3fbe2
+langcode: de
+status: true
+dependencies:
+  config:
+    - system.menu.account
+  module:
+    - system
+  theme:
+    - amt_hallenberg
+_core:
+  default_config_hash: a0v9rdPsMioGz19FcLKZ_2DJl4l8E7kHULMEN5-b4oE
+id: amt_hallenberg_account_menu
+theme: amt_hallenberg
+region: nav_additional
+weight: 0
+provider: null
+plugin: 'system_menu_block:account'
+settings:
+  id: 'system_menu_block:account'
+  label: Benutzermenü
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 1
+  expand_all_items: false
+visibility: {  }

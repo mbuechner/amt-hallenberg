@@ -1,0 +1,14 @@
+uuid: fd6bcfe1-cce6-4d40-b4e0-15fc1eef3094
+langcode: de
+status: true
+dependencies:
+  config:
+    - user.role.moderation
+  module:
+    - user
+id: user_add_role_action.moderation
+label: 'Den ausgewählten Benutzern die Rolle Moderation zuweisen'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: moderation

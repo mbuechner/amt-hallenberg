@@ -1,0 +1,21 @@
+uuid: 1967a010-053c-431b-a042-4b0a0faadf7a
+langcode: de
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+_core:
+  default_config_hash: fkLSiVhwmEoGRSLSkx9j6lPkapScIKU3Iv2uQIDGzw8
+id: paragraph.field_bildlegende
+field_name: field_bildlegende
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

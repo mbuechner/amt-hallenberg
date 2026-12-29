@@ -1,0 +1,21 @@
+uuid: 1c7a2da0-d5d0-4687-a2d2-9ce780918a26
+langcode: de
+status: true
+dependencies:
+  module:
+    - link
+    - node
+_core:
+  default_config_hash: pMF16fGPD3bslrIUmTmhoI0fWbZoIkK7TkZVjY_GJTM
+id: node.field_quellen_url
+field_name: field_quellen_url
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

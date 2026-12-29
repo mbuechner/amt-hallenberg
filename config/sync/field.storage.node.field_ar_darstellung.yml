@@ -1,0 +1,39 @@
+uuid: 24a07d67-77bb-421c-82b5-6ca16a9e5c5b
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_ar_darstellung
+field_name: field_ar_darstellung
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: original
+      label: Originalscan
+    -
+      value: web
+      label: Webansicht
+    -
+      value: vorschau
+      label: Vorschau
+    -
+      value: detail
+      label: Detailaufnahme
+    -
+      value: ocr
+      label: OCR-Text
+    -
+      value: transkription
+      label: Transkription
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

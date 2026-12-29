@@ -1,0 +1,27 @@
+uuid: 4b3c4919-5be7-463d-8935-02f96a70085f
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_anhaenge
+    - node.type.archiv_page
+  module:
+    - file
+id: node.archiv_page.field_ar_anhaenge
+field_name: field_ar_anhaenge
+entity_type: node
+bundle: archiv_page
+label: Anhänge
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: archiv/dokumente
+  file_extensions: 'jpg jpeg png pdf txt'
+  max_filesize: ''
+  description_field: false
+field_type: file

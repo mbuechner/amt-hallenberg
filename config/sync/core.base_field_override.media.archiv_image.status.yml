@@ -1,0 +1,22 @@
+uuid: 9713703d-31ff-40d8-8f5c-eb08a5de9834
+langcode: de
+status: true
+dependencies:
+  config:
+    - media.type.archiv_image
+id: media.archiv_image.status
+field_name: status
+entity_type: media
+bundle: archiv_image
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

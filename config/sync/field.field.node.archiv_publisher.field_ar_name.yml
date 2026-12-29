@@ -1,0 +1,19 @@
+uuid: 28af4040-902c-4613-9dcf-b6710209ad31
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_name
+    - node.type.archiv_publisher
+id: node.archiv_publisher.field_ar_name
+field_name: field_ar_name
+entity_type: node
+bundle: archiv_publisher
+label: Name
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

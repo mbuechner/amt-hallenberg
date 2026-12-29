@@ -1,0 +1,118 @@
+uuid: 0a2341ef-abab-4abb-b3de-75ace2145239
+langcode: de
+status: true
+dependencies:
+  config:
+    - search_api.server.amt_lokal
+  module:
+    - amt_inhalt
+    - node
+    - search_api_exclude_entity
+id: amt_oeffentlich
+name: 'Öffentliche Seiten, Nachrichten und Literatur'
+description: ''
+read_only: false
+field_settings:
+  inhalt:
+    label: 'Öffentlich lesbarer Inhalt'
+    property_path: amt_oeffentlicher_inhalt
+    type: text
+  node_grants:
+    label: Zugriffsrechte
+    property_path: search_api_node_grants
+    type: string
+    indexed_locked: true
+    type_locked: true
+    hidden: true
+  status:
+    label: Freigabe
+    datasource_id: 'entity:node'
+    property_path: status
+    type: boolean
+    indexed_locked: true
+    type_locked: true
+    dependencies:
+      module:
+        - node
+  title:
+    label: Titel
+    datasource_id: 'entity:node'
+    property_path: title
+    type: text
+    boost: 8.0
+    dependencies:
+      module:
+        - node
+  uid:
+    label: Besitzer
+    datasource_id: 'entity:node'
+    property_path: uid
+    type: integer
+    indexed_locked: true
+    type_locked: true
+    dependencies:
+      module:
+        - node
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - article
+        - literaturnachweis
+        - page
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  amt_oeffentlicher_inhalt: {  }
+  content_access: {  }
+  custom_value: {  }
+  entity_status: {  }
+  entity_type: {  }
+  highlight:
+    prefix: '<strong>'
+    suffix: '</strong>'
+    excerpt: true
+    excerpt_always: true
+    excerpt_length: 240
+    exclude_fields: {  }
+    highlight: never
+    highlight_partial: false
+  ignorecase:
+    weights:
+      preprocess_index: -5
+      preprocess_query: -5
+    all_fields: false
+    fields:
+      - inhalt
+      - title
+  language_with_fallback: {  }
+  rendered_item: {  }
+  search_api_exclude_entity_processor:
+    fields:
+      node:
+        - field_suchausschluss
+  tokenizer:
+    weights:
+      preprocess_index: -2
+      preprocess_query: -2
+    all_fields: false
+    fields:
+      - inhalt
+      - title
+    spaces: ''
+    ignored: ''
+    overlap_cjk: 1
+    minimum_word_size: '2'
+tracker_settings:
+  default:
+    indexing_order: fifo
+options:
+  cron_limit: 20
+  delete_on_fail: true
+  index_directly: false
+  track_changes_in_references: true
+server: amt_lokal

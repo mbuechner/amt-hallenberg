@@ -1,0 +1,31 @@
+uuid: ab0ba6ce-b5b7-4078-96a9-dafb48b5e11e
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tabellendaten
+    - paragraphs.paragraphs_type.tabelle
+  module:
+    - tablefield
+_core:
+  default_config_hash: J_nNTfEct31CFLXkAMzFwrZDcMxB2blywgcX_sPqhaA
+id: paragraph.tabelle.field_tabellendaten
+field_name: field_tabellendaten
+entity_type: paragraph
+bundle: tabelle
+label: Tabelleninhalt
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  export: false
+  restrict_rebuild: true
+  restrict_import: true
+  lock_values: false
+  cell_processing: 1
+  empty_rules:
+    ignore_table_structure: false
+    ignore_table_header: false
+field_type: tablefield

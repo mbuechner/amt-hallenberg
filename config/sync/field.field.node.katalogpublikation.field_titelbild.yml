@@ -1,0 +1,29 @@
+uuid: ac8fd17d-b3a3-47d7-a6f2-7c3fc5b8f7c6
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_titelbild
+    - media.type.image
+    - node.type.katalogpublikation
+_core:
+  default_config_hash: xXMH65Ku4hIdEepFzWQzSS0a2DOCQ345aZcExaSpzF8
+id: node.katalogpublikation.field_titelbild
+field_name: field_titelbild
+entity_type: node
+bundle: katalogpublikation
+label: Titelbild
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+    auto_create: false
+field_type: entity_reference

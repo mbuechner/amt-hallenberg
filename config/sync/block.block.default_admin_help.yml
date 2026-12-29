@@ -1,0 +1,22 @@
+uuid: 22a3bee7-5561-4846-828b-7c056b1e0095
+langcode: de
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - default_admin
+_core:
+  default_config_hash: WMumqujKj0N-VVFZK_ombqoMNCvTo1l0xzsbXBV6sjE
+id: default_admin_help
+theme: default_admin
+region: help
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Hilfe
+  label_display: '0'
+  provider: help
+visibility: {  }

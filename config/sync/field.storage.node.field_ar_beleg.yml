@@ -1,0 +1,19 @@
+uuid: 670c2a6b-67df-4fd5-9ec9-38b4d0447940
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_ar_beleg
+field_name: field_ar_beleg
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

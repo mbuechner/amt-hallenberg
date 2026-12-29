@@ -1,0 +1,19 @@
+uuid: 296d095c-d3ea-4920-afff-e6fb2cf7c9c1
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_ar_zustand
+field_name: field_ar_zustand
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

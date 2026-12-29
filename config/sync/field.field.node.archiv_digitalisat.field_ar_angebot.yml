@@ -1,0 +1,23 @@
+uuid: 14994c7d-ff16-41be-a4a7-0cd33edbf121
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_angebot
+    - node.type.archiv_digitalisat
+id: node.archiv_digitalisat.field_ar_angebot
+field_name: field_ar_angebot
+entity_type: node
+bundle: archiv_digitalisat
+label: 'Download vorgesehen'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

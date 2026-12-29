@@ -1,0 +1,11 @@
+uuid: 841d0291-373e-4068-aa8e-e9590c3572e0
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: PWTsHiwkIfp5TW-iTBc9AhBtvbYY6wrp3MopazQ-95o
+name: Tags
+vid: tags
+description: 'Verwenden Sie Tags, um Inhalte zu ähnlichen Themen in Kategorien zu gruppieren.'
+weight: 0
+new_revision: false

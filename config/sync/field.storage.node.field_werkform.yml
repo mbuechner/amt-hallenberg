@@ -1,0 +1,29 @@
+uuid: 3c77b1e7-97ac-4721-bd90-6b302444cc4b
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: 13HSnx2uC4dluSx_G8Jn81fTcsExQJX0q3LrfJFlzlg
+id: node.field_werkform
+field_name: field_werkform
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: nonperiodic
+      label: 'Selbstständiges Werk'
+    -
+      value: nonperiodicpart
+      label: 'Beitrag in einem Sammelwerk'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

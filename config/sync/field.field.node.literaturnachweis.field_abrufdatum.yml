@@ -1,0 +1,23 @@
+uuid: 14f006cb-6ecc-400f-b3c0-3ce9b841c715
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_abrufdatum
+    - node.type.literaturnachweis
+  module:
+    - datetime
+_core:
+  default_config_hash: Q-7ZHybKIivFZoZv15MvE_M6VBI8fGAMgCAgpzALK4c
+id: node.literaturnachweis.field_abrufdatum
+field_name: field_abrufdatum
+entity_type: node
+bundle: literaturnachweis
+label: Abrufdatum
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

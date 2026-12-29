@@ -1,0 +1,11 @@
+uuid: f025ee7f-3445-4f92-811b-e21b20d7025c
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Werk'
+type: archiv_werk
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

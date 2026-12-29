@@ -1,0 +1,21 @@
+uuid: 995565b8-46bf-4510-b6ac-549c83ee1efe
+langcode: de
+status: true
+dependencies:
+  module:
+    - metatag
+    - node
+_core:
+  default_config_hash: 5t4dhmaTsR_iHVCbvjmrjIUab10mQKOpIGdw6YgjIEY
+id: node.field_metadaten
+field_name: field_metadaten
+entity_type: node
+type: metatag
+settings: {  }
+module: metatag
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

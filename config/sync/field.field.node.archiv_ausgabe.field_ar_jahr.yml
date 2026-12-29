@@ -1,0 +1,19 @@
+uuid: 4519d32e-fd9b-4d74-b410-9b87f1edfb16
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_jahr
+    - node.type.archiv_ausgabe
+id: node.archiv_ausgabe.field_ar_jahr
+field_name: field_ar_jahr
+entity_type: node
+bundle: archiv_ausgabe
+label: Erscheinungsjahr
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

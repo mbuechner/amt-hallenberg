@@ -1,0 +1,27 @@
+uuid: f339c44d-c847-4c67-8dbb-458f83815c06
+langcode: de
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - amt_hallenberg
+_core:
+  default_config_hash: MTIN3lbJT1F30Ha5dYIidyaXDJxxPMozKcwPr6gpAb4
+id: amt_hallenberg_main_menu
+theme: amt_hallenberg
+region: nav_main
+weight: 0
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: Hauptnavigation
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 2
+  expand_all_items: true
+visibility: {  }

@@ -1,0 +1,11 @@
+uuid: 1a493a4a-7a87-406e-98f0-c033e2a0b979
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Person'
+type: archiv_person
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

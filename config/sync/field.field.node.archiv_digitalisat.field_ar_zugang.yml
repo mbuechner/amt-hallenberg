@@ -1,0 +1,23 @@
+uuid: 9067169b-0b22-4fc6-b1bf-b8a4abda96f3
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_zugang
+    - node.type.archiv_digitalisat
+  module:
+    - options
+id: node.archiv_digitalisat.field_ar_zugang
+field_name: field_ar_zugang
+entity_type: node
+bundle: archiv_digitalisat
+label: Zugang
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: privat
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,21 @@
+uuid: 729ee939-52fd-48a3-98b2-f1b64d2dac5d
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_titel
+    - paragraphs.paragraphs_type.tabelle
+_core:
+  default_config_hash: zD9d5myZfn_nqBFqEc1TtIrNjF8GzaSJbyWJh1xkU6w
+id: paragraph.tabelle.field_titel
+field_name: field_titel
+entity_type: paragraph
+bundle: tabelle
+label: Überschrift
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

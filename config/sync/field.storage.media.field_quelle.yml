@@ -1,0 +1,21 @@
+uuid: 802f3c01-6f64-4f7f-9c51-1e21846dbd59
+langcode: de
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: W-rGu4gj-ywxM9Kbj0DE-3hY-ilNzU1VDKbKaawvScs
+id: media.field_quelle
+field_name: field_quelle
+entity_type: media
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

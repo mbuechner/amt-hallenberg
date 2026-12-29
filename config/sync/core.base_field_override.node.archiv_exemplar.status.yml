@@ -1,0 +1,22 @@
+uuid: 36143c4a-834a-4234-a58d-58b3b4f53880
+langcode: de
+status: true
+dependencies:
+  config:
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.status
+field_name: status
+entity_type: node
+bundle: archiv_exemplar
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

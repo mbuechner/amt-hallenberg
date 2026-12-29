@@ -1,0 +1,40 @@
+uuid: e366db8b-00ca-4f5d-a72d-6bef2d431d07
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.galerie.field_bilder
+    - field.field.paragraph.galerie.field_ebene
+    - field.field.paragraph.galerie.field_titel
+    - paragraphs.paragraphs_type.galerie
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: Vcfwor3JJINTxdNuvRWFGqN1TXy3vIuwBnH1Fuv8aMo
+id: paragraph.galerie.default
+targetEntityType: paragraph
+bundle: galerie
+mode: default
+content:
+  field_bilder:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_titel:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_ebene: true
+  status: true
+  uid: true

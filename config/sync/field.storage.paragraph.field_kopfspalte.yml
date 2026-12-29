@@ -1,0 +1,20 @@
+uuid: 3bd3573e-db75-4cfe-b1d6-d4587a7bf2cd
+langcode: de
+status: true
+dependencies:
+  module:
+    - paragraphs
+_core:
+  default_config_hash: L9RY81JWCVZDOJ5HGMUCHqc5ikek6tcunNjD329rDPc
+id: paragraph.field_kopfspalte
+field_name: field_kopfspalte
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

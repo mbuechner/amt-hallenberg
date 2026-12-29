@@ -1,0 +1,21 @@
+uuid: 88fa3328-6688-49e0-a23d-83a3b63a2f8e
+langcode: de
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+_core:
+  default_config_hash: YCx3Qi2R-8TKuBWL2FWVljJJuy593Lgj-RLz_mzhOho
+id: paragraph.field_text
+field_name: field_text
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

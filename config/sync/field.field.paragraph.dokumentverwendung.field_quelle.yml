@@ -1,0 +1,21 @@
+uuid: d5835597-f0de-435e-826d-7264f766be2a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_quelle
+    - paragraphs.paragraphs_type.dokumentverwendung
+_core:
+  default_config_hash: H6QdqTRmVrHB02GWRvgZO8IEXiJXDeVhwzCLhYGJSL0
+id: paragraph.dokumentverwendung.field_quelle
+field_name: field_quelle
+entity_type: paragraph
+bundle: dokumentverwendung
+label: Quellenangabe
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

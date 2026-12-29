@@ -1,0 +1,20 @@
+uuid: 6957038e-472f-45b6-8634-cdf9307ee426
+langcode: de
+status: true
+dependencies:
+  module:
+    - file
+    - node
+id: node.field_ar_einbettung
+field_name: field_ar_einbettung
+entity_type: node
+type: entity_reference
+settings:
+  target_type: file
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

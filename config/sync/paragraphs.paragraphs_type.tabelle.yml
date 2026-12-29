@@ -1,0 +1,12 @@
+uuid: c8ed1c5f-1327-4fae-9a2b-46aba25c1c46
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 5gRJJEOf3XrkCwEOyZ9Wrc7qwFR-PWIH3vigebOnLD0
+id: tabelle
+label: Tabelle
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

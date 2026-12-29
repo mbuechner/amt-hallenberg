@@ -1,0 +1,35 @@
+uuid: 176e9e85-4cfb-4a20-9fc4-96eb01304732
+langcode: de
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+_core:
+  default_config_hash: _1Ax2vN4Twfc9IqhrSmHWq7ybNb525ZqE_rD5_jWN4Q
+id: paragraph.field_bildposition
+field_name: field_bildposition
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: above
+      label: Oberhalb
+    -
+      value: left
+      label: Links
+    -
+      value: right
+      label: Rechts
+    -
+      value: below
+      label: Unterhalb
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,13 @@
+uuid: a2b9d0c9-c1c4-4511-b93c-a2c23c11f06a
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: QNLPRHXwl5Rjo8FpbpGS6dXUymEeyHVpIRuGnBAjGGs
+name: Literaturnachweis
+type: literaturnachweis
+description: 'Werk oder Beitrag aus dem Literaturverzeichnis mit Urhebern und Erscheinungsangaben.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

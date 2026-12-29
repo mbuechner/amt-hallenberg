@@ -1,0 +1,22 @@
+uuid: 50cda091-43a7-491d-80b9-5673277b99cd
+langcode: de
+status: true
+dependencies:
+  config:
+    - node.type.archiv_bestandteil
+id: node.archiv_bestandteil.status
+field_name: status
+entity_type: node
+bundle: archiv_bestandteil
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

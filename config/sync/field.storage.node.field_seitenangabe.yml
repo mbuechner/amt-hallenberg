@@ -1,0 +1,23 @@
+uuid: 1921cb54-cbe6-42f2-b201-80f26f736aa2
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: egIqolFfzRqO8XpRgWvUXVAepYpFCuLh9BHViJdmHNM
+id: node.field_seitenangabe
+field_name: field_seitenangabe
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

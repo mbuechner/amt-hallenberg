@@ -1,0 +1,33 @@
+uuid: 2220d8dc-0bfc-4827-a9f6-d6bc73c98667
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_dokumente
+    - paragraphs.paragraphs_type.dokumentverwendung
+    - paragraphs.paragraphs_type.downloadliste
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: au8r4Rx8HCrvbwSYQO12wTybvwaEenC4vJu5bZ5twtg
+id: paragraph.downloadliste.field_dokumente
+field_name: field_dokumente
+entity_type: paragraph
+bundle: downloadliste
+label: Dokumente
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      dokumentverwendung: dokumentverwendung
+    negate: 0
+    target_bundles_drag_drop:
+      dokumentverwendung:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

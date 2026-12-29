@@ -1,0 +1,24 @@
+uuid: 2cc98731-cba0-40aa-a6c8-b38680a2f385
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_urheber
+    - node.type.archiv_item
+    - node.type.archiv_person
+id: node.archiv_item.field_ar_urheber
+field_name: field_ar_urheber
+entity_type: node
+bundle: archiv_item
+label: Urheber
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_person: archiv_person
+field_type: entity_reference

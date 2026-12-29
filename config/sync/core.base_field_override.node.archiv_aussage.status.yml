@@ -1,0 +1,22 @@
+uuid: 9ebde271-ebb5-4454-814e-1c9bdb167679
+langcode: de
+status: true
+dependencies:
+  config:
+    - node.type.archiv_aussage
+id: node.archiv_aussage.status
+field_name: status
+entity_type: node
+bundle: archiv_aussage
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

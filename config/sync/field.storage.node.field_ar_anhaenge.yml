@@ -1,0 +1,23 @@
+uuid: 90b722cb-9e56-4d02-8b84-a9d5e8b5266e
+langcode: de
+status: true
+dependencies:
+  module:
+    - file
+    - node
+id: node.field_ar_anhaenge
+field_name: field_ar_anhaenge
+entity_type: node
+type: file
+settings:
+  target_type: file
+  display_field: false
+  display_default: true
+  uri_scheme: private
+module: file
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

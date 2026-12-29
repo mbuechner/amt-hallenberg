@@ -1,0 +1,21 @@
+uuid: 60009802-82f7-4ccb-8293-a7f4a59751b2
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_verlag
+    - node.type.literaturnachweis
+_core:
+  default_config_hash: z7df4auDODrwYrOxKZ1JsibZktQ-OpE4aciF3Te7sr8
+id: node.literaturnachweis.field_verlag
+field_name: field_verlag
+entity_type: node
+bundle: literaturnachweis
+label: Verlag
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

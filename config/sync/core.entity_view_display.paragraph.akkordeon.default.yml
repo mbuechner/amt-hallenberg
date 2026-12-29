@@ -1,0 +1,40 @@
+uuid: bfeeb79c-36e6-403f-9f9d-2a31996a7bd8
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.akkordeon.field_ebene
+    - field.field.paragraph.akkordeon.field_kinder
+    - field.field.paragraph.akkordeon.field_titel
+    - paragraphs.paragraphs_type.akkordeon
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: 24yvZHV8TmAbZLSm6S8muJbfkQXCMBioDmIktURuH0Q
+id: paragraph.akkordeon.default
+targetEntityType: paragraph
+bundle: akkordeon
+mode: default
+content:
+  field_kinder:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_titel:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_ebene: true
+  status: true
+  uid: true

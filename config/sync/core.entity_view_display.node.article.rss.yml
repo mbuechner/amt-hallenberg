@@ -1,0 +1,31 @@
+uuid: 1572fcf6-6de9-4e76-b13b-3ebbad36163d
+langcode: de
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.rss
+    - field.field.node.article.body
+    - field.field.node.article.field_autor
+    - field.field.node.article.field_image
+    - field.field.node.article.field_nachrichtendatum
+    - field.field.node.article.field_titelbild
+    - node.type.article
+  module:
+    - user
+id: node.article.rss
+targetEntityType: node
+bundle: article
+mode: rss
+content:
+  links:
+    weight: 100
+    region: content
+hidden:
+  body: true
+  field_autor: true
+  field_image: true
+  field_nachrichtendatum: true
+  field_titelbild: true
+  langcode: true
+  search_api_attachments: true
+  search_api_excerpt: true

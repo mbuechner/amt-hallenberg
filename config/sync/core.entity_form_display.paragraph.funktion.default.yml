@@ -1,0 +1,55 @@
+uuid: 22d5702d-2d0a-4573-80dc-335b3af270c0
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.funktion.field_ebene
+    - field.field.paragraph.funktion.field_funktionsart
+    - field.field.paragraph.funktion.field_funktionsziel
+    - field.field.paragraph.funktion.field_titel
+    - paragraphs.paragraphs_type.funktion
+_core:
+  default_config_hash: 8wGbff97r6pBpXA70ZjK8AK4AnJwiYh8Y3Rzc8kNecw
+id: paragraph.funktion.default
+targetEntityType: paragraph
+bundle: funktion
+mode: default
+content:
+  field_ebene:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_funktionsart:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_funktionsziel:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_titel:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 20
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true
+  uid: true

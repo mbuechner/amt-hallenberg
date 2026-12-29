@@ -1,0 +1,19 @@
+uuid: 1fe144cb-b629-45f4-aee3-77e7fde951bf
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_text
+    - node.type.archiv_test
+id: node.archiv_test.field_ar_text
+field_name: field_ar_text
+entity_type: node
+bundle: archiv_test
+label: Text
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

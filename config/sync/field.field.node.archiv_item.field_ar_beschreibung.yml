@@ -1,0 +1,19 @@
+uuid: dac6c971-08ea-44a6-8a0e-546ee2d10e16
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_beschreibung
+    - node.type.archiv_item
+id: node.archiv_item.field_ar_beschreibung
+field_name: field_ar_beschreibung
+entity_type: node
+bundle: archiv_item
+label: Beschreibung
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

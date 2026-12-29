@@ -1,0 +1,9 @@
+uuid: a1ac0ad0-4f3b-4fe1-91c9-55822d8d5ec9
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Objektart'
+vid: archiv_item_type
+description: null
+weight: 0
+new_revision: false

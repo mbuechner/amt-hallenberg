@@ -1,0 +1,25 @@
+uuid: ce14a665-2fab-45d8-9886-d7593487d315
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_quellen_url
+    - node.type.literaturnachweis
+  module:
+    - link
+_core:
+  default_config_hash: j1fajVE-0L2yDssDrD49uLvis-PdNPG6PV8WMyb6pR4
+id: node.literaturnachweis.field_quellen_url
+field_name: field_quellen_url
+entity_type: node
+bundle: literaturnachweis
+label: URL
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

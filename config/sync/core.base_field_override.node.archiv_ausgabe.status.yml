@@ -1,0 +1,22 @@
+uuid: ded19e81-a984-49ab-b6b3-8be3675f68ca
+langcode: de
+status: true
+dependencies:
+  config:
+    - node.type.archiv_ausgabe
+id: node.archiv_ausgabe.status
+field_name: status
+entity_type: node
+bundle: archiv_ausgabe
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

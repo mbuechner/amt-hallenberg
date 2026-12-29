@@ -1,0 +1,24 @@
+uuid: 71d4941c-4bdb-4756-8492-58dd1c23d142
+langcode: de
+status: true
+dependencies:
+  config:
+    - node.type.katalogpublikation
+_core:
+  default_config_hash: okCCwwxFYcJ5VZsrf6SEghkzDkvVIf18bI_P0xDvAas
+id: node.katalogpublikation.status
+field_name: status
+entity_type: node
+bundle: katalogpublikation
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Ein
+  off_label: Aus
+field_type: boolean

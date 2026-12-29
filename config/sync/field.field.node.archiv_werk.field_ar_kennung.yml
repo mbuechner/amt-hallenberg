@@ -1,0 +1,19 @@
+uuid: 4ac98f15-d61f-4ee0-bab2-c0607a07b386
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_kennung
+    - node.type.archiv_werk
+id: node.archiv_werk.field_ar_kennung
+field_name: field_ar_kennung
+entity_type: node
+bundle: archiv_werk
+label: Quellenkennung
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

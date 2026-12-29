@@ -1,0 +1,22 @@
+uuid: 6408e090-90d1-4bd0-aed5-49796bb7ec07
+langcode: de
+status: true
+dependencies:
+  config:
+    - node.type.archiv_digitalisat
+id: node.archiv_digitalisat.status
+field_name: status
+entity_type: node
+bundle: archiv_digitalisat
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

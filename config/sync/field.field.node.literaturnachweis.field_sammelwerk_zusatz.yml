@@ -1,0 +1,21 @@
+uuid: 87c17bb9-185e-4db8-95d9-74aa33cfe901
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sammelwerk_zusatz
+    - node.type.literaturnachweis
+_core:
+  default_config_hash: Hs7B0JFWmBQmuslNLdUU6LliVtmiuhwXhDtQm2_ZT4Y
+id: node.literaturnachweis.field_sammelwerk_zusatz
+field_name: field_sammelwerk_zusatz
+entity_type: node
+bundle: literaturnachweis
+label: 'Zusatz zum Sammelwerk'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

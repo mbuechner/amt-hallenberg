@@ -1,0 +1,21 @@
+uuid: 50bc1cef-22d0-452f-b117-37bc06e87cb1
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sammelwerk
+    - node.type.literaturnachweis
+_core:
+  default_config_hash: PAZLnZFay6niBNxQ0TpxjZUlxSyTOjrL3OE5c_0RWq0
+id: node.literaturnachweis.field_sammelwerk
+field_name: field_sammelwerk
+entity_type: node
+bundle: literaturnachweis
+label: 'Titel des Sammelwerks'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

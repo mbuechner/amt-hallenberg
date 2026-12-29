@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: ijfbzDTN4CbE7Sr-6ubWzy_t1vH4OtU1doNCLssVz-4
+langcode: de
+uuid: 6fa03e49-b173-46c6-808b-1b538a84546d
+name: 'Amt Hallenberg'
+mail: admin@example.com
+slogan: 'Sellemoa önnern alle Schloos.'
+page:
+  403: ''
+  404: ''
+  front: /node/38
+weight_select_max: 100
+default_langcode: de
+mail_notification: null

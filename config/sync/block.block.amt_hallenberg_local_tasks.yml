@@ -1,0 +1,22 @@
+uuid: d9353f16-e1a1-478a-a09b-acaac15aa94e
+langcode: de
+status: true
+dependencies:
+  theme:
+    - amt_hallenberg
+_core:
+  default_config_hash: dWioQpbcKl9T168gfhsitBdpy2z6GBg2KL8ymSOzero
+id: amt_hallenberg_local_tasks
+theme: amt_hallenberg
+region: content
+weight: -8
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

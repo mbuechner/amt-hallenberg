@@ -1,0 +1,19 @@
+uuid: eb50f1e9-c7d7-47b3-a2ad-224ffb585d1a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_autor
+    - node.type.archiv_werk
+id: node.archiv_werk.field_ar_autor
+field_name: field_ar_autor
+entity_type: node
+bundle: archiv_werk
+label: 'Verfasser oder Herausgeber'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

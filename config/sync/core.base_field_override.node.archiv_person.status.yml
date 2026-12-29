@@ -1,0 +1,22 @@
+uuid: 7dfbcba9-8bec-4c8d-ab50-50fb2ab813a7
+langcode: de
+status: true
+dependencies:
+  config:
+    - node.type.archiv_person
+id: node.archiv_person.status
+field_name: status
+entity_type: node
+bundle: archiv_person
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

@@ -1,0 +1,60 @@
+uuid: 90adf424-b971-4dbd-8511-09967802bb72
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.downloadliste.field_dokumente
+    - field.field.paragraph.downloadliste.field_ebene
+    - field.field.paragraph.downloadliste.field_titel
+    - paragraphs.paragraphs_type.downloadliste
+  module:
+    - paragraphs
+_core:
+  default_config_hash: ZT0bfFelLwD8yCPmN1zMYRvwbM_vo_pVf9uno6n5O6c
+id: paragraph.downloadliste.default
+targetEntityType: paragraph
+bundle: downloadliste
+mode: default
+content:
+  field_dokumente:
+    type: paragraphs
+    weight: 2
+    region: content
+    settings:
+      title: Eintrag
+      title_plural: Einträge
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_ebene:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_titel:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 20
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true
+  uid: true

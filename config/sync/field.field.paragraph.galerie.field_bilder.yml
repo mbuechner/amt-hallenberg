@@ -1,0 +1,33 @@
+uuid: faf90990-1ab0-4470-a995-0f66ba632148
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bilder
+    - paragraphs.paragraphs_type.bildverwendung
+    - paragraphs.paragraphs_type.galerie
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: 42u-Okp6IA8DQ3sR0QI5xFEyZIubAMDwzX18dEHEMwU
+id: paragraph.galerie.field_bilder
+field_name: field_bilder
+entity_type: paragraph
+bundle: galerie
+label: Bilder
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      bildverwendung: bildverwendung
+    negate: 0
+    target_bundles_drag_drop:
+      bildverwendung:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

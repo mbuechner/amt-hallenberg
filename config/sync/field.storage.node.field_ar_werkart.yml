@@ -1,0 +1,42 @@
+uuid: ac1e86fe-4e5e-448e-b3e7-3bbb2e785f7b
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_ar_werkart
+field_name: field_ar_werkart
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: buch
+      label: Buch
+    -
+      value: broschuere
+      label: Broschüre
+    -
+      value: zeitschrift
+      label: Zeitschrift
+    -
+      value: akte
+      label: Akte
+    -
+      value: kirchenbuch
+      label: Kirchenbuch
+    -
+      value: album
+      label: Fotoalbum
+    -
+      value: sonstige
+      label: Sonstiges
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

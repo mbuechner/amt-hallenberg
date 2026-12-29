@@ -1,0 +1,23 @@
+uuid: 0cc48fa7-44a9-4370-b791-86712829fb29
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_lesestatus
+    - node.type.archiv_digitalisat
+  module:
+    - options
+id: node.archiv_digitalisat.field_ar_lesestatus
+field_name: field_ar_lesestatus
+entity_type: node
+bundle: archiv_digitalisat
+label: 'Prüfstand des Textes'
+description: 'Eine Prüfung erteilt keine öffentliche Freigabe.'
+required: false
+translatable: true
+default_value:
+  -
+    value: entwurf
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,118 @@
+uuid: fde577ac-e69a-4719-977a-660e14735b50
+langcode: de
+status: true
+dependencies:
+  config:
+    - search_api.index.amt_oeffentlich
+  module:
+    - amt_inhalt
+    - search_api
+    - user
+id: typolight_suche
+label: 'Öffentliche Volltextsuche'
+module: views
+description: 'Seiten, Nachrichten und Literatur mit öffentlichen Dokumenten und Kommentaren.'
+tag: TYPOlight
+base_table: search_api_index_amt_oeffentlich
+base_field: search_api_id
+display:
+  default:
+    id: default
+    display_title: Standard
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Suche
+      pager:
+        type: full
+        options:
+          items_per_page: 20
+      exposed_form:
+        type: input_required
+        options:
+          submit_button: Suchen
+          text_input_required: ''
+          text_input_required_format: plain_text
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: search_api_none
+      empty:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          plugin_id: text_custom
+          empty: true
+          content: 'Keine Treffer für diesen Suchbegriff.'
+      sorts:
+        search_api_relevance:
+          id: search_api_relevance
+          table: search_api_index_amt_oeffentlich
+          field: search_api_relevance
+          plugin_id: search_api
+          order: DESC
+      filters:
+        search_api_fulltext:
+          id: search_api_fulltext
+          table: search_api_index_amt_oeffentlich
+          field: search_api_fulltext
+          plugin_id: search_api_fulltext
+          operator: and
+          exposed: true
+          expose:
+            operator_id: query_type
+            label: Suchbegriff
+            use_operator: true
+            operator: query_type
+            operator_limit_selection: true
+            operator_list:
+              and: and
+              or: or
+            identifier: keywords
+            value_maxlength: 128
+          parse_mode: terms
+          fields:
+            - inhalt
+            - title
+      style:
+        type: default
+      row:
+        type: amt_suchergebnis
+      query:
+        type: search_api_query
+        options:
+          skip_access: false
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - url.query_args
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:search_api.index.amt_oeffentlich'
+        - 'search_api_list:amt_oeffentlich'
+  page_1:
+    id: page_1
+    display_title: Suchseite
+    display_plugin: page
+    position: 1
+    display_options:
+      display_extenders: {  }
+      path: suche
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - url.query_args
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:search_api.index.amt_oeffentlich'
+        - 'search_api_list:amt_oeffentlich'

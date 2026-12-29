@@ -1,0 +1,23 @@
+uuid: c72b494b-9049-4c92-83da-b401bfbe9684
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_ar_zugang
+    - taxonomy.vocabulary.archiv_organisationstype
+  module:
+    - options
+id: taxonomy_term.archiv_organisationstype.field_ar_zugang
+field_name: field_ar_zugang
+entity_type: taxonomy_term
+bundle: archiv_organisationstype
+label: Zugang
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: privat
+default_value_callback: ''
+settings: {  }
+field_type: list_string

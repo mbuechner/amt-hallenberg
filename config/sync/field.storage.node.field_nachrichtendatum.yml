@@ -1,0 +1,22 @@
+uuid: 554a6732-8a56-4bf0-b45a-8ac980195171
+langcode: de
+status: true
+dependencies:
+  module:
+    - datetime
+    - node
+_core:
+  default_config_hash: 8N-z_daHp-_eZiiIEF19KdHeaYy1hg1ZRYRaWiuSWCM
+id: node.field_nachrichtendatum
+field_name: field_nachrichtendatum
+entity_type: node
+type: datetime
+settings:
+  datetime_type: datetime
+module: datetime
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

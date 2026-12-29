@@ -1,0 +1,21 @@
+uuid: 6f58fccd-9fad-402a-ad37-3d4f1e30deca
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_erscheinungsort
+    - node.type.literaturnachweis
+_core:
+  default_config_hash: 4cTFJDlL7uwFrXFPw88M210RVKF7Z2jWNsBPpf_CF4A
+id: node.literaturnachweis.field_erscheinungsort
+field_name: field_erscheinungsort
+entity_type: node
+bundle: literaturnachweis
+label: Erscheinungsort
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

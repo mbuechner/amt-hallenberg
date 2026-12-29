@@ -1,0 +1,33 @@
+uuid: fcf48126-ccd0-4432-88fc-1cbf81c404a2
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bild
+    - paragraphs.paragraphs_type.bildverwendung
+    - paragraphs.paragraphs_type.text
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: 96Vba7LSR2mLpjhu6Td9hfbYsMUsBc3fgm9U1NR0FGg
+id: paragraph.text.field_bild
+field_name: field_bild
+entity_type: paragraph
+bundle: text
+label: Bild
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      bildverwendung: bildverwendung
+    negate: 0
+    target_bundles_drag_drop:
+      bildverwendung:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

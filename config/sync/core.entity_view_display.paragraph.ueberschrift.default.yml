@@ -1,0 +1,28 @@
+uuid: 4d1b67b6-a2bd-4e5e-b6d3-3c3093b6e09d
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.ueberschrift.field_ebene
+    - field.field.paragraph.ueberschrift.field_titel
+    - paragraphs.paragraphs_type.ueberschrift
+_core:
+  default_config_hash: 5KH-V4_M2yOgNPIG5Igo0jlAav3_KN8jpu0cAGK5EGg
+id: paragraph.ueberschrift.default
+targetEntityType: paragraph
+bundle: ueberschrift
+mode: default
+content:
+  field_titel:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_ebene: true
+  status: true
+  uid: true

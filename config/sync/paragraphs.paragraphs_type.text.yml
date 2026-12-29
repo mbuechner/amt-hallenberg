@@ -1,0 +1,12 @@
+uuid: 0f986388-f938-4f0a-9e6f-172116daa29c
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: zr0Iaj6bDVrskL3p3o458LIFdFSVyV83TQgi0IGFmc0
+id: text
+label: 'Text mit optionalem Bild'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

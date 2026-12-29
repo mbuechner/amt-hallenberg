@@ -1,0 +1,21 @@
+uuid: 0951b732-0e44-4b9d-b8ce-770002a534f6
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_titel
+    - paragraphs.paragraphs_type.funktion
+_core:
+  default_config_hash: K90gfTovFw98tglnmEegBC0luC9mLs3k3NMXM5ABLZ4
+id: paragraph.funktion.field_titel
+field_name: field_titel
+entity_type: paragraph
+bundle: funktion
+label: Überschrift
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

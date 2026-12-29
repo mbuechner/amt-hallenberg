@@ -1,0 +1,60 @@
+uuid: 78501931-aa2d-4840-89fe-84c4c81c7399
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tabelle.field_ebene
+    - field.field.paragraph.tabelle.field_fusszeile
+    - field.field.paragraph.tabelle.field_kopfspalte
+    - field.field.paragraph.tabelle.field_kopfzeile
+    - field.field.paragraph.tabelle.field_sortierbar
+    - field.field.paragraph.tabelle.field_sortierrichtung
+    - field.field.paragraph.tabelle.field_sortierspalte
+    - field.field.paragraph.tabelle.field_tabellendaten
+    - field.field.paragraph.tabelle.field_titel
+    - field.field.paragraph.tabelle.field_zusammenfassung
+    - paragraphs.paragraphs_type.tabelle
+  module:
+    - tablefield
+_core:
+  default_config_hash: hbzmbJxrK7HoKblLLnuj9_sbqn0lWuf2cknY9e6TA5o
+id: paragraph.tabelle.default
+targetEntityType: paragraph
+bundle: tabelle
+mode: default
+content:
+  field_tabellendaten:
+    type: tablefield
+    label: hidden
+    settings:
+      row_header: true
+      column_header: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_titel:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_zusammenfassung:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  created: true
+  field_ebene: true
+  field_fusszeile: true
+  field_kopfspalte: true
+  field_kopfzeile: true
+  field_sortierbar: true
+  field_sortierrichtung: true
+  field_sortierspalte: true
+  status: true
+  uid: true

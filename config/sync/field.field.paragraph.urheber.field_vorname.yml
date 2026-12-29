@@ -1,0 +1,21 @@
+uuid: ba876a25-f1c1-4399-8b08-7e66b7b5d71a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_vorname
+    - paragraphs.paragraphs_type.urheber
+_core:
+  default_config_hash: I9xh06qU6uCjDO_TiXoEnOGVwbFGRZ0tTSEfeENJlk8
+id: paragraph.urheber.field_vorname
+field_name: field_vorname
+entity_type: paragraph
+bundle: urheber
+label: Vorname
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,11 @@
+uuid: 12ff13e7-cf94-4c20-96b7-f07813f2ddde
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 1noCXlegCr5HFehQRF1ViXy1jhU1jZ_sNN99a8Sj5jo
+id: front
+label: Startseite
+tags:
+  canonical_url: '[site:url]'
+  shortlink: '[site:url]'

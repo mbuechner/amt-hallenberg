@@ -1,0 +1,62 @@
+uuid: 06bbe4ba-ccc4-4012-b066-c4189d8f4161
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_kinder
+    - paragraphs.paragraphs_type.akkordeon
+    - paragraphs.paragraphs_type.downloadliste
+    - paragraphs.paragraphs_type.funktion
+    - paragraphs.paragraphs_type.galerie
+    - paragraphs.paragraphs_type.tabelle
+    - paragraphs.paragraphs_type.text
+    - paragraphs.paragraphs_type.ueberschrift
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: VoQmaKItqSGO2CfHXitvTw-2OMHYsRIOLDsoLtKFvqs
+id: paragraph.akkordeon.field_kinder
+field_name: field_kinder
+entity_type: paragraph
+bundle: akkordeon
+label: 'Enthaltene Abschnitte'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      text: text
+      ueberschrift: ueberschrift
+      galerie: galerie
+      downloadliste: downloadliste
+      tabelle: tabelle
+      akkordeon: akkordeon
+      funktion: funktion
+    negate: 0
+    target_bundles_drag_drop:
+      akkordeon:
+        weight: 5
+        enabled: true
+      downloadliste:
+        weight: 3
+        enabled: true
+      funktion:
+        weight: 6
+        enabled: true
+      galerie:
+        weight: 2
+        enabled: true
+      tabelle:
+        weight: 4
+        enabled: true
+      text:
+        weight: 0
+        enabled: true
+      ueberschrift:
+        weight: 1
+        enabled: true
+field_type: entity_reference_revisions

@@ -1,0 +1,23 @@
+uuid: b29f9f89-c354-4cc0-9347-150ec7e57f8b
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_seitenbeleg
+    - node.type.archiv_exemplar
+  module:
+    - options
+id: node.archiv_exemplar.field_ar_seitenbeleg
+field_name: field_ar_seitenbeleg
+entity_type: node
+bundle: archiv_exemplar
+label: 'Herkunft der Seitenangabe'
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: manuell
+default_value_callback: ''
+settings: {  }
+field_type: list_string

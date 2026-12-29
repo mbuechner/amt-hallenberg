@@ -1,0 +1,19 @@
+uuid: 86e63d11-e4b0-45b1-bcf3-cb097c9f9946
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_stempel
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_stempel
+field_name: field_ar_stempel
+entity_type: node
+bundle: archiv_exemplar
+label: Poststempel
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,81 @@
+uuid: 3a09d7ad-23ad-409f-972e-b4f264155ec8
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.bildverwendung.field_alternativtext
+    - field.field.paragraph.bildverwendung.field_bildlegende
+    - field.field.paragraph.bildverwendung.field_bildposition
+    - field.field.paragraph.bildverwendung.field_grossansicht
+    - field.field.paragraph.bildverwendung.field_linkziel
+    - field.field.paragraph.bildverwendung.field_medium
+    - field.field.paragraph.bildverwendung.field_quelle
+    - paragraphs.paragraphs_type.bildverwendung
+  module:
+    - link
+    - media_library
+    - text
+_core:
+  default_config_hash: AzYFVLKGcqxis5650TMYPqV6l1HzGpFei92k2diJdRY
+id: paragraph.bildverwendung.default
+targetEntityType: paragraph
+bundle: bildverwendung
+mode: default
+content:
+  field_alternativtext:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_bildlegende:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 4
+      placeholder: ''
+    third_party_settings: {  }
+  field_bildposition:
+    type: options_select
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_grossansicht:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_linkziel:
+    type: link_default
+    weight: 4
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_medium:
+    type: media_library_widget
+    weight: 0
+    region: content
+    settings:
+      media_types:
+        - image
+    third_party_settings: {  }
+  field_quelle:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 4
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true
+  uid: true

@@ -1,0 +1,23 @@
+uuid: 91f93184-d195-499c-9458-525cc061012b
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: hKEsBgsi0CMPdZhZEthkisPUBfFKfKPEXuxGgL3bLwU
+id: node.field_titelzusatz
+field_name: field_titelzusatz
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

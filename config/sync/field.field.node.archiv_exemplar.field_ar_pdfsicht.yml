@@ -1,0 +1,23 @@
+uuid: a82686b4-60c0-4cbd-b676-4c1828dda132
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_pdfsicht
+    - node.type.archiv_exemplar
+  module:
+    - options
+id: node.archiv_exemplar.field_ar_pdfsicht
+field_name: field_ar_pdfsicht
+entity_type: node
+bundle: archiv_exemplar
+label: 'Geplante Sichtbarkeit des Gesamt-PDF'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: privat
+default_value_callback: ''
+settings: {  }
+field_type: list_string

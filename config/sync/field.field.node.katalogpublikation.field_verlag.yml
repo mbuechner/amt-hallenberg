@@ -1,0 +1,21 @@
+uuid: 5101b00c-29d9-4fb2-97f4-198fcd9d450b
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_verlag
+    - node.type.katalogpublikation
+_core:
+  default_config_hash: wkpJjFobnvw_ASqSRMJXf1a-hshH70HTfpRvo1HTkjg
+id: node.katalogpublikation.field_verlag
+field_name: field_verlag
+entity_type: node
+bundle: katalogpublikation
+label: Verlag
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

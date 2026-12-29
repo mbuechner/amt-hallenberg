@@ -1,0 +1,143 @@
+uuid: 12a720e4-8fc9-470a-ac0a-c474ed8601ef
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.node.archiv_item.field_ar_beschreibung
+    - field.field.node.archiv_item.field_ar_bilder
+    - field.field.node.archiv_item.field_ar_bis
+    - field.field.node.archiv_item.field_ar_datum
+    - field.field.node.archiv_item.field_ar_einbettung
+    - field.field.node.archiv_item.field_ar_kennung
+    - field.field.node.archiv_item.field_ar_motiv
+    - field.field.node.archiv_item.field_ar_nachweis
+    - field.field.node.archiv_item.field_ar_nummer
+    - field.field.node.archiv_item.field_ar_ort
+    - field.field.node.archiv_item.field_ar_quelle
+    - field.field.node.archiv_item.field_ar_reihe
+    - field.field.node.archiv_item.field_ar_sperre
+    - field.field.node.archiv_item.field_ar_typ
+    - field.field.node.archiv_item.field_ar_urheber
+    - field.field.node.archiv_item.field_ar_verlag
+    - field.field.node.archiv_item.field_ar_verwendung
+    - field.field.node.archiv_item.field_ar_von
+    - field.field.node.archiv_item.field_ar_zugang
+    - node.type.archiv_item
+  module:
+    - user
+id: node.archiv_item.default
+targetEntityType: node
+bundle: archiv_item
+mode: default
+content:
+  field_ar_beschreibung:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_ar_bis:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_ar_datum:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_ar_motiv:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_ar_nachweis:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_ar_nummer:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_ar_ort:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_ar_reihe:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_ar_typ:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_ar_urheber:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_ar_verlag:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_ar_von:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_ar_bilder: true
+  field_ar_einbettung: true
+  field_ar_kennung: true
+  field_ar_quelle: true
+  field_ar_sperre: true
+  field_ar_verwendung: true
+  field_ar_zugang: true
+  langcode: true
+  search_api_attachments: true
+  search_api_excerpt: true

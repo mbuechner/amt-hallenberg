@@ -1,0 +1,25 @@
+uuid: 4377d9d7-665b-4752-9fb9-d21ce606816e
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_kopfzeile
+    - paragraphs.paragraphs_type.tabelle
+_core:
+  default_config_hash: eTCCe4S1tqFKHaJjIFB3yfGlJT7FIylfjPD3PJgsdm0
+id: paragraph.tabelle.field_kopfzeile
+field_name: field_kopfzeile
+entity_type: paragraph
+bundle: tabelle
+label: 'Erste Zeile als Kopfzeile'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Ja
+  off_label: Nein
+field_type: boolean

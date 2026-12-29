@@ -1,0 +1,11 @@
+uuid: f1cbb618-7184-401c-9101-fab8c919ef41
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Digitale Darstellung'
+type: archiv_digitalisat
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

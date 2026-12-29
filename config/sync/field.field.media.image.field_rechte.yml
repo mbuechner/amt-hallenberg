@@ -1,0 +1,21 @@
+uuid: 4ac99c13-7093-4e6a-aca9-fd67e4c1e7f8
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_rechte
+    - media.type.image
+_core:
+  default_config_hash: Nb2Im95sRZ3QvEToKzz3i9o_AoaU8_dtpdqw3-nS_UA
+id: media.image.field_rechte
+field_name: field_rechte
+entity_type: media
+bundle: image
+label: Rechteangaben
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

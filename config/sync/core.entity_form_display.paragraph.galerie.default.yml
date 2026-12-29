@@ -1,0 +1,60 @@
+uuid: cd9cb404-4cc0-4052-bf0e-24d2b66b086e
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.galerie.field_bilder
+    - field.field.paragraph.galerie.field_ebene
+    - field.field.paragraph.galerie.field_titel
+    - paragraphs.paragraphs_type.galerie
+  module:
+    - paragraphs
+_core:
+  default_config_hash: G4F4kthZuA1UA-hlXbqxeNiL7cI-gc9M3m7fPLQYdPk
+id: paragraph.galerie.default
+targetEntityType: paragraph
+bundle: galerie
+mode: default
+content:
+  field_bilder:
+    type: paragraphs
+    weight: 2
+    region: content
+    settings:
+      title: Eintrag
+      title_plural: Einträge
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_ebene:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_titel:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 20
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true
+  uid: true

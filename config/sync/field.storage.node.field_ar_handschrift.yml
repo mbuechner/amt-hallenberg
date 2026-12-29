@@ -1,0 +1,19 @@
+uuid: c584b0c8-87b9-4c64-a850-84a1e4bd6199
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_ar_handschrift
+field_name: field_ar_handschrift
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,19 @@
+uuid: 08525fba-35fc-44c5-8837-6aedbf9b9b4c
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_nummer
+    - node.type.archiv_item
+id: node.archiv_item.field_ar_nummer
+field_name: field_ar_nummer
+entity_type: node
+bundle: archiv_item
+label: Nummer
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

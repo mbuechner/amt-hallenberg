@@ -1,0 +1,24 @@
+uuid: 1b3c72ec-9637-4f7a-ac50-94836c19c35c
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_beleg
+    - node.type.archiv_aussage
+    - node.type.archiv_fundstelle
+id: node.archiv_aussage.field_ar_beleg
+field_name: field_ar_beleg
+entity_type: node
+bundle: archiv_aussage
+label: Fundstellen
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_fundstelle: archiv_fundstelle
+field_type: entity_reference

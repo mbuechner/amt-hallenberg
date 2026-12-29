@@ -1,0 +1,21 @@
+uuid: 775cd70c-41cf-47af-9635-ab5c0e3c27fc
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_seitenangabe
+    - node.type.literaturnachweis
+_core:
+  default_config_hash: RCo0Shwohj2M8yiReimz13St_CRQFGQj-mnPE4g1fec
+id: node.literaturnachweis.field_seitenangabe
+field_name: field_seitenangabe
+entity_type: node
+bundle: literaturnachweis
+label: Seitenangabe
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

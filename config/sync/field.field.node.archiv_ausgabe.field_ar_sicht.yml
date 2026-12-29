@@ -1,0 +1,23 @@
+uuid: 62f1e587-124a-4b41-8c1f-f4a793310311
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_sicht
+    - node.type.archiv_ausgabe
+  module:
+    - options
+id: node.archiv_ausgabe.field_ar_sicht
+field_name: field_ar_sicht
+entity_type: node
+bundle: archiv_ausgabe
+label: 'Geplante Sichtbarkeit'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: privat
+default_value_callback: ''
+settings: {  }
+field_type: list_string

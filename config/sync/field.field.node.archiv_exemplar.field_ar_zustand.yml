@@ -1,0 +1,19 @@
+uuid: 07310054-838d-473f-a307-9eff5a26d7c5
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_zustand
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_zustand
+field_name: field_ar_zustand
+entity_type: node
+bundle: archiv_exemplar
+label: Zustand
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

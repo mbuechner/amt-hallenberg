@@ -1,0 +1,24 @@
+uuid: 6187581b-0e56-492a-88a2-a5de14904724
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_bilder
+    - media.type.archiv_image
+    - node.type.archiv_item
+id: node.archiv_item.field_ar_bilder
+field_name: field_ar_bilder
+entity_type: node
+bundle: archiv_item
+label: Aufnahmen
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      archiv_image: archiv_image
+field_type: entity_reference

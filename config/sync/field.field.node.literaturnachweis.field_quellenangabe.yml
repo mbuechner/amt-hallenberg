@@ -1,0 +1,21 @@
+uuid: 6f605cfa-4695-4878-b3b1-faf15a75a335
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_quellenangabe
+    - node.type.literaturnachweis
+_core:
+  default_config_hash: uzJgrT9HAy5VcZ4t7nAql3AN0LBleOZzG4T6mRJWSII
+id: node.literaturnachweis.field_quellenangabe
+field_name: field_quellenangabe
+entity_type: node
+bundle: literaturnachweis
+label: Quellenangabe
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

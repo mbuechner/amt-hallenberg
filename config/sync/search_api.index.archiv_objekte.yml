@@ -1,0 +1,243 @@
+uuid: 7a9c1c29-99d1-4508-bcd8-7b90ccfcc285
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_beschreibung
+    - field.storage.node.field_ar_datum
+    - field.storage.node.field_ar_kennung
+    - field.storage.node.field_ar_motiv
+    - field.storage.node.field_ar_nummer
+    - field.storage.node.field_ar_ort
+    - field.storage.node.field_ar_reihe
+    - field.storage.node.field_ar_typ
+    - field.storage.node.field_ar_verlag
+    - search_api.server.amt_lokal
+  module:
+    - node
+    - taxonomy
+id: archiv_objekte
+name: 'Archiv · Private Objektsuche'
+description: 'Erschließungsdaten der Sammlungsobjekte für das Eigentümerkonto.'
+read_only: false
+field_settings:
+  art:
+    label: Objektart
+    datasource_id: 'entity:node'
+    property_path: 'field_ar_typ:entity:name'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_ar_typ
+      module:
+        - taxonomy
+  beschreibung:
+    label: Beschreibung
+    datasource_id: 'entity:node'
+    property_path: field_ar_beschreibung
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_ar_beschreibung
+  changed:
+    label: Geändert
+    datasource_id: 'entity:node'
+    property_path: changed
+    type: date
+    dependencies:
+      module:
+        - node
+  datum:
+    label: Datum
+    datasource_id: 'entity:node'
+    property_path: field_ar_datum
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_ar_datum
+  kennung:
+    label: Quellenkennung
+    datasource_id: 'entity:node'
+    property_path: field_ar_kennung
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_ar_kennung
+  motiv:
+    label: Motiv
+    datasource_id: 'entity:node'
+    property_path: 'field_ar_motiv:entity:name'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_ar_motiv
+      module:
+        - taxonomy
+  motiv_id:
+    label: Motiv
+    datasource_id: 'entity:node'
+    property_path: field_ar_motiv
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_ar_motiv
+  node_grants:
+    label: Zugriffsrechte
+    property_path: search_api_node_grants
+    type: string
+    indexed_locked: true
+    type_locked: true
+    hidden: true
+  nummer:
+    label: Nummer
+    datasource_id: 'entity:node'
+    property_path: field_ar_nummer
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_ar_nummer
+  ort:
+    label: Ort
+    datasource_id: 'entity:node'
+    property_path: 'field_ar_ort:entity:title'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_ar_ort
+      module:
+        - node
+  reihe:
+    label: Reihe
+    datasource_id: 'entity:node'
+    property_path: 'field_ar_reihe:entity:title'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_ar_reihe
+      module:
+        - node
+  sortierung:
+    label: Quellenkennung
+    datasource_id: 'entity:node'
+    property_path: field_ar_kennung
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_ar_kennung
+  status:
+    label: Freigabe
+    datasource_id: 'entity:node'
+    property_path: status
+    type: boolean
+    indexed_locked: true
+    type_locked: true
+    dependencies:
+      module:
+        - node
+  title:
+    label: Titel
+    datasource_id: 'entity:node'
+    property_path: title
+    type: text
+    dependencies:
+      module:
+        - node
+  typ_id:
+    label: Objektart
+    datasource_id: 'entity:node'
+    property_path: field_ar_typ
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_ar_typ
+  uid:
+    label: Besitzer
+    datasource_id: 'entity:node'
+    property_path: uid
+    type: integer
+    indexed_locked: true
+    type_locked: true
+    dependencies:
+      module:
+        - node
+  verlag:
+    label: Verlag
+    datasource_id: 'entity:node'
+    property_path: 'field_ar_verlag:entity:title'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_ar_verlag
+      module:
+        - node
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - archiv_item
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  content_access: {  }
+  custom_value: {  }
+  entity_type: {  }
+  ignore_character:
+    weights:
+      preprocess_index: -10
+      preprocess_query: -10
+    all_fields: false
+    fields:
+      - datum
+    ignorable: '(?<=^[0-9]{4})(?:-[0-9]{2}-[0-9]{2}$)'
+    ignorable_classes: {  }
+  ignorecase:
+    weights:
+      preprocess_index: -5
+      preprocess_query: -5
+    all_fields: false
+    fields:
+      - art
+      - beschreibung
+      - datum
+      - kennung
+      - motiv
+      - nummer
+      - ort
+      - reihe
+      - title
+      - verlag
+  language_with_fallback: {  }
+  rendered_item: {  }
+  tokenizer:
+    weights:
+      preprocess_index: -2
+      preprocess_query: -2
+    all_fields: false
+    fields:
+      - art
+      - beschreibung
+      - datum
+      - kennung
+      - motiv
+      - nummer
+      - ort
+      - reihe
+      - title
+      - verlag
+    spaces: ''
+    ignored: ''
+    overlap_cjk: 1
+    minimum_word_size: '2'
+tracker_settings:
+  default:
+    indexing_order: fifo
+options:
+  cron_limit: 25
+  delete_on_fail: true
+  index_directly: true
+  track_changes_in_references: true
+server: amt_lokal

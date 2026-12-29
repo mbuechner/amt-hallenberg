@@ -1,0 +1,19 @@
+uuid: 01021e4b-2530-4377-ba67-4bb3f516a7e6
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_quelle
+    - node.type.archiv_place
+id: node.archiv_place.field_ar_quelle
+field_name: field_ar_quelle
+entity_type: node
+bundle: archiv_place
+label: Herkunftsschlüssel
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

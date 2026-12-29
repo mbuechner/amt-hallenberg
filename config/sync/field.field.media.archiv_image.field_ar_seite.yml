@@ -1,0 +1,24 @@
+uuid: 7e53e18d-f295-4c5f-b0ca-7904faaa40ae
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_ar_seite
+    - media.type.archiv_image
+    - taxonomy.vocabulary.archiv_image_type
+id: media.archiv_image.field_ar_seite
+field_name: field_ar_seite
+entity_type: media
+bundle: archiv_image
+label: Bildseite
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      archiv_image_type: archiv_image_type
+field_type: entity_reference

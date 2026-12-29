@@ -1,0 +1,25 @@
+uuid: 96a1de42-f020-4c26-bd0d-d0d632c44273
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sortierrichtung
+    - paragraphs.paragraphs_type.tabelle
+  module:
+    - options
+_core:
+  default_config_hash: VpD5mlZPVwvIFaYbFRBX69n2N7UoKJdXTjYLuLK3obw
+id: paragraph.tabelle.field_sortierrichtung
+field_name: field_sortierrichtung
+entity_type: paragraph
+bundle: tabelle
+label: 'Anfängliche Sortierrichtung'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: ascending
+default_value_callback: ''
+settings: {  }
+field_type: list_string

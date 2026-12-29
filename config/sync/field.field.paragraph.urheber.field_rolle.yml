@@ -1,0 +1,25 @@
+uuid: 62e1e02f-5bfe-4933-b9f5-f294dcf791e8
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_rolle
+    - paragraphs.paragraphs_type.urheber
+  module:
+    - options
+_core:
+  default_config_hash: 9lfMyhMQI28gf6qDOcTLV6PeTYv7QDLNkRbnS_osAeM
+id: paragraph.urheber.field_rolle
+field_name: field_rolle
+entity_type: paragraph
+bundle: urheber
+label: Rolle
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: autor
+default_value_callback: ''
+settings: {  }
+field_type: list_string

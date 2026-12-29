@@ -1,0 +1,22 @@
+uuid: 20c3d74a-e92d-4e60-a672-1742c093d5fc
+langcode: de
+status: true
+dependencies:
+  module:
+    - datetime
+    - node
+_core:
+  default_config_hash: 2UbK2YBPCvTtfi6-FYFN8Q9yh8f-3fcfIGxpSI4r8fU
+id: node.field_abrufdatum
+field_name: field_abrufdatum
+entity_type: node
+type: datetime
+settings:
+  datetime_type: date
+module: datetime
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

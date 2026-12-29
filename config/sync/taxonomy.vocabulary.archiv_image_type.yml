@@ -1,0 +1,9 @@
+uuid: 1b9424db-f59a-4e83-9cff-c6eed6ec84b6
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Bildseite'
+vid: archiv_image_type
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,15 @@
+uuid: 9d61d4b2-9529-49ec-9c19-2d0f22c547e0
+langcode: de
+status: true
+dependencies: {  }
+name: archiv_klein
+label: 'Archiv · 480 × 320'
+effects:
+  4f9ae4a4-1a6e-4ddb-9b47-9994870a86d4:
+    uuid: 4f9ae4a4-1a6e-4ddb-9b47-9994870a86d4
+    id: image_scale
+    weight: null
+    data:
+      width: 480
+      height: 320
+      upscale: false

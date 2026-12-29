@@ -1,0 +1,30 @@
+uuid: 1f7f062b-1132-4fbc-bd8e-eaeed9b42a00
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_ar_sicherheit
+field_name: field_ar_sicherheit
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: hypothese
+      label: Hypothese
+    -
+      value: strittig
+      label: Strittig
+    -
+      value: belegt
+      label: Belegt
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,9 @@
+uuid: df7082b0-e258-4648-9165-ce7997a9515b
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Motiv'
+vid: archiv_image_tag
+description: null
+weight: 0
+new_revision: false

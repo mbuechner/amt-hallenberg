@@ -1,0 +1,11 @@
+uuid: 913415d4-5467-4c81-ad70-04dde7631dcf
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Forschungsaussage'
+type: archiv_aussage
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

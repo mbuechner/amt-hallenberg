@@ -1,0 +1,39 @@
+uuid: 52830fea-523d-486b-9dc7-e69c97a640b8
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.ueberschrift.field_ebene
+    - field.field.paragraph.ueberschrift.field_titel
+    - paragraphs.paragraphs_type.ueberschrift
+_core:
+  default_config_hash: KHjYHdt15yiGXPqQgLVE0WxExsIT--85kILWua32-IE
+id: paragraph.ueberschrift.default
+targetEntityType: paragraph
+bundle: ueberschrift
+mode: default
+content:
+  field_ebene:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_titel:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 20
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true
+  uid: true

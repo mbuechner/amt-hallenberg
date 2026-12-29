@@ -1,0 +1,22 @@
+uuid: 996cc016-5aad-4480-9f0c-f51dcb508837
+langcode: de
+status: true
+dependencies:
+  module:
+    - media
+    - node
+_core:
+  default_config_hash: Z1trid8EO8HvYv-I3CaFtviD9Eep5Rfmc8vFZFd1qog
+id: node.field_titelbild
+field_name: field_titelbild
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

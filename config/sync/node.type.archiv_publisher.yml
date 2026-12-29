@@ -1,0 +1,11 @@
+uuid: 69dd8285-67c4-4aa1-95d3-3b701239d140
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Organisation'
+type: archiv_publisher
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

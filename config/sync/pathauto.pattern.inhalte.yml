@@ -1,0 +1,16 @@
+uuid: b747db23-eaf3-4415-8192-18d729d1693c
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: jqaPpg5Iw884DdWSgppbHcR2_jpge14mwKM189L3O8k
+id: inhalte
+label: Inhaltstitel
+type: 'canonical_entities:node'
+pattern: '/[node:title]'
+selection_criteria: {  }
+selection_logic: and
+weight: 10
+relationships: {  }

@@ -1,0 +1,30 @@
+uuid: d0532bcd-c717-4ab3-bd96-5ba40ff39d9f
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_ar_sicht
+field_name: field_ar_sicht
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: privat
+      label: Privat
+    -
+      value: eingeschraenkt
+      label: Eingeschränkt
+    -
+      value: oeffentlich
+      label: Öffentlich
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,21 @@
+uuid: 33522301-4f8e-49b6-92df-0ecda421226f
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_zusammenfassung
+    - paragraphs.paragraphs_type.tabelle
+_core:
+  default_config_hash: QgT8YMstsS6Z2AHeJUbtw3fNMCxxE1ItlZSuBg6iaoo
+id: paragraph.tabelle.field_zusammenfassung
+field_name: field_zusammenfassung
+entity_type: paragraph
+bundle: tabelle
+label: Zusammenfassung
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

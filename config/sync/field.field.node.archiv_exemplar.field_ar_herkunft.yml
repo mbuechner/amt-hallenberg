@@ -1,0 +1,19 @@
+uuid: 2502ed59-f34b-479b-b88d-0125723cf64c
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_herkunft
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_herkunft
+field_name: field_ar_herkunft
+entity_type: node
+bundle: archiv_exemplar
+label: Provenienz
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

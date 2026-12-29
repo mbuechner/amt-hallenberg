@@ -1,0 +1,19 @@
+uuid: 5e3aae52-4212-46e8-a3ae-04f5e2940646
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_aufdruck
+    - node.type.archiv_bestandteil
+id: node.archiv_bestandteil.field_ar_aufdruck
+field_name: field_ar_aufdruck
+entity_type: node
+bundle: archiv_bestandteil
+label: 'Aufgedruckte Seitenzahl oder Blattangabe'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

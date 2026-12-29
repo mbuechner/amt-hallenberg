@@ -1,0 +1,51 @@
+uuid: a1a7942c-02ff-4b60-8ff4-d8c34848ef46
+langcode: de
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.article.body
+    - field.field.node.article.field_autor
+    - field.field.node.article.field_image
+    - field.field.node.article.field_nachrichtendatum
+    - field.field.node.article.field_titelbild
+    - image.style.medium
+    - node.type.article
+  module:
+    - image
+    - text
+    - user
+id: node.article.teaser
+targetEntityType: node
+bundle: article
+mode: teaser
+content:
+  body:
+    type: text_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: -1
+    region: content
+  links:
+    weight: 100
+    region: content
+hidden:
+  field_autor: true
+  field_nachrichtendatum: true
+  field_titelbild: true
+  langcode: true
+  search_api_attachments: true
+  search_api_excerpt: true

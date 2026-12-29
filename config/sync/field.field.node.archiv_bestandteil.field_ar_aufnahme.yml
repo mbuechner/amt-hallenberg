@@ -1,0 +1,24 @@
+uuid: 52bcd6dc-fd39-4d7c-85ed-8a4f38f18a05
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_aufnahme
+    - media.type.archiv_image
+    - node.type.archiv_bestandteil
+id: node.archiv_bestandteil.field_ar_aufnahme
+field_name: field_ar_aufnahme
+entity_type: node
+bundle: archiv_bestandteil
+label: 'Übernommener Originalscan'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      archiv_image: archiv_image
+field_type: entity_reference

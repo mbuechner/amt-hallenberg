@@ -1,0 +1,11 @@
+uuid: fa2b562c-a7e4-4361-b95a-399687bdc709
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: SayD0nC3VuyZKeJUUVlHN8y2a3OzXaH5Aa0AkZZJyj8
+name: Publikationsart
+vid: publikationsart
+description: 'Form einer Publikation im historischen Katalog.'
+weight: 1
+new_revision: false

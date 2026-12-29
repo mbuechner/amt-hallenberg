@@ -1,0 +1,29 @@
+uuid: 5861c812-9f49-452b-b6a7-85241e1f6e57
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_literaturkategorie
+    - node.type.literaturnachweis
+    - taxonomy.vocabulary.literaturkategorie
+_core:
+  default_config_hash: W7HyFg0bJz7CKeREuMF4_Ww5bJBh5eG0z12yFIz8-P4
+id: node.literaturnachweis.field_literaturkategorie
+field_name: field_literaturkategorie
+entity_type: node
+bundle: literaturnachweis
+label: Literaturkategorie
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      literaturkategorie: literaturkategorie
+    sort:
+      field: _none
+    auto_create: false
+field_type: entity_reference

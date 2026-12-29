@@ -1,0 +1,21 @@
+uuid: 842bb121-0cd7-47d9-9a46-81086673e30b
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_alternativtext
+    - paragraphs.paragraphs_type.bildverwendung
+_core:
+  default_config_hash: tTEpaJWZcXB3BOi7tW-lPpFiR8rQwuv8N_m7slZwQV8
+id: paragraph.bildverwendung.field_alternativtext
+field_name: field_alternativtext
+entity_type: paragraph
+bundle: bildverwendung
+label: 'Abweichender Alternativtext'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

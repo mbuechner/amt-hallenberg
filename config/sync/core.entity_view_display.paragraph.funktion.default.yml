@@ -1,0 +1,32 @@
+uuid: 3a645a7a-f180-4a3d-aeb7-a806f5688434
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.funktion.field_ebene
+    - field.field.paragraph.funktion.field_funktionsart
+    - field.field.paragraph.funktion.field_funktionsziel
+    - field.field.paragraph.funktion.field_titel
+    - paragraphs.paragraphs_type.funktion
+_core:
+  default_config_hash: QQrv1k4P4LOb_hJzwp9zvUrKxZKLPiiFvHcUOB0vtew
+id: paragraph.funktion.default
+targetEntityType: paragraph
+bundle: funktion
+mode: default
+content:
+  field_titel:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_ebene: true
+  field_funktionsart: true
+  field_funktionsziel: true
+  status: true
+  uid: true

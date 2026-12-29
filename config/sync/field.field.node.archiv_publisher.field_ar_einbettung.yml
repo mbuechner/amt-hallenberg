@@ -1,0 +1,21 @@
+uuid: 5812a15d-0a48-4221-9810-fdc7ffd5637b
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_einbettung
+    - node.type.archiv_publisher
+id: node.archiv_publisher.field_ar_einbettung
+field_name: field_ar_einbettung
+entity_type: node
+bundle: archiv_publisher
+label: 'Eingebettete Bilder'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+field_type: entity_reference

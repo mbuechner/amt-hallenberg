@@ -3,7 +3,7 @@ type: theme
 description: 'Geschichts- und Ahnenforschung im Haseltal auf Basis von Bootstrap 5.'
 base theme: bootstrap5
 logo: amt-hallenberg.svg
-core_version_requirement: ^11.4
+core_version_requirement: ^11.5 || ^12
 features:
   - favicon
   - logo

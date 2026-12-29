@@ -1,0 +1,22 @@
+uuid: ba1d9779-edbd-46bf-94a9-58d5391b2d6e
+langcode: de
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.archiv_image_tag
+id: taxonomy_term.archiv_image_tag.status
+field_name: status
+entity_type: taxonomy_term
+bundle: archiv_image_tag
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

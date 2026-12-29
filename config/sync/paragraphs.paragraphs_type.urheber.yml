@@ -1,0 +1,12 @@
+uuid: 9b510e9c-d197-4d65-8eaf-90a7f451ad09
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: idTKsePJIJri1G1bW8FMj8vQKFH9qGLXnSRyfI7xH7o
+id: urheber
+label: Urheberangabe
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

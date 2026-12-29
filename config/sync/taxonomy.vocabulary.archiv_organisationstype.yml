@@ -1,0 +1,9 @@
+uuid: adc3ced8-3381-4a4a-8161-1e88255909ac
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Organisationsart'
+vid: archiv_organisationstype
+description: null
+weight: 0
+new_revision: false

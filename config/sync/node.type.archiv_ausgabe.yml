@@ -1,0 +1,11 @@
+uuid: 27ea4043-57d5-4437-aaad-92a26f536bdb
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Ausgabe'
+type: archiv_ausgabe
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

@@ -1,0 +1,25 @@
+uuid: f169718b-cfea-4709-8875-c98dcffeeb69
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_grossansicht
+    - paragraphs.paragraphs_type.bildverwendung
+_core:
+  default_config_hash: GGTL-gsc6sxz0NCoLKmh5AH5rSoFfp_BO3nJCbvTaRo
+id: paragraph.bildverwendung.field_grossansicht
+field_name: field_grossansicht
+entity_type: paragraph
+bundle: bildverwendung
+label: 'Großansicht öffnen'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Ja
+  off_label: Nein
+field_type: boolean

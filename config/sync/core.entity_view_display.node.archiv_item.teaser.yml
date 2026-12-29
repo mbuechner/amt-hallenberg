@@ -1,0 +1,95 @@
+uuid: a2c2a5f4-c911-4323-9231-29610f99ab59
+langcode: de
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.archiv_item.field_ar_beschreibung
+    - field.field.node.archiv_item.field_ar_bilder
+    - field.field.node.archiv_item.field_ar_bis
+    - field.field.node.archiv_item.field_ar_datum
+    - field.field.node.archiv_item.field_ar_einbettung
+    - field.field.node.archiv_item.field_ar_kennung
+    - field.field.node.archiv_item.field_ar_motiv
+    - field.field.node.archiv_item.field_ar_nachweis
+    - field.field.node.archiv_item.field_ar_nummer
+    - field.field.node.archiv_item.field_ar_ort
+    - field.field.node.archiv_item.field_ar_quelle
+    - field.field.node.archiv_item.field_ar_reihe
+    - field.field.node.archiv_item.field_ar_sperre
+    - field.field.node.archiv_item.field_ar_typ
+    - field.field.node.archiv_item.field_ar_urheber
+    - field.field.node.archiv_item.field_ar_verlag
+    - field.field.node.archiv_item.field_ar_verwendung
+    - field.field.node.archiv_item.field_ar_von
+    - field.field.node.archiv_item.field_ar_zugang
+    - node.type.archiv_item
+  module:
+    - user
+id: node.archiv_item.teaser
+targetEntityType: node
+bundle: archiv_item
+mode: teaser
+content:
+  field_ar_datum:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_ar_motiv:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_ar_ort:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_ar_typ:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_ar_verlag:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_ar_beschreibung: true
+  field_ar_bilder: true
+  field_ar_bis: true
+  field_ar_einbettung: true
+  field_ar_kennung: true
+  field_ar_nachweis: true
+  field_ar_nummer: true
+  field_ar_quelle: true
+  field_ar_reihe: true
+  field_ar_sperre: true
+  field_ar_urheber: true
+  field_ar_verwendung: true
+  field_ar_von: true
+  field_ar_zugang: true
+  langcode: true
+  search_api_attachments: true
+  search_api_excerpt: true

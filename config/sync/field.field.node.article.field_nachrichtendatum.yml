@@ -1,0 +1,23 @@
+uuid: 5e5e7bdc-97c1-4792-b2f1-3a97f071e203
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_nachrichtendatum
+    - node.type.article
+  module:
+    - datetime
+_core:
+  default_config_hash: F-e7QgOHFIsBxughYZwnwQa9FPXco7WS_FCNi3gsRyw
+id: node.article.field_nachrichtendatum
+field_name: field_nachrichtendatum
+entity_type: node
+bundle: article
+label: Nachrichtendatum
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

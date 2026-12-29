@@ -14,6 +14,9 @@ use Drupal\views\Plugin\views\row\RowPluginBase;
 final class SearchResult extends RowPluginBase {
 
   public function render($row) {
+    if (!$row instanceof \Drupal\search_api\Plugin\views\ResultRow) {
+      return [];
+    }
     $node = $row->_item->getOriginalObject()->getValue();
     if (!PublicSearchText::eligible($node)) {
       return [];

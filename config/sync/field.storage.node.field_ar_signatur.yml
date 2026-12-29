@@ -1,0 +1,19 @@
+uuid: edc0d539-ed76-4266-9cd2-366e3f8eef9a
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_ar_signatur
+field_name: field_ar_signatur
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

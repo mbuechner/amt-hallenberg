@@ -1,0 +1,27 @@
+uuid: 9175a71a-287c-4eef-afda-8ee34b8d5fc0
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sortierspalte
+    - paragraphs.paragraphs_type.tabelle
+_core:
+  default_config_hash: U9DLy_6nnN8wlWeZUWbAwHVja7KHANHyT-R8jlepBzU
+id: paragraph.tabelle.field_sortierspalte
+field_name: field_sortierspalte
+entity_type: paragraph
+bundle: tabelle
+label: 'Anfängliche Sortierspalte'
+description: 'Die erste Spalte hat den Index 0.'
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  min: 0
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

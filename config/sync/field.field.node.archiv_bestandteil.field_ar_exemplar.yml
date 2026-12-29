@@ -1,0 +1,24 @@
+uuid: 23fdef65-28c2-447c-8207-c89e7a3880b5
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_exemplar
+    - node.type.archiv_bestandteil
+    - node.type.archiv_exemplar
+id: node.archiv_bestandteil.field_ar_exemplar
+field_name: field_ar_exemplar
+entity_type: node
+bundle: archiv_bestandteil
+label: Exemplar
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_exemplar: archiv_exemplar
+field_type: entity_reference

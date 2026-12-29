@@ -1,0 +1,22 @@
+uuid: 52692913-bba1-4752-9592-1de34a8bc960
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+_core:
+  default_config_hash: gEpb-pnBefufBdrI7URsQxYKUxRaetyeyF_l0WVgdaY
+id: node.field_schlagwoerter
+field_name: field_schlagwoerter
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

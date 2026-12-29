@@ -16,7 +16,7 @@
     ],
     "require": {
         "composer/installers": "^2.3",
-        "drupal/bootstrap5": "^4.0",
+        "drupal/bootstrap5": "^5.0@beta",
         "drupal/contact": "^1.0",
         "drupal/core": "^11.5.1",
         "drupal/core-composer-scaffold": "^11.4",
@@ -34,7 +34,9 @@
         "drupal/search_api_exclude_entity": "^3.0",
         "drupal/simple_sitemap": "^4.2",
         "drupal/tablefield": "^3.0",
-        "drupal/view_unpublished": "^1.6",
+        "drupal/token_browser": "^1.0",
+        "drupal/token_or": "^3.0@beta",
+        "drupal/view_unpublished": "^2.0@beta",
         "drush/drush": "^13.8"
     },
     "conflict": {

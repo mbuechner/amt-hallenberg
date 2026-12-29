@@ -1,0 +1,22 @@
+uuid: 97c91818-ac60-481b-b610-908f65a5c218
+langcode: de
+status: true
+dependencies:
+  config:
+    - node.type.archiv_test
+id: node.archiv_test.status
+field_name: status
+entity_type: node
+bundle: archiv_test
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

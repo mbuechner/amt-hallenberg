@@ -1,0 +1,21 @@
+uuid: 3678360d-ee50-4302-afb9-5a9e5f7abd86
+langcode: de
+status: true
+dependencies:
+  module:
+    - comment
+    - contact
+    - media
+    - system
+_core:
+  default_config_hash: Tus1ZTNXKIOnrennR1hnTbc7wUPBXHTUm5UdCpEhJSk
+id: anonymous
+label: Gast
+weight: 0
+is_admin: false
+permissions:
+  - 'access comments'
+  - 'access content'
+  - 'access site-wide contact form'
+  - 'post comments'
+  - 'view media'

@@ -1,0 +1,23 @@
+uuid: b68668b2-fc0d-4ea2-96cc-0bfac4ca3cf9
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_ar_download
+    - media.type.archiv_image
+id: media.archiv_image.field_ar_download
+field_name: field_ar_download
+entity_type: media
+bundle: archiv_image
+label: Download
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

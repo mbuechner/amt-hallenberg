@@ -1,0 +1,13 @@
+uuid: e05e4aa2-3cf3-41c4-a4b2-614ce7a8a9d2
+langcode: de
+status: true
+dependencies: {  }
+id: archiv_image
+label: 'Archiv · private Aufnahme'
+description: null
+source: image
+queue_thumbnail_downloads: false
+new_revision: true
+source_configuration:
+  source_field: field_ar_scan
+field_map: {  }

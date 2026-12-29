@@ -1,0 +1,53 @@
+uuid: e51c2dd2-28a2-4519-9299-804df3fc23d2
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.bildverwendung.field_alternativtext
+    - field.field.paragraph.bildverwendung.field_bildlegende
+    - field.field.paragraph.bildverwendung.field_bildposition
+    - field.field.paragraph.bildverwendung.field_grossansicht
+    - field.field.paragraph.bildverwendung.field_linkziel
+    - field.field.paragraph.bildverwendung.field_medium
+    - field.field.paragraph.bildverwendung.field_quelle
+    - paragraphs.paragraphs_type.bildverwendung
+  module:
+    - text
+_core:
+  default_config_hash: s6_qYRgaFy2ri_xRHts11yC39Oda_rLi4B-wbOMeNrs
+id: paragraph.bildverwendung.default
+targetEntityType: paragraph
+bundle: bildverwendung
+mode: default
+content:
+  field_bildlegende:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_medium:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_quelle:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  created: true
+  field_alternativtext: true
+  field_bildposition: true
+  field_grossansicht: true
+  field_linkziel: true
+  status: true
+  uid: true

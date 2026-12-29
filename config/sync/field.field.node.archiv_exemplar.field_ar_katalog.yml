@@ -1,0 +1,19 @@
+uuid: 808d0216-7e7a-4a7b-ab32-562c0d1b082e
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_katalog
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_katalog
+field_name: field_ar_katalog
+entity_type: node
+bundle: archiv_exemplar
+label: 'Externer Katalog- oder Digitalisatlink (https)'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

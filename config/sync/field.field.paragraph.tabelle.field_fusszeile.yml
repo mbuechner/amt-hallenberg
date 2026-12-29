@@ -1,0 +1,25 @@
+uuid: 0e24c61d-fb27-4c5f-b6ec-d83fc095ef3e
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_fusszeile
+    - paragraphs.paragraphs_type.tabelle
+_core:
+  default_config_hash: MfSzOPGpiMKW_hwdMtUgqPToK5nlTfIj6Qt-fTUJGdE
+id: paragraph.tabelle.field_fusszeile
+field_name: field_fusszeile
+entity_type: paragraph
+bundle: tabelle
+label: 'Letzte Zeile als Fußzeile'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Ja
+  off_label: Nein
+field_type: boolean

@@ -1,0 +1,56 @@
+uuid: da3b9609-3956-4638-b4a7-25f029dee074
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.node.archiv_page.field_ar_anhaenge
+    - field.field.node.archiv_page.field_ar_einbettung
+    - field.field.node.archiv_page.field_ar_quelle
+    - field.field.node.archiv_page.field_ar_sperre
+    - field.field.node.archiv_page.field_ar_text
+    - field.field.node.archiv_page.field_ar_zugang
+    - node.type.archiv_page
+  module:
+    - file
+    - user
+id: node.archiv_page.default
+targetEntityType: node
+bundle: archiv_page
+mode: default
+content:
+  field_ar_anhaenge:
+    type: file_default
+    label: above
+    settings:
+      use_description_as_link_text: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_ar_quelle:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_ar_text:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_ar_einbettung: true
+  field_ar_sperre: true
+  field_ar_zugang: true
+  langcode: true
+  search_api_attachments: true
+  search_api_excerpt: true

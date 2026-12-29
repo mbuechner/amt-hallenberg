@@ -1,0 +1,22 @@
+uuid: b7574b4b-4fd4-4817-8d93-158eb663f808
+langcode: de
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - paragraphs
+_core:
+  default_config_hash: OC613CRXnFHREMXVZXKNOm3WN1WAA5XT0UerNrkxyPM
+id: paragraph.field_dokumente
+field_name: field_dokumente
+entity_type: paragraph
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

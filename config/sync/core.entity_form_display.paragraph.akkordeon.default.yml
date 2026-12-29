@@ -1,0 +1,60 @@
+uuid: 9f1b63c6-44c9-47cf-9564-c488608326f0
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.akkordeon.field_ebene
+    - field.field.paragraph.akkordeon.field_kinder
+    - field.field.paragraph.akkordeon.field_titel
+    - paragraphs.paragraphs_type.akkordeon
+  module:
+    - paragraphs
+_core:
+  default_config_hash: JBmJu0mttZrB_CdAbtneVdPGegEKrvBRULWs-LBzlMQ
+id: paragraph.akkordeon.default
+targetEntityType: paragraph
+bundle: akkordeon
+mode: default
+content:
+  field_ebene:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_kinder:
+    type: paragraphs
+    weight: 2
+    region: content
+    settings:
+      title: Eintrag
+      title_plural: Einträge
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_titel:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 20
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true
+  uid: true

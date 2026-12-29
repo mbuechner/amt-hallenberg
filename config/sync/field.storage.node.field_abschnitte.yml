@@ -1,0 +1,23 @@
+uuid: 1183e440-094e-4c2a-a824-dfe3c9a6ab5d
+langcode: de
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - node
+    - paragraphs
+_core:
+  default_config_hash: yZWY4Z9XriBlkYyjrpiGbqUJwCeg0b1CkCgpgsjUAT8
+id: node.field_abschnitte
+field_name: field_abschnitte
+entity_type: node
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,12 @@
+uuid: 2ad86ccc-345e-4162-bedf-7d397e7852af
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: JHCqWD0SELoeTUjuY5VW6V5lKXbeBfZaobmvBYbncbo
+id: akkordeon
+label: Akkordeon
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

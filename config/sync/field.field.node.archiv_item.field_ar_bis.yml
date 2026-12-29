@@ -1,0 +1,19 @@
+uuid: d8bd57ed-d04b-4fba-99a2-3379da11c3d3
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_bis
+    - node.type.archiv_item
+id: node.archiv_item.field_ar_bis
+field_name: field_ar_bis
+entity_type: node
+bundle: archiv_item
+label: Ende
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,24 @@
+uuid: 53dd517d-f042-4876-a954-e4b1817e7c88
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_vorne
+    - media.type.archiv_image
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_vorne
+field_name: field_ar_vorne
+entity_type: node
+bundle: archiv_exemplar
+label: Vorderseite
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      archiv_image: archiv_image
+field_type: entity_reference

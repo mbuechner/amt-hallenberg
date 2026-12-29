@@ -1,0 +1,24 @@
+uuid: e1f1e930-b89f-4a9b-8c0d-0a245d5798b5
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_ausgabe
+    - node.type.archiv_ausgabe
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_ausgabe
+field_name: field_ar_ausgabe
+entity_type: node
+bundle: archiv_exemplar
+label: Ausgabe
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_ausgabe: archiv_ausgabe
+field_type: entity_reference

@@ -1,0 +1,19 @@
+uuid: 654f404b-8c1c-4b3a-8441-d9e92f12899f
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_signatur
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_signatur
+field_name: field_ar_signatur
+entity_type: node
+bundle: archiv_exemplar
+label: Signatur
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

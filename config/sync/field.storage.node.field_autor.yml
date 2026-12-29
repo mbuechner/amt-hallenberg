@@ -1,0 +1,23 @@
+uuid: 5e570184-b83f-45b9-baf6-78604d2efba5
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 4DmO7QjDys5gGjQBKv8hlPo_PmxY1ADBkDB7UEXD_S0
+id: node.field_autor
+field_name: field_autor
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

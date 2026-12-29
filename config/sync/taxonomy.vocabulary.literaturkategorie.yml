@@ -1,0 +1,11 @@
+uuid: d875fc03-d3b0-4d3d-b63f-1dab99ee6c59
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 4oZX-WfK_GnB8kyHwATLF-LoCiuc4zHejjv2o8-3VHE
+name: Literaturkategorie
+vid: literaturkategorie
+description: 'Historische Kategorien des Literaturverzeichnisses.'
+weight: 0
+new_revision: false

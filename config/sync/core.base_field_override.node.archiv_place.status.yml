@@ -1,0 +1,22 @@
+uuid: 5a3bc75e-5e40-4322-9882-30fc265b61fc
+langcode: de
+status: true
+dependencies:
+  config:
+    - node.type.archiv_place
+id: node.archiv_place.status
+field_name: status
+entity_type: node
+bundle: archiv_place
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

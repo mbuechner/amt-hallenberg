@@ -1,0 +1,41 @@
+uuid: bef85ee4-5ec7-4cab-9f1f-06a6342ac89c
+langcode: de
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+_core:
+  default_config_hash: nBFDzeNFPRRrTTEblspqeXGc2Vwt5jzTiWif4tpUpWY
+id: paragraph.field_ebene
+field_name: field_ebene
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: h1
+      label: 'Überschrift 1'
+    -
+      value: h2
+      label: 'Überschrift 2'
+    -
+      value: h3
+      label: 'Überschrift 3'
+    -
+      value: h4
+      label: 'Überschrift 4'
+    -
+      value: h5
+      label: 'Überschrift 5'
+    -
+      value: h6
+      label: 'Überschrift 6'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

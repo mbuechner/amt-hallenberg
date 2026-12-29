@@ -1,0 +1,21 @@
+uuid: 0903e74d-2687-4ec5-807b-2a0575e75bc6
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_quelle
+    - paragraphs.paragraphs_type.bildverwendung
+_core:
+  default_config_hash: gd8u_ksc4z8YM5DYCoJ8UXqbWLSeKPFJjO9FKt0IVSY
+id: paragraph.bildverwendung.field_quelle
+field_name: field_quelle
+entity_type: paragraph
+bundle: bildverwendung
+label: Bildquelle
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

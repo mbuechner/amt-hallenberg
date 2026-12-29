@@ -1,0 +1,10 @@
+uuid: 0eaba143-5427-40ac-a2da-d08154733aa0
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: q7pDV2d9qFh1IVqvymOxUUYGSziZDeg961wURC0cSLs
+id: medium
+label: 'Standard-Datum mittellang'
+locked: false
+pattern: 'D j M Y - H:i'

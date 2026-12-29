@@ -117,7 +117,7 @@ final class Gliederung {
       $url=$n->field_ar_katalog->value;
       self::check(!$url || (filter_var($url,FILTER_VALIDATE_URL) && str_starts_with($url,'https://')),'Bitte einen vollständigen HTTPS-Link verwenden.');
       $pdf=$n->field_ar_pdf->entity;
-      self::check($n->field_ar_pdf->isEmpty() || ($pdf && $pdf->getMimeType()==='application/pdf' &&
+      self::check($n->field_ar_pdf->isEmpty() || ($pdf instanceof \Drupal\file\FileInterface && $pdf->getMimeType()==='application/pdf' &&
         str_starts_with($pdf->getFileUri(),'private://archiv/werke/')),'Nur ein privates Gesamt-PDF ist zulässig.');
       self::check(!$n->field_ar_pdfdownload->value || ($pdf && $n->field_ar_pdfsicht->value==='oeffentlich'),'Ein Download braucht ein öffentlich vorgesehenes PDF.');
       if (isset($old) && !$old->field_ar_pdf->isEmpty() && !$old->field_ar_pdf->equals($n->field_ar_pdf)) {
@@ -153,7 +153,7 @@ final class Gliederung {
       $file=$n->field_ar_datei->entity;
       self::check(isset(self::FORMATS[$kind]) && (in_array($kind,['ocr','transkription'],TRUE)
         ? ($text && $n->field_ar_datei->isEmpty())
-        : (!$text && $file && str_starts_with($file->getFileUri(),'private://archiv/werke/'))),
+        : (!$text && $file instanceof \Drupal\file\FileInterface && str_starts_with($file->getFileUri(),'private://archiv/werke/'))),
         'Für OCR und Transkription bitte Text eingeben. Für eine Bildansicht eine private Datei wählen.');
       self::check(!$n->field_ar_angebot->value || ($file && $n->field_ar_sicht->value==='oeffentlich' && in_array($kind,['web','detail'],TRUE)),
         'Ein Download ist nur für eine öffentlich vorgesehene Ansichtskopie möglich.');
@@ -163,11 +163,11 @@ final class Gliederung {
       $copy=$n->field_ar_exemplar->entity;
       $part=$n->field_ar_teil->entity;
       if (!$n->field_ar_exemplar->isEmpty()) {
-        self::check($copy && $copy->bundle()==='archiv_exemplar' && $copy->field_ar_karte->target_id==$source->id(),'Exemplar und Quelle müssen zusammengehören.');
+        self::check($copy instanceof NodeInterface && $copy->bundle()==='archiv_exemplar' && $copy->field_ar_karte->target_id==$source->id(),'Exemplar und Quelle müssen zusammengehören.');
       }
       if (!$n->field_ar_teil->isEmpty()) {
-        self::check($part && $part->bundle()==='archiv_bestandteil' && $part->field_ar_exemplar->target_id==$copy?->id(),'Bestandteil und Exemplar müssen zusammengehören.');
-        self::check($n->field_ar_aufnahme->isEmpty() || $part->field_ar_aufnahme->target_id==$n->field_ar_aufnahme->target_id,'Die Aufnahme gehört zu einem anderen Bestandteil.');
+        self::check($part instanceof NodeInterface && $part->bundle()==='archiv_bestandteil' && $part->field_ar_exemplar->target_id==$copy?->id(),'Bestandteil und Exemplar müssen zusammengehören.');
+        self::check($n->field_ar_aufnahme->isEmpty() || ($part instanceof NodeInterface && $part->field_ar_aufnahme->target_id==$n->field_ar_aufnahme->target_id),'Die Aufnahme gehört zu einem anderen Bestandteil.');
       }
       if (!$n->field_ar_fassung->isEmpty()) {
         $digital=self::parent($n,'fassung',['archiv_digitalisat']);

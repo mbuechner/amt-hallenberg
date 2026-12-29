@@ -1,0 +1,24 @@
+uuid: 19a74a58-be6d-4941-8546-87070177c2d3
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_exemplar
+    - node.type.archiv_exemplar
+    - node.type.archiv_fundstelle
+id: node.archiv_fundstelle.field_ar_exemplar
+field_name: field_ar_exemplar
+entity_type: node
+bundle: archiv_fundstelle
+label: 'Physisches Exemplar'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_exemplar: archiv_exemplar
+field_type: entity_reference

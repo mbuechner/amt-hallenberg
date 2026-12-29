@@ -1,0 +1,11 @@
+uuid: 6229ee7c-58b3-4b75-8d52-c73b6b0558de
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Reihe'
+type: archiv_set
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

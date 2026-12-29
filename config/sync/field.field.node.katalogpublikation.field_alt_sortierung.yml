@@ -1,0 +1,23 @@
+uuid: aeff33b8-15b7-47da-92e2-cba00a2adeb1
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_alt_sortierung
+    - node.type.katalogpublikation
+id: node.katalogpublikation.field_alt_sortierung
+field_name: field_alt_sortierung
+entity_type: node
+bundle: katalogpublikation
+label: Katalogreihenfolge
+description: 'Ursprünglicher Sortierwert der Katalogpublikation.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 0
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

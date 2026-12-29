@@ -1,0 +1,30 @@
+uuid: f26e3a83-06f3-4e1d-b240-0fb520865cae
+langcode: de
+status: true
+dependencies:
+  module:
+    - media
+    - options
+id: media.field_ar_zugang
+field_name: field_ar_zugang
+entity_type: media
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: privat
+      label: Privat
+    -
+      value: eingeschraenkt
+      label: Eingeschränkt
+    -
+      value: oeffentlich
+      label: Öffentlich
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

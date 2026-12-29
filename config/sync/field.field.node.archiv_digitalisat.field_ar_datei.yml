@@ -1,0 +1,27 @@
+uuid: afed3361-c7ff-4615-b335-baba510a5101
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_datei
+    - node.type.archiv_digitalisat
+  module:
+    - file
+id: node.archiv_digitalisat.field_ar_datei
+field_name: field_ar_datei
+entity_type: node
+bundle: archiv_digitalisat
+label: 'Private Datei'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: 'archiv/werke/[date:custom:Y-m]'
+  file_extensions: 'jpg jpeg tif tiff png webp pdf'
+  max_filesize: ''
+  description_field: false
+field_type: file

@@ -1,0 +1,10 @@
+uuid: 5dde03d0-56e8-4569-a533-4289ae900864
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: mWU-ly2jfdzvodoLDGvSsPBCzYv5F1JfC5W6tvqaR0k
+id: seitenkommentar
+label: Seitenkommentar
+target_entity_type_id: node
+description: 'Kommentare und Antworten auf einer Seite.'

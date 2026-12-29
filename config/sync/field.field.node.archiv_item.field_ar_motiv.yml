@@ -1,0 +1,24 @@
+uuid: a12261f0-9f08-46f1-baf0-468dc7fee49e
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_motiv
+    - node.type.archiv_item
+    - taxonomy.vocabulary.archiv_image_tag
+id: node.archiv_item.field_ar_motiv
+field_name: field_ar_motiv
+entity_type: node
+bundle: archiv_item
+label: Schlagwort
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      archiv_image_tag: archiv_image_tag
+field_type: entity_reference

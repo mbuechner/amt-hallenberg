@@ -1,0 +1,12 @@
+uuid: 4465da43-4624-481c-b0b5-6573303efe80
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: DEupbRcc9iElIY44SIxKtjILZTuNwDiMenDh22ilEJM
+id: dokumentverwendung
+label: Dokumentverwendung
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,23 @@
+uuid: db4d1e15-aff1-41d6-a563-b6211eaf186b
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: SMD8kb-_L2qsRIfQUctVs_rhshcZaF2yBKL2ugNGkaI
+id: node.field_erschienen_in
+field_name: field_erschienen_in
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

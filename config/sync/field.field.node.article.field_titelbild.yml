@@ -1,0 +1,29 @@
+uuid: e3f27eed-5ca4-4db1-b507-3b38e7d4ff7c
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_titelbild
+    - media.type.image
+    - node.type.article
+_core:
+  default_config_hash: _-2NdCWjWWEHqzhQ5LeunF21KkFDoosejKdJbr1xSU4
+id: node.article.field_titelbild
+field_name: field_titelbild
+entity_type: node
+bundle: article
+label: Titelbild
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+    auto_create: false
+field_type: entity_reference

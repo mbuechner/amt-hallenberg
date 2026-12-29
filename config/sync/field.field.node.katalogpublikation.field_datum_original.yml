@@ -1,0 +1,21 @@
+uuid: 93936334-6f7f-4fb0-b3e8-8ca843be4449
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_datum_original
+    - node.type.katalogpublikation
+_core:
+  default_config_hash: U3mausqMYMerza_hnNvstOBkMTMVzcQ2L6yABF8hz_A
+id: node.katalogpublikation.field_datum_original
+field_name: field_datum_original
+entity_type: node
+bundle: katalogpublikation
+label: Datum
+description: 'Datumsangabe einschließlich Zeitspannen in der Originalschreibweise.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

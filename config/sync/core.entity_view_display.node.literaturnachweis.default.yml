@@ -1,0 +1,172 @@
+uuid: eb2ede11-7c28-4a7f-bfad-642058e76fa7
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.node.literaturnachweis.field_abrufdatum
+    - field.field.node.literaturnachweis.field_erscheinungsangabe
+    - field.field.node.literaturnachweis.field_erscheinungsort
+    - field.field.node.literaturnachweis.field_isbn
+    - field.field.node.literaturnachweis.field_literaturkategorie
+    - field.field.node.literaturnachweis.field_quellen_url
+    - field.field.node.literaturnachweis.field_quellenangabe
+    - field.field.node.literaturnachweis.field_sammelwerk
+    - field.field.node.literaturnachweis.field_sammelwerk_zusatz
+    - field.field.node.literaturnachweis.field_schlagwoerter
+    - field.field.node.literaturnachweis.field_seitenangabe
+    - field.field.node.literaturnachweis.field_titelzusatz
+    - field.field.node.literaturnachweis.field_urheber
+    - field.field.node.literaturnachweis.field_verlag
+    - field.field.node.literaturnachweis.field_werkform
+    - node.type.literaturnachweis
+  module:
+    - datetime
+    - entity_reference_revisions
+    - link
+    - options
+    - user
+id: node.literaturnachweis.default
+targetEntityType: node
+bundle: literaturnachweis
+mode: default
+content:
+  field_abrufdatum:
+    type: datetime_plain
+    label: above
+    settings:
+      timezone_override: ''
+    third_party_settings: {  }
+    weight: 15
+    region: content
+  field_erscheinungsangabe:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_erscheinungsort:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_isbn:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_literaturkategorie:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_quellen_url:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 14
+    region: content
+  field_quellenangabe:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_sammelwerk:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_sammelwerk_zusatz:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_schlagwoerter:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_seitenangabe:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_titelzusatz:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_urheber:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_verlag:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_werkform:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

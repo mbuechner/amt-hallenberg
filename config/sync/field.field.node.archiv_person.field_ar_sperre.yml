@@ -1,0 +1,23 @@
+uuid: 864f1e51-a74f-4319-9089-3b90d25013f8
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_sperre
+    - node.type.archiv_person
+id: node.archiv_person.field_ar_sperre
+field_name: field_ar_sperre
+entity_type: node
+bundle: archiv_person
+label: Prüfsperre
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

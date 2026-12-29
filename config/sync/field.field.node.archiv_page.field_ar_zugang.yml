@@ -1,0 +1,23 @@
+uuid: de1956b3-576f-4cc4-baef-58187d998064
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_zugang
+    - node.type.archiv_page
+  module:
+    - options
+id: node.archiv_page.field_ar_zugang
+field_name: field_ar_zugang
+entity_type: node
+bundle: archiv_page
+label: Zugang
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: privat
+default_value_callback: ''
+settings: {  }
+field_type: list_string

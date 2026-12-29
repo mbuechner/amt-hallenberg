@@ -1,0 +1,29 @@
+uuid: 354c4cbc-7d81-48b1-869f-8b8af00b5d70
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_publikationsart
+    - node.type.katalogpublikation
+    - taxonomy.vocabulary.publikationsart
+_core:
+  default_config_hash: kSP6ikV8SSiDjQEabLNK_gZP7-4ySKtUgSwALob5Chw
+id: node.katalogpublikation.field_publikationsart
+field_name: field_publikationsart
+entity_type: node
+bundle: katalogpublikation
+label: Publikationsart
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      publikationsart: publikationsart
+    sort:
+      field: _none
+    auto_create: false
+field_type: entity_reference

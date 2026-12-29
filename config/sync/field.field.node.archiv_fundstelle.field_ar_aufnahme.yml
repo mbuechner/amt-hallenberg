@@ -1,0 +1,24 @@
+uuid: 7fce86ed-9bef-4d4f-9e1e-99dd2e479035
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_aufnahme
+    - media.type.archiv_image
+    - node.type.archiv_fundstelle
+id: node.archiv_fundstelle.field_ar_aufnahme
+field_name: field_ar_aufnahme
+entity_type: node
+bundle: archiv_fundstelle
+label: Aufnahme
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      archiv_image: archiv_image
+field_type: entity_reference

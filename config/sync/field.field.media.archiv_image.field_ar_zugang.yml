@@ -1,0 +1,23 @@
+uuid: c4072945-c694-4510-a19b-40e18eac3cb6
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_ar_zugang
+    - media.type.archiv_image
+  module:
+    - options
+id: media.archiv_image.field_ar_zugang
+field_name: field_ar_zugang
+entity_type: media
+bundle: archiv_image
+label: Zugang
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: privat
+default_value_callback: ''
+settings: {  }
+field_type: list_string

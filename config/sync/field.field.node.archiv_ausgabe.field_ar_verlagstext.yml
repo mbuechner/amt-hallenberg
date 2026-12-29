@@ -1,0 +1,19 @@
+uuid: 6c0049ce-2b40-4115-bd21-2039907d1e8c
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_verlagstext
+    - node.type.archiv_ausgabe
+id: node.archiv_ausgabe.field_ar_verlagstext
+field_name: field_ar_verlagstext
+entity_type: node
+bundle: archiv_ausgabe
+label: Verlag
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,23 @@
+uuid: a73986eb-0dfa-475a-8e11-622c972e252d
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_sicht
+    - node.type.archiv_digitalisat
+  module:
+    - options
+id: node.archiv_digitalisat.field_ar_sicht
+field_name: field_ar_sicht
+entity_type: node
+bundle: archiv_digitalisat
+label: 'Geplante Sichtbarkeit'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: privat
+default_value_callback: ''
+settings: {  }
+field_type: list_string

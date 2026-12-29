@@ -1,0 +1,19 @@
+uuid: 8ff46869-3b29-414f-a7b0-fbec4ed6949d
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_exid
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_exid
+field_name: field_ar_exid
+entity_type: node
+bundle: archiv_exemplar
+label: 'Stabile Exemplar-ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,24 @@
+uuid: 50784833-fbb5-4e85-84f9-463b0edc0adf
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_reihe
+    - node.type.archiv_item
+    - node.type.archiv_set
+id: node.archiv_item.field_ar_reihe
+field_name: field_ar_reihe
+entity_type: node
+bundle: archiv_item
+label: Reihe
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_set: archiv_set
+field_type: entity_reference

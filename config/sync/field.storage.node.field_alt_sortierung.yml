@@ -1,0 +1,20 @@
+uuid: 2f716d1b-c141-41c3-997b-8cf81763cbdd
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_alt_sortierung
+field_name: field_alt_sortierung
+entity_type: node
+type: integer
+settings:
+  unsigned: true
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

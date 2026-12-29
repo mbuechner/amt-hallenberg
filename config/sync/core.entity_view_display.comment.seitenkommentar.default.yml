@@ -1,0 +1,30 @@
+uuid: c774a67a-5574-420c-959a-621a7ef19a8d
+langcode: de
+status: true
+dependencies:
+  config:
+    - comment.type.seitenkommentar
+    - field.field.comment.seitenkommentar.comment_body
+  module:
+    - text
+_core:
+  default_config_hash: SUXj21n-Xp1jy9A2Z1HDZ3_gPpiosP3CSxAc5p_31Gg
+id: comment.seitenkommentar.default
+targetEntityType: comment
+bundle: seitenkommentar
+mode: default
+content:
+  comment_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  links:
+    weight: 100
+    region: content
+hidden:
+  langcode: true
+  search_api_attachments: true
+  search_api_excerpt: true

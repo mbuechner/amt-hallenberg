@@ -1,0 +1,126 @@
+uuid: 622e5d48-de04-418e-b992-19323b691a24
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.node.archiv_ausgabe.field_ar_auflage
+    - field.field.node.archiv_ausgabe.field_ar_isbn
+    - field.field.node.archiv_ausgabe.field_ar_jahr
+    - field.field.node.archiv_ausgabe.field_ar_sicht
+    - field.field.node.archiv_ausgabe.field_ar_verlagstext
+    - field.field.node.archiv_ausgabe.field_ar_werk
+    - field.field.node.archiv_ausgabe.field_ar_zugang
+    - node.type.archiv_ausgabe
+  module:
+    - path
+id: node.archiv_ausgabe.default
+targetEntityType: node
+bundle: archiv_ausgabe
+mode: default
+content:
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_auflage:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_isbn:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_jahr:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_sicht:
+    type: options_select
+    weight: 6
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ar_verlagstext:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ar_werk:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  field_ar_zugang: true
+  promote: true
+  sticky: true

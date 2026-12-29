@@ -1,0 +1,24 @@
+uuid: 6eeea8f5-5ff9-442c-88e6-645d85eca440
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_teil
+    - node.type.archiv_bestandteil
+    - node.type.archiv_fundstelle
+id: node.archiv_fundstelle.field_ar_teil
+field_name: field_ar_teil
+entity_type: node
+bundle: archiv_fundstelle
+label: Bestandteil
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_bestandteil: archiv_bestandteil
+field_type: entity_reference

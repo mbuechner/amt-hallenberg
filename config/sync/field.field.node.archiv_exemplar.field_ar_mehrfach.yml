@@ -1,0 +1,23 @@
+uuid: c4ed915a-4b19-4306-8397-2e2bb5ef7da3
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_mehrfach
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_mehrfach
+field_name: field_ar_mehrfach
+entity_type: node
+bundle: archiv_exemplar
+label: 'Zuordnung prüfen'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

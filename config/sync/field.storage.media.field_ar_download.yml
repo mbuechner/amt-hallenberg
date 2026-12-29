@@ -1,0 +1,18 @@
+uuid: e61a220f-8957-46d3-bc8b-15b12fa186c7
+langcode: de
+status: true
+dependencies:
+  module:
+    - media
+id: media.field_ar_download
+field_name: field_ar_download
+entity_type: media
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

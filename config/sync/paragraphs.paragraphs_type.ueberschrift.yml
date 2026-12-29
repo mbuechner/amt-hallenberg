@@ -1,0 +1,12 @@
+uuid: 5d37fef2-2bc4-44c3-bcdd-8a36c23c536b
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: BXCPmfnlNAIQ-tXu5SjZecdwxPr2WCOcjTRXdWDe5YU
+id: ueberschrift
+label: Überschrift
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

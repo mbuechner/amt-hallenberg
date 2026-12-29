@@ -1,0 +1,24 @@
+uuid: 68a7b4c5-9fe4-4a38-bd0c-3bce46a43e3d
+langcode: de
+status: true
+dependencies:
+  config:
+    - comment.type.seitenkommentar
+    - field.storage.comment.comment_body
+  module:
+    - text
+_core:
+  default_config_hash: JBb6Y_lIYlNBy5kgLj_BygurV80JPGie8zA2VcV57aA
+id: comment.seitenkommentar.comment_body
+field_name: comment_body
+entity_type: comment
+bundle: seitenkommentar
+label: Kommentar
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

@@ -1,0 +1,23 @@
+uuid: ed33e83c-7d96-447b-9961-a0a043d82a74
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_sicherheit
+    - node.type.archiv_aussage
+  module:
+    - options
+id: node.archiv_aussage.field_ar_sicherheit
+field_name: field_ar_sicherheit
+entity_type: node
+bundle: archiv_aussage
+label: Sicherheit
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: hypothese
+default_value_callback: ''
+settings: {  }
+field_type: list_string

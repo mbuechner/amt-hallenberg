@@ -1,0 +1,24 @@
+uuid: 8eabfbdd-77d4-4fde-8730-131bf8804e7f
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_ort
+    - node.type.archiv_place
+    - node.type.archiv_publisher
+id: node.archiv_publisher.field_ar_ort
+field_name: field_ar_ort
+entity_type: node
+bundle: archiv_publisher
+label: Ort
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      archiv_place: archiv_place
+field_type: entity_reference

@@ -1,0 +1,13 @@
+uuid: c4e2370b-b3f7-449e-abb0-f6927a55b5e6
+langcode: de
+status: false
+dependencies:
+  module:
+    - block_content
+_core:
+  default_config_hash: Q7yUUYeRLByl-MCGveKKF_KhAtNICLCMJuKWfugCvso
+id: block_content.full
+label: Vollständig
+description: ''
+targetEntityType: block_content
+cache: true

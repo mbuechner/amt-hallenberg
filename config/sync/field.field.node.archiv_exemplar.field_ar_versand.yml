@@ -1,0 +1,19 @@
+uuid: a923629f-27df-47a7-a13c-b2d8a7cf2534
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_versand
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_versand
+field_name: field_ar_versand
+entity_type: node
+bundle: archiv_exemplar
+label: 'Versanddatum im Wortlaut'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

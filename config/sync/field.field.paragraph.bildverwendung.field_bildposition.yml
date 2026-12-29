@@ -1,0 +1,23 @@
+uuid: 5f2b17ba-109b-4bdc-b15c-d26c42ff776e
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bildposition
+    - paragraphs.paragraphs_type.bildverwendung
+  module:
+    - options
+_core:
+  default_config_hash: VyoOsUPGciBQKJWkbTbYB_lGAA34kQXzF8nIIIeEl70
+id: paragraph.bildverwendung.field_bildposition
+field_name: field_bildposition
+entity_type: paragraph
+bundle: bildverwendung
+label: 'Position im Text'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

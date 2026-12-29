@@ -1,0 +1,185 @@
+uuid: 4f3fd0bf-d8f6-41f1-8fde-6a1dc3c91080
+langcode: de
+status: true
+dependencies:
+  config:
+    - search_api.index.archiv_objekte
+    - taxonomy.vocabulary.archiv_image_tag
+    - taxonomy.vocabulary.archiv_item_type
+  module:
+    - search_api
+    - user
+id: archiv_objekte
+label: 'Archiv · Objekte'
+module: views
+description: 'Private Sichtung der Sammlungsobjekte'
+tag: Archiv
+base_table: search_api_index_archiv_objekte
+base_field: search_api_id
+display:
+  default:
+    id: default
+    display_title: Standard
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Sammlungsobjekte
+      pager:
+        type: full
+        options:
+          items_per_page: 12
+          tags:
+            next: Weiter
+            previous: Zurück
+            first: Anfang
+            last: Ende
+          quantity: 3
+      exposed_form:
+        type: basic
+        options:
+          submit_button: Suchen
+          reset_button: true
+          reset_button_label: Zurücksetzen
+          exposed_sorts_label: Sortierung
+          expose_sort_order: false
+      access:
+        type: perm
+        options:
+          perm: 'administer site configuration'
+      cache:
+        type: search_api_tag
+      empty:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          plugin_id: text_custom
+          empty: true
+          content: 'Keine Objekte gefunden. Versuche ein anderes Wort oder setze die Filter zurück.'
+      sorts:
+        sortierung:
+          id: sortierung
+          table: search_api_index_archiv_objekte
+          field: sortierung
+          plugin_id: search_api
+          order: ASC
+          expose:
+            label: Quellenkennung
+            field_identifier: kennung
+          exposed: true
+        changed:
+          id: changed
+          table: search_api_index_archiv_objekte
+          field: changed
+          plugin_id: search_api
+          order: DESC
+          expose:
+            label: 'Zuletzt bearbeitet'
+            field_identifier: geaendert
+          exposed: true
+        sortierung_1:
+          id: sortierung_1
+          table: search_api_index_archiv_objekte
+          field: sortierung
+          plugin_id: search_api
+          order: ASC
+      filters:
+        search_api_fulltext:
+          id: search_api_fulltext
+          table: search_api_index_archiv_objekte
+          field: search_api_fulltext
+          plugin_id: search_api_fulltext
+          operator: and
+          exposed: true
+          expose:
+            label: 'Im Archiv suchen'
+            identifier: suche
+            placeholder: 'Ort, Verlag, Jahr oder AH-Nummer'
+            value_maxlength: 128
+          parse_mode: terms
+          fields: {  }
+        typ_id:
+          id: typ_id
+          table: search_api_index_archiv_objekte
+          field: typ_id
+          plugin_id: search_api_term
+          operator: or
+          value: {  }
+          exposed: true
+          expose:
+            label: Objektart
+            identifier: art
+            multiple: false
+          vid: archiv_item_type
+          type: select
+          hierarchy: false
+          limit: true
+        motiv_id:
+          id: motiv_id
+          table: search_api_index_archiv_objekte
+          field: motiv_id
+          plugin_id: search_api_term
+          operator: or
+          value: {  }
+          exposed: true
+          expose:
+            label: Motiv
+            identifier: motiv
+            multiple: false
+          vid: archiv_image_tag
+          type: select
+          hierarchy: false
+          limit: true
+      style:
+        type: default
+      row:
+        type: search_api
+        options:
+          view_modes:
+            'entity:node':
+              ':default': teaser
+              archiv_item: teaser
+      query:
+        type: search_api_query
+        options:
+          skip_access: false
+      header:
+        result:
+          id: result
+          table: views
+          field: result
+          plugin_id: result
+          content: '@start–@end von @total'
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - url.query_args
+        - 'url.query_args:sort_by'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:search_api.index.archiv_objekte'
+        - 'search_api_list:archiv_objekte'
+  page_1:
+    id: page_1
+    display_title: Objektkatalog
+    display_plugin: page
+    position: 1
+    display_options:
+      display_extenders: {  }
+      path: archiv/objekte
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_interface'
+        - url
+        - url.query_args
+        - 'url.query_args:sort_by'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:search_api.index.archiv_objekte'
+        - 'search_api_list:archiv_objekte'

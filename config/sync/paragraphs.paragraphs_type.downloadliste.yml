@@ -1,0 +1,12 @@
+uuid: f90a2738-922f-40d2-9952-fd0eec838b0d
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 8ncvTZJfkWnHy_8cu_0YqVxM-ehmGW_SWyjZV_3KXgA
+id: downloadliste
+label: Downloadliste
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

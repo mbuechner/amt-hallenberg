@@ -1,0 +1,11 @@
+uuid: 1397d749-8380-4876-84b1-5bcc4e1cc855
+langcode: de
+status: true
+dependencies: {  }
+name: 'Archiv · Bestandteil'
+type: archiv_bestandteil
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

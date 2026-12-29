@@ -1,0 +1,21 @@
+uuid: 3d311f39-efc3-4fcb-b498-d71096fc80eb
+langcode: de
+status: true
+dependencies:
+  module:
+    - paragraphs
+_core:
+  default_config_hash: T6-7wp7QL90K_Kk7EX5EJtWOzEtWuHAsy2K3PIMsk2Q
+id: paragraph.field_quelle
+field_name: field_quelle
+entity_type: paragraph
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

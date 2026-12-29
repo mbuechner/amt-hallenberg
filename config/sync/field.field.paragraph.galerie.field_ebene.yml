@@ -1,0 +1,25 @@
+uuid: f7871873-4c1b-4b48-b391-67c3f94866d4
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_ebene
+    - paragraphs.paragraphs_type.galerie
+  module:
+    - options
+_core:
+  default_config_hash: pHXf2qsxCbkYkHEF7exAOH3I-Jeq4Ygc_cBb4nb5LsM
+id: paragraph.galerie.field_ebene
+field_name: field_ebene
+entity_type: paragraph
+bundle: galerie
+label: Überschriftenebene
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: h2
+default_value_callback: ''
+settings: {  }
+field_type: list_string

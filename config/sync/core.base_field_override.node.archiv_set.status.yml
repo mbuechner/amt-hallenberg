@@ -1,0 +1,22 @@
+uuid: 6efd6bad-bee2-40c4-86b4-001fad6fba13
+langcode: de
+status: true
+dependencies:
+  config:
+    - node.type.archiv_set
+id: node.archiv_set.status
+field_name: status
+entity_type: node
+bundle: archiv_set
+label: Veröffentlicht
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: An
+  off_label: Aus
+field_type: boolean

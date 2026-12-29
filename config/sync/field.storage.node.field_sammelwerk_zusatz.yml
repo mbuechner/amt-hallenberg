@@ -1,0 +1,23 @@
+uuid: 3f914b04-952d-4968-8d89-201102a7c5b8
+langcode: de
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: KROcK6DAyb7yCoaCX2tBujXCVnO05pqM2ZF4-duyGeA
+id: node.field_sammelwerk_zusatz
+field_name: field_sammelwerk_zusatz
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

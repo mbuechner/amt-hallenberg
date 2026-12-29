@@ -1,0 +1,21 @@
+uuid: d6a59a64-cd6e-4141-aa80-63f1c4382ea5
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_rechte
+    - media.type.document
+_core:
+  default_config_hash: d0W_1krFXnRdpkFiWa5ynB6kIff--DX3mkQmksoq85A
+id: media.document.field_rechte
+field_name: field_rechte
+entity_type: media
+bundle: document
+label: Rechteangaben
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

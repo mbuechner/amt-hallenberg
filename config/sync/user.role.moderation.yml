@@ -1,0 +1,22 @@
+uuid: 6662cef1-cbd3-474e-8406-f7ce674d6535
+langcode: de
+status: true
+dependencies:
+  module:
+    - comment
+    - navigation
+    - node
+    - system
+_core:
+  default_config_hash: j35DhPpyjJMvtrIJsE1BiWQM1uEzjvubq44GZsAZfDU
+id: moderation
+label: Moderation
+weight: 4
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access comments'
+  - 'access content overview'
+  - 'access navigation'
+  - 'administer comments'
+  - 'view the administration theme'

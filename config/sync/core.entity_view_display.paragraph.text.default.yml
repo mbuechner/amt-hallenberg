@@ -1,0 +1,51 @@
+uuid: 94b7c184-78d2-432c-b34d-bab5505ba45e
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.text.field_bild
+    - field.field.paragraph.text.field_ebene
+    - field.field.paragraph.text.field_text
+    - field.field.paragraph.text.field_titel
+    - paragraphs.paragraphs_type.text
+  module:
+    - entity_reference_revisions
+    - text
+_core:
+  default_config_hash: qtEV8asVMtqzzaKKeQ248I6AE_Dyi1xEyEY9B71dD1w
+id: paragraph.text.default
+targetEntityType: paragraph
+bundle: text
+mode: default
+content:
+  field_bild:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_text:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_titel:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_ebene: true
+  search_api_attachments: true
+  search_api_excerpt: true
+  status: true
+  uid: true

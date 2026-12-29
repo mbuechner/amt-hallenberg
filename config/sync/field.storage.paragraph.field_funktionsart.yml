@@ -1,0 +1,32 @@
+uuid: ab651fd2-a467-4911-932e-2d1e5a4710b5
+langcode: de
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+_core:
+  default_config_hash: 0pu1s7w__KWdU4OHXlKxjajOLL0pvSv6MwUkpSsgRwM
+id: paragraph.field_funktionsart
+field_name: field_funktionsart
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: ansicht
+      label: Drupal-Ansicht
+    -
+      value: karte
+      label: Karte
+    -
+      value: formular
+      label: Formular
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

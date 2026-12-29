@@ -1,0 +1,13 @@
+uuid: fb14578c-d8ff-4d84-bfe5-f4929e3f8e97
+langcode: de
+status: true
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: SPsUXsR3Rc8d1y3gewzaAKWa1ncea_ywXX3f7LTn7k0
+id: user_unblock_user_action
+label: 'Ausgewählte Benutzer entsperren'
+type: user
+plugin: user_unblock_user_action
+configuration: {  }

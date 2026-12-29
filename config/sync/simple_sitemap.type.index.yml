@@ -1,0 +1,12 @@
+uuid: 0d6e87c3-6933-41b4-9955-fe1b594d9a3a
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: yS_TZXc9X2zr2RfAwk7momW3LG9wra--H2ApqA5Vgak
+id: index
+label: Sitemap-Index
+description: 'Der Sitemap-Index-Sitemap-Typ. Eine Sitemap dieses Typs listet Sitemaps aller anderen Typen auf.'
+sitemap_generator: index
+url_generators:
+  - index

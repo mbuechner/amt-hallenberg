@@ -1,0 +1,30 @@
+uuid: 218b4b0f-ad3a-4475-a64e-6e240d25814a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_medium
+    - media.type.image
+    - paragraphs.paragraphs_type.bildverwendung
+_core:
+  default_config_hash: fQyyhjO6EoUKIiNaVaLIpdJSKUZ0Yqvio_E99H5-emA
+id: paragraph.bildverwendung.field_medium
+field_name: field_medium
+entity_type: paragraph
+bundle: bildverwendung
+label: Bild
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

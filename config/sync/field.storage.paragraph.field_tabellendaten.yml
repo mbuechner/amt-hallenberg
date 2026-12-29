@@ -1,0 +1,21 @@
+uuid: 126c6ae4-b25e-4614-810a-0d188e204455
+langcode: de
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - tablefield
+_core:
+  default_config_hash: I2ubhIoxu9zGr3wdUEHbXBpHcUrVBtaGaRm5UfmOcJg
+id: paragraph.field_tabellendaten
+field_name: field_tabellendaten
+entity_type: paragraph
+type: tablefield
+settings: {  }
+module: tablefield
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

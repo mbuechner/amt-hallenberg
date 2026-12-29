@@ -1,0 +1,19 @@
+uuid: 78c3528e-ff66-434e-86a2-1c0ea09b7ccb
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_beschreibung
+    - node.type.archiv_publisher
+id: node.archiv_publisher.field_ar_beschreibung
+field_name: field_ar_beschreibung
+entity_type: node
+bundle: archiv_publisher
+label: Beschreibung
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

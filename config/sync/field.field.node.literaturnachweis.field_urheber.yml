@@ -1,0 +1,32 @@
+uuid: eb4f63f3-c4b1-48b3-977b-7a5d96b7527a
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_urheber
+    - node.type.literaturnachweis
+    - paragraphs.paragraphs_type.urheber
+  module:
+    - entity_reference_revisions
+_core:
+  default_config_hash: ME_HldlEN3QLODu6hTs2ONPK_tGKefL1PWVcxSgQ8X4
+id: node.literaturnachweis.field_urheber
+field_name: field_urheber
+entity_type: node
+bundle: literaturnachweis
+label: Urheberangaben
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      urheber: urheber
+    sort:
+      field: _none
+    auto_create: false
+    negate: 0
+field_type: entity_reference_revisions

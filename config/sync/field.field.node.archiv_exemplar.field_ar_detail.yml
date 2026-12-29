@@ -1,0 +1,24 @@
+uuid: 93e99fa0-9ce9-456f-8435-298a1e74b3d5
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ar_detail
+    - media.type.archiv_image
+    - node.type.archiv_exemplar
+id: node.archiv_exemplar.field_ar_detail
+field_name: field_ar_detail
+entity_type: node
+bundle: archiv_exemplar
+label: Detailaufnahme
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      archiv_image: archiv_image
+field_type: entity_reference

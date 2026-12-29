@@ -1,0 +1,64 @@
+uuid: 2e0cfb80-5c53-42da-8e9f-035cc115235f
+langcode: de
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - media.type.document
+    - media.type.image
+    - node.type.article
+    - node.type.katalogpublikation
+    - node.type.literaturnachweis
+    - node.type.page
+    - taxonomy.vocabulary.literaturkategorie
+    - taxonomy.vocabulary.publikationsart
+    - taxonomy.vocabulary.tags
+  module:
+    - filter
+    - media
+    - navigation
+    - node
+    - paragraphs
+    - system
+    - tablefield
+    - taxonomy
+    - view_unpublished
+_core:
+  default_config_hash: S3wet9ZuswVa54mDpwkXZSL2ZheqN0sRZqXS5iIONgY
+id: redaktion
+label: Redaktion
+weight: 3
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access media overview'
+  - 'access navigation'
+  - 'addrow tablefield'
+  - 'administer node published status'
+  - 'create article content'
+  - 'create document media'
+  - 'create image media'
+  - 'create katalogpublikation content'
+  - 'create literaturnachweis content'
+  - 'create page content'
+  - 'create terms in literaturkategorie'
+  - 'create terms in publikationsart'
+  - 'create terms in tags'
+  - 'edit any article content'
+  - 'edit any document media'
+  - 'edit any image media'
+  - 'edit any katalogpublikation content'
+  - 'edit any literaturnachweis content'
+  - 'edit any page content'
+  - 'edit terms in literaturkategorie'
+  - 'edit terms in publikationsart'
+  - 'edit terms in tags'
+  - 'rebuild tablefield'
+  - 'use text format basic_html'
+  - 'view any unpublished katalogpublikation content'
+  - 'view media'
+  - 'view own unpublished content'
+  - 'view own unpublished media'
+  - 'view the administration theme'
+  - 'view unpublished paragraphs'

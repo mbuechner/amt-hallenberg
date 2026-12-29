@@ -1,0 +1,23 @@
+uuid: 2c83b690-29d5-469c-88bc-a4921d4b5de0
+langcode: de
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_werkform
+    - node.type.literaturnachweis
+  module:
+    - options
+_core:
+  default_config_hash: gI_oRi1iyNK-UIIg3C9ijHVU8yBim7ZpMja2D7W1YVs
+id: node.literaturnachweis.field_werkform
+field_name: field_werkform
+entity_type: node
+bundle: literaturnachweis
+label: Werkform
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

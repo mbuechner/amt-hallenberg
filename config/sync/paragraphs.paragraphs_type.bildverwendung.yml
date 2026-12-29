@@ -1,0 +1,12 @@
+uuid: 0a25d92f-fff8-4b6b-82a7-aaa1a7e9e178
+langcode: de
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: rze4V0E9IyPR9AWpLxrO-mVKltPtxhu-u_00yjLpk8U
+id: bildverwendung
+label: Bildverwendung
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }
